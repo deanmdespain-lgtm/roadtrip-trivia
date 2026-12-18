@@ -1,0 +1,4782 @@
+[
+{
+"q": "What is Tony Stark's superhero name?",
+"a": "Iron Man",
+"w": [
+"Ant-Man",
+"War Machine",
+"Vision"
+],
+"d": 1
+},
+{
+"q": "Which Norse god of thunder is a founding Avenger in the MCU?",
+"a": "Thor",
+"w": [
+"Loki",
+"Odin",
+"Heimdall"
+],
+"d": 1
+},
+{
+"q": "What is the name of Thor's enchanted hammer?",
+"a": "Mjolnir",
+"w": [
+"Stormbreaker",
+"Gungnir",
+"Jarnbjorn"
+],
+"d": 1
+},
+{
+"q": "What is the real name of the original Captain America, who was frozen in ice?",
+"a": "Steve Rogers",
+"w": [
+"Bucky Barnes",
+"Peter Parker",
+"Clint Barton"
+],
+"d": 1
+},
+{
+"q": "Which actor played Tony Stark in the MCU?",
+"a": "Robert Downey Jr.",
+"w": [
+"Chris Evans",
+"Mark Ruffalo",
+"Jeremy Renner"
+],
+"d": 1
+},
+{
+"q": "Who played Steve Rogers in the MCU?",
+"a": "Chris Evans",
+"w": [
+"Chris Hemsworth",
+"Chris Pratt",
+"Sebastian Stan"
+],
+"d": 1
+},
+{
+"q": "Who played Thor in the MCU?",
+"a": "Chris Hemsworth",
+"w": [
+"Chris Pine",
+"Tom Hiddleston",
+"Chris Pratt"
+],
+"d": 1
+},
+{
+"q": "Who played Loki in the MCU?",
+"a": "Tom Hiddleston",
+"w": [
+"Tom Holland",
+"Benedict Cumberbatch",
+"Paul Bettany"
+],
+"d": 1
+},
+{
+"q": "In the Tom Holland films, what is Spider-Man's secret identity?",
+"a": "Peter Parker",
+"w": [
+"Harry Osborn",
+"Eddie Brock",
+"Ned Leeds"
+],
+"d": 1
+},
+{
+"q": "Scientist Bruce Banner transforms into which green giant?",
+"a": "The Hulk",
+"w": [
+"The Abomination",
+"Red Hulk",
+"Juggernaut"
+],
+"d": 1
+},
+{
+"q": "Which Avenger is Natasha Romanoff?",
+"a": "Black Widow",
+"w": [
+"Scarlet Witch",
+"The Wasp",
+"Captain Marvel"
+],
+"d": 1
+},
+{
+"q": "Which villain wiped out half of all life with a snap in Avengers: Infinity War?",
+"a": "Thanos",
+"w": [
+"Ultron",
+"Loki",
+"Red Skull"
+],
+"d": 1
+},
+{
+"q": "How many Infinity Stones are there?",
+"a": "Six",
+"w": [
+"Five",
+"Seven",
+"Four"
+],
+"d": 1
+},
+{
+"q": "Which Infinity Stone was hidden inside the Tesseract?",
+"a": "Space Stone",
+"w": [
+"Mind Stone",
+"Power Stone",
+"Reality Stone"
+],
+"d": 1
+},
+{
+"q": "Which Infinity Stone sat in Vision's forehead?",
+"a": "Mind Stone",
+"w": [
+"Soul Stone",
+"Time Stone",
+"Power Stone"
+],
+"d": 1
+},
+{
+"q": "Which Infinity Stone does Doctor Strange guard inside the Eye of Agamotto?",
+"a": "Time Stone",
+"w": [
+"Space Stone",
+"Reality Stone",
+"Mind Stone"
+],
+"d": 1
+},
+{
+"q": "On which planet did Thanos sacrifice Gamora to obtain the Soul Stone?",
+"a": "Vormir",
+"w": [
+"Xandar",
+"Titan",
+"Morag"
+],
+"d": 2
+},
+{
+"q": "On which planet does Peter Quill steal the Orb holding the Power Stone in Guardians of the Galaxy?",
+"a": "Morag",
+"w": [
+"Vormir",
+"Knowhere",
+"Sakaar"
+],
+"d": 2
+},
+{
+"q": "In Thor: The Dark World, the Reality Stone takes what liquid-like form and name?",
+"a": "The Aether",
+"w": [
+"The Tesseract",
+"The Orb",
+"The Scepter"
+],
+"d": 2
+},
+{
+"q": "What is the name of the hidden African nation ruled by Black Panther?",
+"a": "Wakanda",
+"w": [
+"Genosha",
+"Latveria",
+"Sokovia"
+],
+"d": 1
+},
+{
+"q": "Who played T'Challa in Black Panther (2018)?",
+"a": "Chadwick Boseman",
+"w": [
+"Michael B. Jordan",
+"Daniel Kaluuya",
+"Winston Duke"
+],
+"d": 1
+},
+{
+"q": "Which rare metal is Wakanda's great natural resource?",
+"a": "Vibranium",
+"w": [
+"Adamantium",
+"Uru",
+"Carbonadium"
+],
+"d": 1
+},
+{
+"q": "Wolverine's skeleton and claws are bonded with which nearly indestructible metal?",
+"a": "Adamantium",
+"w": [
+"Vibranium",
+"Uru",
+"Promethium"
+],
+"d": 1
+},
+{
+"q": "Who played Wolverine in the X-Men film series?",
+"a": "Hugh Jackman",
+"w": [
+"Ryan Reynolds",
+"Russell Crowe",
+"Liev Schreiber"
+],
+"d": 1
+},
+{
+"q": "Who plays Deadpool in the Deadpool films?",
+"a": "Ryan Reynolds",
+"w": [
+"Hugh Jackman",
+"Josh Brolin",
+"Chris Pratt"
+],
+"d": 1
+},
+{
+"q": "Which actor played Thanos in the Avengers films?",
+"a": "Josh Brolin",
+"w": [
+"Jason Momoa",
+"Dave Bautista",
+"Idris Elba"
+],
+"d": 1
+},
+{
+"q": "What is the name of the tree-like member of the Guardians of the Galaxy?",
+"a": "Groot",
+"w": [
+"Rocket",
+"Drax",
+"Yondu"
+],
+"d": 1
+},
+{
+"q": "What three-word phrase does Groot say almost exclusively?",
+"a": "I am Groot",
+"w": [
+"Groot is here",
+"Groot smash now",
+"I am tree"
+],
+"d": 1
+},
+{
+"q": "Who played Star-Lord in Guardians of the Galaxy?",
+"a": "Chris Pratt",
+"w": [
+"Chris Evans",
+"Chris Pine",
+"Sebastian Stan"
+],
+"d": 1
+},
+{
+"q": "What is Star-Lord's real name?",
+"a": "Peter Quill",
+"w": [
+"Peter Parker",
+"Scott Lang",
+"Quentin Beck"
+],
+"d": 1
+},
+{
+"q": "Which size-changing hero is played by Paul Rudd?",
+"a": "Ant-Man",
+"w": [
+"Hawkeye",
+"Falcon",
+"Vision"
+],
+"d": 1
+},
+{
+"q": "What is the name of Paul Rudd's Ant-Man character?",
+"a": "Scott Lang",
+"w": [
+"Hank Pym",
+"Clint Barton",
+"Sam Wilson"
+],
+"d": 1
+},
+{
+"q": "Which Marvel Comics legend made cameo appearances in MCU films up through 2019?",
+"a": "Stan Lee",
+"w": [
+"Jack Kirby",
+"Steve Ditko",
+"Kevin Feige"
+],
+"d": 1
+},
+{
+"q": "Which Avenger is the expert archer?",
+"a": "Hawkeye",
+"w": [
+"Falcon",
+"Winter Soldier",
+"War Machine"
+],
+"d": 1
+},
+{
+"q": "What is the name of Jeremy Renner's archer in the Avengers films?",
+"a": "Clint Barton",
+"w": [
+"Bucky Barnes",
+"Sam Wilson",
+"James Rhodes"
+],
+"d": 1
+},
+{
+"q": "Carol Danvers is better known as which superhero?",
+"a": "Captain Marvel",
+"w": [
+"Ms. Marvel",
+"Spider-Woman",
+"Scarlet Witch"
+],
+"d": 1
+},
+{
+"q": "Who played the title role in Captain Marvel (2019)?",
+"a": "Brie Larson",
+"w": [
+"Scarlett Johansson",
+"Elizabeth Olsen",
+"Zoe Saldana"
+],
+"d": 1
+},
+{
+"q": "Who played Wanda Maximoff in the MCU?",
+"a": "Elizabeth Olsen",
+"w": [
+"Scarlett Johansson",
+"Brie Larson",
+"Karen Gillan"
+],
+"d": 1
+},
+{
+"q": "Wanda Maximoff is known by what superhero name?",
+"a": "Scarlet Witch",
+"w": [
+"Black Widow",
+"Invisible Woman",
+"Phoenix"
+],
+"d": 1
+},
+{
+"q": "Which synthetic Avenger is played by Paul Bettany?",
+"a": "Vision",
+"w": [
+"Ultron",
+"Ant-Man",
+"Falcon"
+],
+"d": 1
+},
+{
+"q": "Before playing Vision, Paul Bettany voiced which AI assistant?",
+"a": "J.A.R.V.I.S.",
+"w": [
+"F.R.I.D.A.Y.",
+"Ultron",
+"Karen"
+],
+"d": 2
+},
+{
+"q": "Which actor voiced the villain Ultron?",
+"a": "James Spader",
+"w": [
+"Josh Brolin",
+"Mark Ruffalo",
+"Jeff Bridges"
+],
+"d": 2
+},
+{
+"q": "Which fictional Eastern European country does Ultron lift into the sky?",
+"a": "Sokovia",
+"w": [
+"Latveria",
+"Madripoor",
+"Transia"
+],
+"d": 2
+},
+{
+"q": "What was the very first film of the Marvel Cinematic Universe?",
+"a": "Iron Man",
+"w": [
+"The Incredible Hulk",
+"Thor",
+"Captain America: The First Avenger"
+],
+"d": 1
+},
+{
+"q": "In what year was the first Iron Man film released?",
+"a": "2008",
+"w": [
+"2006",
+"2010",
+"2012"
+],
+"d": 2
+},
+{
+"q": "Which spy agency is run by Nick Fury?",
+"a": "S.H.I.E.L.D.",
+"w": [
+"HYDRA",
+"A.I.M.",
+"S.W.O.R.D."
+],
+"d": 1
+},
+{
+"q": "Who played Nick Fury in the MCU?",
+"a": "Samuel L. Jackson",
+"w": [
+"Laurence Fishburne",
+"Don Cheadle",
+"Idris Elba"
+],
+"d": 1
+},
+{
+"q": "In Captain Marvel, how does Nick Fury lose his eye?",
+"a": "Scratched by Goose the Flerken",
+"w": [
+"Shot by a HYDRA agent",
+"Hit by Loki's scepter",
+"Injured in a car crash"
+],
+"d": 2
+},
+{
+"q": "Which Nazi-born secret organization is Captain America's arch-enemy?",
+"a": "HYDRA",
+"w": [
+"A.I.M.",
+"The Hand",
+"The Ten Rings"
+],
+"d": 1
+},
+{
+"q": "What is the Red Skull's real name?",
+"a": "Johann Schmidt",
+"w": [
+"Helmut Zemo",
+"Arnim Zola",
+"Wolfgang von Strucker"
+],
+"d": 3
+},
+{
+"q": "Who is Thor's adopted brother?",
+"a": "Loki",
+"w": [
+"Heimdall",
+"Fandral",
+"Hogun"
+],
+"d": 1
+},
+{
+"q": "Who is Thor's older sister, the goddess of death, in Thor: Ragnarok?",
+"a": "Hela",
+"w": [
+"Sif",
+"Frigga",
+"Valkyrie"
+],
+"d": 2
+},
+{
+"q": "Who played Hela in Thor: Ragnarok?",
+"a": "Cate Blanchett",
+"w": [
+"Tessa Thompson",
+"Tilda Swinton",
+"Natalie Portman"
+],
+"d": 2
+},
+{
+"q": "Who played the Ancient One in Doctor Strange (2016)?",
+"a": "Tilda Swinton",
+"w": [
+"Cate Blanchett",
+"Rachel McAdams",
+"Michelle Yeoh"
+],
+"d": 2
+},
+{
+"q": "Who played Doctor Strange in the MCU?",
+"a": "Benedict Cumberbatch",
+"w": [
+"Tom Hiddleston",
+"Chiwetel Ejiofor",
+"Mads Mikkelsen"
+],
+"d": 1
+},
+{
+"q": "What was Stephen Strange's profession before he became a sorcerer?",
+"a": "Neurosurgeon",
+"w": [
+"Cardiologist",
+"Physicist",
+"Lawyer"
+],
+"d": 2
+},
+{
+"q": "What is the address of Doctor Strange's New York Sanctum?",
+"a": "177A Bleecker Street",
+"w": [
+"221B Baker Street",
+"1407 Graymalkin Lane",
+"20 Ingram Street"
+],
+"d": 3
+},
+{
+"q": "Who became Sorcerer Supreme while Doctor Strange was blipped away for five years?",
+"a": "Wong",
+"w": [
+"Mordo",
+"Kaecilius",
+"Christine Palmer"
+],
+"d": 2
+},
+{
+"q": "Who played Bruce Banner from The Avengers (2012) onward?",
+"a": "Mark Ruffalo",
+"w": [
+"Edward Norton",
+"Eric Bana",
+"Jeff Goldblum"
+],
+"d": 1
+},
+{
+"q": "Who played Bruce Banner in The Incredible Hulk (2008)?",
+"a": "Edward Norton",
+"w": [
+"Eric Bana",
+"Mark Ruffalo",
+"Tim Roth"
+],
+"d": 2
+},
+{
+"q": "Who played Bruce Banner in Ang Lee's 2003 film Hulk?",
+"a": "Eric Bana",
+"w": [
+"Edward Norton",
+"Mark Ruffalo",
+"Josh Lucas"
+],
+"d": 2
+},
+{
+"q": "Which villain does the Hulk battle in The Incredible Hulk (2008)?",
+"a": "The Abomination",
+"w": [
+"The Leader",
+"Absorbing Man",
+"Wendigo"
+],
+"d": 2
+},
+{
+"q": "In the first Thor film, Thor is banished to Earth in which U.S. state?",
+"a": "New Mexico",
+"w": [
+"Arizona",
+"Nevada",
+"Texas"
+],
+"d": 2
+},
+{
+"q": "Who played astrophysicist Jane Foster in the Thor films?",
+"a": "Natalie Portman",
+"w": [
+"Kat Dennings",
+"Scarlett Johansson",
+"Rachel McAdams"
+],
+"d": 1
+},
+{
+"q": "Which all-seeing Asgardian guards the Bifrost bridge?",
+"a": "Heimdall",
+"w": [
+"Volstagg",
+"Fandral",
+"Hogun"
+],
+"d": 1
+},
+{
+"q": "Who played Heimdall in the Thor films?",
+"a": "Idris Elba",
+"w": [
+"Djimon Hounsou",
+"Winston Duke",
+"Mahershala Ali"
+],
+"d": 3
+},
+{
+"q": "Who played Odin in the Thor films?",
+"a": "Anthony Hopkins",
+"w": [
+"Ian McKellen",
+"Patrick Stewart",
+"Michael Caine"
+],
+"d": 3
+},
+{
+"q": "On what junk-covered planet does Thor fight as a gladiator in Thor: Ragnarok?",
+"a": "Sakaar",
+"w": [
+"Xandar",
+"Titan",
+"Ego"
+],
+"d": 2
+},
+{
+"q": "Who rules the planet Sakaar in Thor: Ragnarok?",
+"a": "The Grandmaster",
+"w": [
+"The Collector",
+"Ego",
+"Korg"
+],
+"d": 2
+},
+{
+"q": "Who played the Grandmaster in Thor: Ragnarok?",
+"a": "Jeff Goldblum",
+"w": [
+"Benicio del Toro",
+"Christopher Walken",
+"Bill Murray"
+],
+"d": 3
+},
+{
+"q": "Who played the Collector in Guardians of the Galaxy?",
+"a": "Benicio del Toro",
+"w": [
+"Jeff Goldblum",
+"Kurt Russell",
+"Michael Rooker"
+],
+"d": 3
+},
+{
+"q": "Who played Ego, Star-Lord's father, in Guardians of the Galaxy Vol. 2?",
+"a": "Kurt Russell",
+"w": [
+"Sylvester Stallone",
+"Michael Rooker",
+"Jeff Goldblum"
+],
+"d": 2
+},
+{
+"q": "Who played the blue-skinned Ravager Yondu?",
+"a": "Michael Rooker",
+"w": [
+"Kurt Russell",
+"Sean Gunn",
+"Dave Bautista"
+],
+"d": 3
+},
+{
+"q": "Which former wrestler played Drax the Destroyer?",
+"a": "Dave Bautista",
+"w": [
+"John Cena",
+"Dwayne Johnson",
+"Roman Reigns"
+],
+"d": 1
+},
+{
+"q": "Who provides the voice of Groot?",
+"a": "Vin Diesel",
+"w": [
+"Bradley Cooper",
+"Dave Bautista",
+"Sean Gunn"
+],
+"d": 1
+},
+{
+"q": "Who provides the voice of Rocket in the Guardians films?",
+"a": "Bradley Cooper",
+"w": [
+"Vin Diesel",
+"Seth Rogen",
+"Chris Pratt"
+],
+"d": 1
+},
+{
+"q": "Who played Gamora in Guardians of the Galaxy?",
+"a": "Zoe Saldana",
+"w": [
+"Karen Gillan",
+"Pom Klementieff",
+"Gugu Mbatha-Raw"
+],
+"d": 1
+},
+{
+"q": "Who played Nebula in the MCU?",
+"a": "Karen Gillan",
+"w": [
+"Zoe Saldana",
+"Pom Klementieff",
+"Elizabeth Debicki"
+],
+"d": 3
+},
+{
+"q": "Who played Mantis in the Guardians films?",
+"a": "Pom Klementieff",
+"w": [
+"Karen Gillan",
+"Elizabeth Debicki",
+"Zoe Saldana"
+],
+"d": 3
+},
+{
+"q": "What is the name of the cassette tape Peter Quill treasures in the first Guardians film?",
+"a": "Awesome Mix Vol. 1",
+"w": [
+"Greatest Hits of 1988",
+"Ultimate Road Mix",
+"Space Jams Vol. 1"
+],
+"d": 3
+},
+{
+"q": "Which Redbone song does Star-Lord dance to in the opening of Guardians of the Galaxy?",
+"a": "Come and Get Your Love",
+"w": [
+"Hooked on a Feeling",
+"Mr. Blue Sky",
+"Fooled Around and Fell in Love"
+],
+"d": 3
+},
+{
+"q": "Baby Groot dances to which ELO song in the opening of Guardians Vol. 2?",
+"a": "Mr. Blue Sky",
+"w": [
+"Come and Get Your Love",
+"Brandy",
+"The Chain"
+],
+"d": 2
+},
+{
+"q": "Who is Gamora's adoptive father?",
+"a": "Thanos",
+"w": [
+"Ronan",
+"Ego",
+"Yondu"
+],
+"d": 1
+},
+{
+"q": "Who is the main villain of Guardians of the Galaxy (2014)?",
+"a": "Ronan the Accuser",
+"w": [
+"Ego",
+"Thanos",
+"Taserface"
+],
+"d": 2
+},
+{
+"q": "Who is the main villain of Guardians of the Galaxy Vol. 3?",
+"a": "The High Evolutionary",
+"w": [
+"Ego",
+"Ronan the Accuser",
+"Adam Warlock"
+],
+"d": 2
+},
+{
+"q": "What code designation did the High Evolutionary give Rocket?",
+"a": "89P13",
+"w": [
+"8D12",
+"P-99",
+"Subject 7"
+],
+"d": 3
+},
+{
+"q": "Xandar is the home planet of which interstellar police force?",
+"a": "The Nova Corps",
+"w": [
+"The Ravagers",
+"The Kree Starforce",
+"The Sovereign"
+],
+"d": 3
+},
+{
+"q": "What is the name of the Kree homeworld?",
+"a": "Hala",
+"w": [
+"Xandar",
+"Skrullos",
+"Titan"
+],
+"d": 3
+},
+{
+"q": "Which shape-shifting alien race features in Captain Marvel?",
+"a": "Skrulls",
+"w": [
+"Kree",
+"Chitauri",
+"Sakaarans"
+],
+"d": 2
+},
+{
+"q": "Which alien army invades New York City in The Avengers (2012)?",
+"a": "Chitauri",
+"w": [
+"Skrulls",
+"Kree",
+"Outriders"
+],
+"d": 2
+},
+{
+"q": "What is the name of Thanos's home planet?",
+"a": "Titan",
+"w": [
+"Vormir",
+"Sakaar",
+"Hala"
+],
+"d": 3
+},
+{
+"q": "Which of Thanos's children is a sorcerer who tortures Doctor Strange in Infinity War?",
+"a": "Ebony Maw",
+"w": [
+"Proxima Midnight",
+"Corvus Glaive",
+"Cull Obsidian"
+],
+"d": 2
+},
+{
+"q": "After the snap, Thanos retires to a peaceful planet he calls what?",
+"a": "The Garden",
+"w": [
+"The Orchard",
+"Paradise",
+"The Farm"
+],
+"d": 3
+},
+{
+"q": "Who cuts off Thanos's head early in Avengers: Endgame?",
+"a": "Thor",
+"w": [
+"Captain Marvel",
+"Rocket",
+"Nebula"
+],
+"d": 2
+},
+{
+"q": "Who sacrifices his life by snapping his fingers to defeat Thanos in Endgame?",
+"a": "Tony Stark",
+"w": [
+"Bruce Banner",
+"Steve Rogers",
+"Thor"
+],
+"d": 1
+},
+{
+"q": "Which Avenger snaps the Nano Gauntlet to bring everyone back in Endgame?",
+"a": "Bruce Banner",
+"w": [
+"Thor",
+"Tony Stark",
+"Captain Marvel"
+],
+"d": 2
+},
+{
+"q": "What are Tony Stark's last words before his fatal snap in Endgame?",
+"a": "I am Iron Man",
+"w": [
+"Avengers, assemble",
+"I love you 3000",
+"We have a Hulk"
+],
+"d": 1
+},
+{
+"q": "Which Avenger surprises everyone by wielding Mjolnir in the final battle of Endgame?",
+"a": "Captain America",
+"w": [
+"Black Widow",
+"Hulk",
+"Hawkeye"
+],
+"d": 2
+},
+{
+"q": "Who sacrifices herself on Vormir in Avengers: Endgame?",
+"a": "Black Widow",
+"w": [
+"Nebula",
+"Gamora",
+"Valkyrie"
+],
+"d": 2
+},
+{
+"q": "At the end of Endgame, Steve Rogers goes back in time to live his life with whom?",
+"a": "Peggy Carter",
+"w": [
+"Sharon Carter",
+"Natasha Romanoff",
+"Maria Hill"
+],
+"d": 1
+},
+{
+"q": "Who played Peggy Carter in the MCU?",
+"a": "Hayley Atwell",
+"w": [
+"Emily VanCamp",
+"Cobie Smulders",
+"Rebecca Hall"
+],
+"d": 1
+},
+{
+"q": "What is the name of Peggy Carter's niece who works for S.H.I.E.L.D.?",
+"a": "Sharon Carter",
+"w": [
+"Maria Hill",
+"Melinda May",
+"Daisy Johnson"
+],
+"d": 2
+},
+{
+"q": "What was Sam Wilson's superhero name before he took up the shield?",
+"a": "Falcon",
+"w": [
+"Patriot",
+"War Machine",
+"Nomad"
+],
+"d": 1
+},
+{
+"q": "Who plays Sam Wilson in the MCU?",
+"a": "Anthony Mackie",
+"w": [
+"Don Cheadle",
+"Sebastian Stan",
+"Terrence Howard"
+],
+"d": 1
+},
+{
+"q": "Who played James Rhodes in the first Iron Man film before Don Cheadle took over?",
+"a": "Terrence Howard",
+"w": [
+"Anthony Mackie",
+"Idris Elba",
+"Jamie Foxx"
+],
+"d": 2
+},
+{
+"q": "Who plays Bucky Barnes in the MCU?",
+"a": "Sebastian Stan",
+"w": [
+"Chris Evans",
+"Anthony Mackie",
+"Frank Grillo"
+],
+"d": 1
+},
+{
+"q": "Brainwashed by HYDRA, Bucky Barnes becomes which assassin?",
+"a": "The Winter Soldier",
+"w": [
+"Crossbones",
+"Taskmaster",
+"U.S. Agent"
+],
+"d": 1
+},
+{
+"q": "S.H.I.E.L.D. agent Brock Rumlow becomes which masked villain?",
+"a": "Crossbones",
+"w": [
+"Taskmaster",
+"Baron Zemo",
+"Batroc"
+],
+"d": 2
+},
+{
+"q": "In The Falcon and the Winter Soldier, who is named the new Captain America by the government?",
+"a": "John Walker",
+"w": [
+"Sam Wilson",
+"Isaiah Bradley",
+"Lemar Hoskins"
+],
+"d": 2
+},
+{
+"q": "Which Black Korean War super-soldier was secretly imprisoned and experimented on?",
+"a": "Isaiah Bradley",
+"w": [
+"John Walker",
+"Eli Bradley",
+"Lemar Hoskins"
+],
+"d": 3
+},
+{
+"q": "Who leads the Flag Smashers in The Falcon and the Winter Soldier?",
+"a": "Karli Morgenthau",
+"w": [
+"Sharon Carter",
+"Valentina Allegra de Fontaine",
+"Ayo"
+],
+"d": 2
+},
+{
+"q": "Who played Helmut Zemo in Captain America: Civil War?",
+"a": "Daniel Bruhl",
+"w": [
+"Mads Mikkelsen",
+"Christoph Waltz",
+"Tim Roth"
+],
+"d": 3
+},
+{
+"q": "In Captain America: Civil War, what legal document divides the Avengers?",
+"a": "The Sokovia Accords",
+"w": [
+"The Superhuman Registration Act",
+"The Treaty of Wakanda",
+"The Avengers Protocol"
+],
+"d": 2
+},
+{
+"q": "In Captain America: Civil War, which hero leads the team opposing government oversight?",
+"a": "Captain America",
+"w": [
+"Iron Man",
+"Black Panther",
+"Vision"
+],
+"d": 1
+},
+{
+"q": "In which film did Tom Holland's Spider-Man make his MCU debut?",
+"a": "Captain America: Civil War",
+"w": [
+"Avengers: Age of Ultron",
+"Spider-Man: Homecoming",
+"Iron Man 3"
+],
+"d": 2
+},
+{
+"q": "In which film did Black Panther make his MCU debut?",
+"a": "Captain America: Civil War",
+"w": [
+"Black Panther",
+"Avengers: Age of Ultron",
+"Avengers: Infinity War"
+],
+"d": 2
+},
+{
+"q": "Who is T'Challa's father, killed in a bombing at the United Nations?",
+"a": "T'Chaka",
+"w": [
+"N'Jobu",
+"M'Baku",
+"Zuri"
+],
+"d": 2
+},
+{
+"q": "Who is Erik Killmonger's father in Black Panther?",
+"a": "N'Jobu",
+"w": [
+"T'Chaka",
+"Zuri",
+"W'Kabi"
+],
+"d": 3
+},
+{
+"q": "Who played Erik Killmonger in Black Panther?",
+"a": "Michael B. Jordan",
+"w": [
+"Chadwick Boseman",
+"Winston Duke",
+"Sterling K. Brown"
+],
+"d": 1
+},
+{
+"q": "What is Erik Killmonger's Wakandan birth name?",
+"a": "N'Jadaka",
+"w": [
+"N'Jobu",
+"W'Kabi",
+"M'Baku"
+],
+"d": 3
+},
+{
+"q": "What is the name of T'Challa's genius younger sister?",
+"a": "Shuri",
+"w": [
+"Nakia",
+"Okoye",
+"Ramonda"
+],
+"d": 1
+},
+{
+"q": "Who is the general of the Dora Milaje in Black Panther?",
+"a": "Okoye",
+"w": [
+"Nakia",
+"Ayo",
+"Shuri"
+],
+"d": 2
+},
+{
+"q": "Who played Okoye in Black Panther?",
+"a": "Danai Gurira",
+"w": [
+"Lupita Nyong'o",
+"Letitia Wright",
+"Angela Bassett"
+],
+"d": 3
+},
+{
+"q": "Who played Shuri in Black Panther?",
+"a": "Letitia Wright",
+"w": [
+"Lupita Nyong'o",
+"Danai Gurira",
+"Tessa Thompson"
+],
+"d": 2
+},
+{
+"q": "What plant gives the Black Panther his powers?",
+"a": "The heart-shaped herb",
+"w": [
+"The vibranium lily",
+"The panther root",
+"The moon orchid"
+],
+"d": 2
+},
+{
+"q": "Who leads Wakanda's mountain-dwelling Jabari tribe?",
+"a": "M'Baku",
+"w": [
+"W'Kabi",
+"Zuri",
+"N'Jobu"
+],
+"d": 3
+},
+{
+"q": "What is the name of the underwater kingdom in Black Panther: Wakanda Forever?",
+"a": "Talokan",
+"w": [
+"Atlantis",
+"Lemuria",
+"Attilan"
+],
+"d": 2
+},
+{
+"q": "Who rules the underwater kingdom in Wakanda Forever?",
+"a": "Namor",
+"w": [
+"Attuma",
+"Tiger Shark",
+"Orka"
+],
+"d": 2
+},
+{
+"q": "Who takes up the mantle of Black Panther in Wakanda Forever?",
+"a": "Shuri",
+"w": [
+"Okoye",
+"Nakia",
+"M'Baku"
+],
+"d": 2
+},
+{
+"q": "In Infinity War, Thor's new axe Stormbreaker is forged on which world?",
+"a": "Nidavellir",
+"w": [
+"Asgard",
+"Sakaar",
+"Vanaheim"
+],
+"d": 2
+},
+{
+"q": "In the MCU, who forged the Infinity Gauntlet for Thanos?",
+"a": "Eitri",
+"w": [
+"Ebony Maw",
+"The Collector",
+"Hela"
+],
+"d": 3
+},
+{
+"q": "Who destroys Thor's right eye in Thor: Ragnarok?",
+"a": "Hela",
+"w": [
+"Surtur",
+"Loki",
+"The Hulk"
+],
+"d": 2
+},
+{
+"q": "Which fire demon destroys Asgard at the climax of Thor: Ragnarok?",
+"a": "Surtur",
+"w": [
+"Ymir",
+"Malekith",
+"Kurse"
+],
+"d": 2
+},
+{
+"q": "Who is the Dark Elf villain of Thor: The Dark World?",
+"a": "Malekith",
+"w": [
+"Surtur",
+"Kurse",
+"Laufey"
+],
+"d": 2
+},
+{
+"q": "Who is the villain of Thor: Love and Thunder?",
+"a": "Gorr the God Butcher",
+"w": [
+"Hela",
+"Zeus",
+"Knull"
+],
+"d": 2
+},
+{
+"q": "Who played Gorr the God Butcher?",
+"a": "Christian Bale",
+"w": [
+"Russell Crowe",
+"Jared Leto",
+"Matt Damon"
+],
+"d": 3
+},
+{
+"q": "Who played Zeus in Thor: Love and Thunder?",
+"a": "Russell Crowe",
+"w": [
+"Christian Bale",
+"Anthony Hopkins",
+"Liam Neeson"
+],
+"d": 3
+},
+{
+"q": "Who becomes the Mighty Thor in Thor: Love and Thunder?",
+"a": "Jane Foster",
+"w": [
+"Valkyrie",
+"Sif",
+"Darcy Lewis"
+],
+"d": 2
+},
+{
+"q": "Who does Thor leave in charge as ruler of New Asgard at the end of Endgame?",
+"a": "Valkyrie",
+"w": [
+"Korg",
+"Heimdall",
+"Sif"
+],
+"d": 2
+},
+{
+"q": "Who played Valkyrie in Thor: Ragnarok?",
+"a": "Tessa Thompson",
+"w": [
+"Zoe Saldana",
+"Gemma Chan",
+"Danai Gurira"
+],
+"d": 1
+},
+{
+"q": "Which director also voices the rock-creature Korg?",
+"a": "Taika Waititi",
+"w": [
+"James Gunn",
+"Jon Favreau",
+"Sam Raimi"
+],
+"d": 3
+},
+{
+"q": "Who directed the first Iron Man film?",
+"a": "Jon Favreau",
+"w": [
+"Joss Whedon",
+"Shane Black",
+"Kenneth Branagh"
+],
+"d": 2
+},
+{
+"q": "Iron Man director Jon Favreau also plays which character?",
+"a": "Happy Hogan",
+"w": [
+"Phil Coulson",
+"Justin Hammer",
+"Ned Leeds"
+],
+"d": 3
+},
+{
+"q": "Who wrote and directed The Avengers (2012)?",
+"a": "Joss Whedon",
+"w": [
+"The Russo brothers",
+"Jon Favreau",
+"James Gunn"
+],
+"d": 2
+},
+{
+"q": "Who directed Avengers: Infinity War and Avengers: Endgame?",
+"a": "Anthony and Joe Russo",
+"w": [
+"Joss Whedon",
+"James Gunn",
+"Taika Waititi"
+],
+"d": 2
+},
+{
+"q": "Who directed the first Thor film in 2011?",
+"a": "Kenneth Branagh",
+"w": [
+"Alan Taylor",
+"Taika Waititi",
+"Joe Johnston"
+],
+"d": 3
+},
+{
+"q": "Who directed Black Panther (2018)?",
+"a": "Ryan Coogler",
+"w": [
+"Jordan Peele",
+"Ava DuVernay",
+"Barry Jenkins"
+],
+"d": 3
+},
+{
+"q": "Who directed the Guardians of the Galaxy trilogy?",
+"a": "James Gunn",
+"w": [
+"Taika Waititi",
+"Peyton Reed",
+"Jon Watts"
+],
+"d": 3
+},
+{
+"q": "Who directed the 2002 Spider-Man starring Tobey Maguire?",
+"a": "Sam Raimi",
+"w": [
+"Marc Webb",
+"Jon Watts",
+"Bryan Singer"
+],
+"d": 2
+},
+{
+"q": "Who directed the first X-Men film in 2000?",
+"a": "Bryan Singer",
+"w": [
+"Brett Ratner",
+"Matthew Vaughn",
+"Sam Raimi"
+],
+"d": 3
+},
+{
+"q": "Who directed Doctor Strange in the Multiverse of Madness?",
+"a": "Sam Raimi",
+"w": [
+"Scott Derrickson",
+"Jon Watts",
+"Chloe Zhao"
+],
+"d": 3
+},
+{
+"q": "Which Oscar-winning director made Eternals?",
+"a": "Chloe Zhao",
+"w": [
+"Cate Shortland",
+"Destin Daniel Cretton",
+"Nia DaCosta"
+],
+"d": 3
+},
+{
+"q": "Who directed Shang-Chi and the Legend of the Ten Rings?",
+"a": "Destin Daniel Cretton",
+"w": [
+"Chloe Zhao",
+"Ryan Coogler",
+"Jon Watts"
+],
+"d": 3
+},
+{
+"q": "Who directed Black Widow (2021)?",
+"a": "Cate Shortland",
+"w": [
+"Anna Boden",
+"Chloe Zhao",
+"Nia DaCosta"
+],
+"d": 3
+},
+{
+"q": "Who directed The Marvels (2023)?",
+"a": "Nia DaCosta",
+"w": [
+"Cate Shortland",
+"Anna Boden",
+"Chloe Zhao"
+],
+"d": 3
+},
+{
+"q": "Which producer led Marvel Studios as president through the creation of the MCU?",
+"a": "Kevin Feige",
+"w": [
+"Stan Lee",
+"Ike Perlmutter",
+"Bob Iger"
+],
+"d": 1
+},
+{
+"q": "Which company bought Marvel Entertainment in 2009?",
+"a": "The Walt Disney Company",
+"w": [
+"Sony",
+"Warner Bros.",
+"Comcast"
+],
+"d": 2
+},
+{
+"q": "Which studio co-produced the Tom Holland Spider-Man films with Marvel Studios?",
+"a": "Sony Pictures",
+"w": [
+"20th Century Fox",
+"Universal Pictures",
+"Paramount Pictures"
+],
+"d": 2
+},
+{
+"q": "Which studio made the X-Men film series from 2000 to 2019?",
+"a": "20th Century Fox",
+"w": [
+"Sony Pictures",
+"Universal Pictures",
+"Lionsgate"
+],
+"d": 2
+},
+{
+"q": "Which studio originally distributed Iron Man (2008)?",
+"a": "Paramount Pictures",
+"w": [
+"Universal Pictures",
+"Sony Pictures",
+"Warner Bros."
+],
+"d": 3
+},
+{
+"q": "Stan Lee co-created Spider-Man with which artist?",
+"a": "Steve Ditko",
+"w": [
+"Jack Kirby",
+"John Romita Sr.",
+"Jim Steranko"
+],
+"d": 3
+},
+{
+"q": "In which comic did Spider-Man first appear?",
+"a": "Amazing Fantasy #15",
+"w": [
+"The Amazing Spider-Man #1",
+"Tales of Suspense #39",
+"Strange Tales #110"
+],
+"d": 2
+},
+{
+"q": "In what year did Spider-Man make his comic book debut?",
+"a": "1962",
+"w": [
+"1958",
+"1966",
+"1970"
+],
+"d": 2
+},
+{
+"q": "In which comic series did Iron Man first appear?",
+"a": "Tales of Suspense",
+"w": [
+"Journey into Mystery",
+"Tales to Astonish",
+"Strange Tales"
+],
+"d": 3
+},
+{
+"q": "Thor first appeared in issue #83 of which comic?",
+"a": "Journey into Mystery",
+"w": [
+"Tales of Suspense",
+"Tales to Astonish",
+"Strange Tales"
+],
+"d": 3
+},
+{
+"q": "Doctor Strange made his debut in 1963 in which comic series?",
+"a": "Strange Tales",
+"w": [
+"Tales of Suspense",
+"Journey into Mystery",
+"Amazing Fantasy"
+],
+"d": 3
+},
+{
+"q": "Wolverine's first full appearance was in issue #181 of which comic?",
+"a": "The Incredible Hulk",
+"w": [
+"X-Men",
+"Giant-Size X-Men",
+"Marvel Team-Up"
+],
+"d": 3
+},
+{
+"q": "What is Captain America famously doing on the cover of Captain America Comics #1 (1941)?",
+"a": "Punching Hitler",
+"w": [
+"Saluting the flag",
+"Lifting a tank",
+"Fighting the Red Skull"
+],
+"d": 2
+},
+{
+"q": "Who created Captain America in 1940?",
+"a": "Joe Simon and Jack Kirby",
+"w": [
+"Stan Lee and Jack Kirby",
+"Stan Lee and Steve Ditko",
+"Bill Everett and Carl Burgos"
+],
+"d": 3
+},
+{
+"q": "What was Marvel's company name when it published its first comic in 1939?",
+"a": "Timely Comics",
+"w": [
+"Atlas Comics",
+"Fawcett Comics",
+"Quality Comics"
+],
+"d": 2
+},
+{
+"q": "In what year did The Fantastic Four #1 launch the modern Marvel era?",
+"a": "1961",
+"w": [
+"1959",
+"1963",
+"1965"
+],
+"d": 3
+},
+{
+"q": "Mr. Fantastic, the Invisible Woman, the Human Torch and the Thing form which team?",
+"a": "The Fantastic Four",
+"w": [
+"The X-Men",
+"The Inhumans",
+"The Defenders"
+],
+"d": 1
+},
+{
+"q": "What is Mr. Fantastic's real name?",
+"a": "Reed Richards",
+"w": [
+"Johnny Storm",
+"Ben Grimm",
+"Victor von Doom"
+],
+"d": 3
+},
+{
+"q": "What is the Thing's famous battle cry?",
+"a": "It's clobberin' time!",
+"w": [
+"Flame on!",
+"Hulk smash!",
+"Avengers assemble!"
+],
+"d": 2
+},
+{
+"q": "Which word did Stan Lee use as his signature sign-off?",
+"a": "Excelsior!",
+"w": [
+"Shazam!",
+"Kapow!",
+"Cowabunga!"
+],
+"d": 2
+},
+{
+"q": "Doctor Doom rules which fictional European country?",
+"a": "Latveria",
+"w": [
+"Sokovia",
+"Genosha",
+"Symkaria"
+],
+"d": 2
+},
+{
+"q": "What is Doctor Doom's real name?",
+"a": "Victor von Doom",
+"w": [
+"Reed Richards",
+"Otto Octavius",
+"Norman Osborn"
+],
+"d": 2
+},
+{
+"q": "What is the Invisible Woman's real name?",
+"a": "Susan Storm",
+"w": [
+"Jean Grey",
+"Janet van Dyne",
+"Jennifer Walters"
+],
+"d": 2
+},
+{
+"q": "Johnny Storm is better known as which flaming hero?",
+"a": "The Human Torch",
+"w": [
+"Firestar",
+"Ghost Rider",
+"Sunfire"
+],
+"d": 1
+},
+{
+"q": "What is the Thing's real name?",
+"a": "Ben Grimm",
+"w": [
+"Johnny Storm",
+"Reed Richards",
+"Bruce Banner"
+],
+"d": 2
+},
+{
+"q": "Which planet-devouring cosmic being is heralded by the Silver Surfer?",
+"a": "Galactus",
+"w": [
+"Thanos",
+"Ego",
+"Dormammu"
+],
+"d": 3
+},
+{
+"q": "What is the Silver Surfer's real name?",
+"a": "Norrin Radd",
+"w": [
+"Adam Warlock",
+"Mar-Vell",
+"Richard Rider"
+],
+"d": 3
+},
+{
+"q": "What was Stan Lee's birth name?",
+"a": "Stanley Lieber",
+"w": [
+"Stanley Kurtzberg",
+"Stanley Liebowitz",
+"Stanley Lehrman"
+],
+"d": 3
+},
+{
+"q": "Which famous Marvel artist was nicknamed The King?",
+"a": "Jack Kirby",
+"w": [
+"Steve Ditko",
+"John Buscema",
+"John Romita Sr."
+],
+"d": 2
+},
+{
+"q": "What was Jack Kirby's birth name?",
+"a": "Jacob Kurtzberg",
+"w": [
+"Jacob Kirschner",
+"Jack Lieber",
+"Jacob Kaufman"
+],
+"d": 3
+},
+{
+"q": "Who co-created Doctor Strange with Stan Lee?",
+"a": "Steve Ditko",
+"w": [
+"Jack Kirby",
+"John Buscema",
+"Gene Colan"
+],
+"d": 3
+},
+{
+"q": "Which writer is credited with co-creating Wolverine?",
+"a": "Len Wein",
+"w": [
+"Chris Claremont",
+"Stan Lee",
+"Frank Miller"
+],
+"d": 3
+},
+{
+"q": "Which writer's long X-Men run from 1975 to 1991 included the Dark Phoenix Saga?",
+"a": "Chris Claremont",
+"w": [
+"Len Wein",
+"Grant Morrison",
+"Brian Michael Bendis"
+],
+"d": 3
+},
+{
+"q": "Which villain is responsible for Gwen Stacy's death in the famous 1973 comic?",
+"a": "Green Goblin",
+"w": [
+"Doctor Octopus",
+"Venom",
+"Kraven the Hunter"
+],
+"d": 2
+},
+{
+"q": "Which comic creators introduced Deadpool in 1991?",
+"a": "Rob Liefeld and Fabian Nicieza",
+"w": [
+"Stan Lee and Jack Kirby",
+"Todd McFarlane and David Michelinie",
+"Chris Claremont and Jim Lee"
+],
+"d": 3
+},
+{
+"q": "What is Deadpool's real name?",
+"a": "Wade Wilson",
+"w": [
+"Slade Wilson",
+"Wade Winston",
+"Nathan Summers"
+],
+"d": 2
+},
+{
+"q": "Which 2018 animated film starring Miles Morales won the Oscar for Best Animated Feature?",
+"a": "Spider-Man: Into the Spider-Verse",
+"w": [
+"Spider-Man: Across the Spider-Verse",
+"Incredibles 2",
+"Big Hero 6"
+],
+"d": 2
+},
+{
+"q": "Which Disney animated film is based on a Marvel Comics team?",
+"a": "Big Hero 6",
+"w": [
+"Bolt",
+"Zootopia",
+"Wreck-It Ralph"
+],
+"d": 2
+},
+{
+"q": "Who voices Spider-Man Noir in Spider-Man: Into the Spider-Verse?",
+"a": "Nicolas Cage",
+"w": [
+"John Mulaney",
+"Jake Johnson",
+"Oscar Isaac"
+],
+"d": 3
+},
+{
+"q": "Who voices Miles Morales in the Spider-Verse films?",
+"a": "Shameik Moore",
+"w": [
+"Jake Johnson",
+"Mahershala Ali",
+"Brian Tyree Henry"
+],
+"d": 3
+},
+{
+"q": "In Into the Spider-Verse, who is Miles's uncle, secretly the Prowler?",
+"a": "Aaron Davis",
+"w": [
+"Jefferson Davis",
+"Ben Parker",
+"Lonnie Lincoln"
+],
+"d": 3
+},
+{
+"q": "Which crime boss builds the dimension-breaching collider in Into the Spider-Verse?",
+"a": "Kingpin",
+"w": [
+"Doctor Octopus",
+"Green Goblin",
+"Tombstone"
+],
+"d": 3
+},
+{
+"q": "Which portal-making villain appears in Spider-Man: Across the Spider-Verse?",
+"a": "The Spot",
+"w": [
+"Kingpin",
+"The Prowler",
+"The Vulture"
+],
+"d": 2
+},
+{
+"q": "Who played Spider-Man in Sam Raimi's 2002 film?",
+"a": "Tobey Maguire",
+"w": [
+"Andrew Garfield",
+"Tom Holland",
+"Jake Gyllenhaal"
+],
+"d": 1
+},
+{
+"q": "Who played Spider-Man in The Amazing Spider-Man (2012)?",
+"a": "Andrew Garfield",
+"w": [
+"Tobey Maguire",
+"Tom Holland",
+"Logan Lerman"
+],
+"d": 1
+},
+{
+"q": "Which villain does Spider-Man face in the 2002 film Spider-Man?",
+"a": "Green Goblin",
+"w": [
+"Doctor Octopus",
+"Sandman",
+"Venom"
+],
+"d": 1
+},
+{
+"q": "Who played the Green Goblin in Spider-Man (2002)?",
+"a": "Willem Dafoe",
+"w": [
+"Alfred Molina",
+"Thomas Haden Church",
+"J.K. Simmons"
+],
+"d": 2
+},
+{
+"q": "Which villain does Spider-Man face in Spider-Man 2 (2004)?",
+"a": "Doctor Octopus",
+"w": [
+"Green Goblin",
+"Sandman",
+"The Lizard"
+],
+"d": 1
+},
+{
+"q": "Who played Doctor Octopus in Spider-Man 2 (2004)?",
+"a": "Alfred Molina",
+"w": [
+"Willem Dafoe",
+"Jamie Foxx",
+"Rhys Ifans"
+],
+"d": 3
+},
+{
+"q": "Who played Eddie Brock/Venom in Spider-Man 3 (2007)?",
+"a": "Topher Grace",
+"w": [
+"Tom Hardy",
+"Thomas Haden Church",
+"James Franco"
+],
+"d": 3
+},
+{
+"q": "Which reptilian villain faces Spider-Man in The Amazing Spider-Man (2012)?",
+"a": "The Lizard",
+"w": [
+"Electro",
+"Rhino",
+"Scorpion"
+],
+"d": 2
+},
+{
+"q": "Who played Electro in The Amazing Spider-Man 2?",
+"a": "Jamie Foxx",
+"w": [
+"Paul Giamatti",
+"Dane DeHaan",
+"Rhys Ifans"
+],
+"d": 3
+},
+{
+"q": "Who played newspaper boss J. Jonah Jameson in the Raimi and MCU films?",
+"a": "J.K. Simmons",
+"w": [
+"Bryan Cranston",
+"Willem Dafoe",
+"Kevin Spacey"
+],
+"d": 1
+},
+{
+"q": "What is the name of J. Jonah Jameson's newspaper?",
+"a": "The Daily Bugle",
+"w": [
+"The Daily Planet",
+"The New York Bulletin",
+"The Daily Globe"
+],
+"d": 1
+},
+{
+"q": "In the Raimi films, who tells Peter that with great power comes great responsibility?",
+"a": "Uncle Ben",
+"w": [
+"Aunt May",
+"Norman Osborn",
+"Mary Jane"
+],
+"d": 1
+},
+{
+"q": "What is the first name of Peter Parker's aunt?",
+"a": "May",
+"w": [
+"June",
+"Anna",
+"Martha"
+],
+"d": 1
+},
+{
+"q": "What Queens street address is classically home to Peter Parker?",
+"a": "20 Ingram Street",
+"w": [
+"177A Bleecker Street",
+"42 Wallaby Way",
+"1407 Graymalkin Lane"
+],
+"d": 3
+},
+{
+"q": "Who is the main villain of Spider-Man: Homecoming?",
+"a": "The Vulture",
+"w": [
+"Mysterio",
+"The Shocker",
+"The Scorpion"
+],
+"d": 2
+},
+{
+"q": "Who played the Vulture in Spider-Man: Homecoming?",
+"a": "Michael Keaton",
+"w": [
+"Jake Gyllenhaal",
+"Michael Douglas",
+"Michael Shannon"
+],
+"d": 2
+},
+{
+"q": "Who is the main villain of Spider-Man: Far From Home?",
+"a": "Mysterio",
+"w": [
+"The Vulture",
+"Electro",
+"The Chameleon"
+],
+"d": 2
+},
+{
+"q": "Who played Mysterio in Spider-Man: Far From Home?",
+"a": "Jake Gyllenhaal",
+"w": [
+"Michael Keaton",
+"Benedict Cumberbatch",
+"Ethan Hawke"
+],
+"d": 3
+},
+{
+"q": "What is Mysterio's real name?",
+"a": "Quentin Beck",
+"w": [
+"Adrian Toomes",
+"Max Dillon",
+"Herman Schultz"
+],
+"d": 3
+},
+{
+"q": "Who is Peter Parker's best friend in the Tom Holland Spider-Man films?",
+"a": "Ned Leeds",
+"w": [
+"Harry Osborn",
+"Flash Thompson",
+"Miles Morales"
+],
+"d": 1
+},
+{
+"q": "Which character does Zendaya play in the Tom Holland Spider-Man films?",
+"a": "MJ",
+"w": [
+"Gwen Stacy",
+"Liz Toomes",
+"Betty Brant"
+],
+"d": 1
+},
+{
+"q": "Which two earlier Spider-Man actors return alongside Tom Holland in No Way Home?",
+"a": "Tobey Maguire and Andrew Garfield",
+"w": [
+"Tobey Maguire and Jake Johnson",
+"Andrew Garfield and Shameik Moore",
+"Nicholas Hammond and Tobey Maguire"
+],
+"d": 1
+},
+{
+"q": "In No Way Home, whose botched spell rips open the multiverse?",
+"a": "Doctor Strange",
+"w": [
+"Wong",
+"Scarlet Witch",
+"Loki"
+],
+"d": 2
+},
+{
+"q": "Which villain exposes Spider-Man's identity in the Far From Home post-credits scene?",
+"a": "Mysterio",
+"w": [
+"The Vulture",
+"Kingpin",
+"Norman Osborn"
+],
+"d": 2
+},
+{
+"q": "What AI system does Tony Stark leave to Peter Parker in his special glasses?",
+"a": "E.D.I.T.H.",
+"w": [
+"Karen",
+"F.R.I.D.A.Y.",
+"J.A.R.V.I.S."
+],
+"d": 2
+},
+{
+"q": "What does Peter name the AI in his Homecoming suit?",
+"a": "Karen",
+"w": [
+"E.D.I.T.H.",
+"F.R.I.D.A.Y.",
+"Jocasta"
+],
+"d": 2
+},
+{
+"q": "According to Tony Stark, what does E.D.I.T.H. stand for?",
+"a": "Even Dead I'm The Hero",
+"w": [
+"Every Defense In The House",
+"Enhanced Drone Interface Targeting Hub",
+"Electronic Defense Intelligence Tactical Hub"
+],
+"d": 3
+},
+{
+"q": "Who plays Eddie Brock in Venom (2018)?",
+"a": "Tom Hardy",
+"w": [
+"Topher Grace",
+"Riz Ahmed",
+"Woody Harrelson"
+],
+"d": 1
+},
+{
+"q": "Which serial killer becomes Carnage in Venom: Let There Be Carnage?",
+"a": "Cletus Kasady",
+"w": [
+"Eddie Brock",
+"Carlton Drake",
+"Mac Gargan"
+],
+"d": 2
+},
+{
+"q": "What is Professor X's full name?",
+"a": "Charles Xavier",
+"w": [
+"Erik Lehnsherr",
+"Scott Summers",
+"Hank McCoy"
+],
+"d": 1
+},
+{
+"q": "What name does Magneto go by in the X-Men films?",
+"a": "Erik Lehnsherr",
+"w": [
+"Charles Xavier",
+"Victor Creed",
+"Kurt Wagner"
+],
+"d": 1
+},
+{
+"q": "Who played Professor X in X-Men (2000)?",
+"a": "Patrick Stewart",
+"w": [
+"Ian McKellen",
+"James McAvoy",
+"Michael Fassbender"
+],
+"d": 1
+},
+{
+"q": "Who played Magneto in X-Men (2000)?",
+"a": "Ian McKellen",
+"w": [
+"Patrick Stewart",
+"Michael Fassbender",
+"Anthony Hopkins"
+],
+"d": 1
+},
+{
+"q": "Who played the young Magneto in X-Men: First Class?",
+"a": "Michael Fassbender",
+"w": [
+"James McAvoy",
+"Nicholas Hoult",
+"Kevin Bacon"
+],
+"d": 2
+},
+{
+"q": "Who played the young Charles Xavier in X-Men: First Class?",
+"a": "James McAvoy",
+"w": [
+"Michael Fassbender",
+"Nicholas Hoult",
+"Tom Hardy"
+],
+"d": 3
+},
+{
+"q": "Which villain did Kevin Bacon play in X-Men: First Class?",
+"a": "Sebastian Shaw",
+"w": [
+"Mister Sinister",
+"Apocalypse",
+"Bolivar Trask"
+],
+"d": 3
+},
+{
+"q": "What is the name of Professor X's school for mutants?",
+"a": "Xavier's School for Gifted Youngsters",
+"w": [
+"Westchester Academy for Mutants",
+"Charles Xavier Prep",
+"Genosha Academy"
+],
+"d": 1
+},
+{
+"q": "In which New York county is the X-Mansion located?",
+"a": "Westchester County",
+"w": [
+"Nassau County",
+"Suffolk County",
+"Dutchess County"
+],
+"d": 3
+},
+{
+"q": "Which X-Man can control the weather?",
+"a": "Storm",
+"w": [
+"Rogue",
+"Jubilee",
+"Psylocke"
+],
+"d": 1
+},
+{
+"q": "Who played Storm in X-Men (2000)?",
+"a": "Halle Berry",
+"w": [
+"Angela Bassett",
+"Zoe Saldana",
+"Alexandra Shipp"
+],
+"d": 2
+},
+{
+"q": "What is Cyclops's real name?",
+"a": "Scott Summers",
+"w": [
+"Alex Summers",
+"Bobby Drake",
+"Warren Worthington"
+],
+"d": 2
+},
+{
+"q": "What is Iceman's real name?",
+"a": "Bobby Drake",
+"w": [
+"Scott Summers",
+"Kitty Pryde",
+"Hank McCoy"
+],
+"d": 3
+},
+{
+"q": "Which X-Man absorbs others' powers through skin contact?",
+"a": "Rogue",
+"w": [
+"Mystique",
+"Jubilee",
+"Shadowcat"
+],
+"d": 1
+},
+{
+"q": "Who played Mystique in X-Men (2000)?",
+"a": "Rebecca Romijn",
+"w": [
+"Jennifer Lawrence",
+"Famke Janssen",
+"Anna Paquin"
+],
+"d": 3
+},
+{
+"q": "Who played the young Mystique in X-Men: First Class?",
+"a": "Jennifer Lawrence",
+"w": [
+"Rebecca Romijn",
+"Sophie Turner",
+"Olivia Munn"
+],
+"d": 1
+},
+{
+"q": "What is the name of Jean Grey's fiery cosmic alter ego?",
+"a": "Phoenix",
+"w": [
+"Firestar",
+"Dazzler",
+"White Queen"
+],
+"d": 2
+},
+{
+"q": "Which X-Man did Sophie Turner play?",
+"a": "Jean Grey",
+"w": [
+"Storm",
+"Rogue",
+"Psylocke"
+],
+"d": 2
+},
+{
+"q": "Which blue-furred X-Man is a brilliant scientist?",
+"a": "Beast",
+"w": [
+"Nightcrawler",
+"Mystique",
+"Toad"
+],
+"d": 1
+},
+{
+"q": "Which German X-Man teleports with a puff of smoke?",
+"a": "Nightcrawler",
+"w": [
+"Beast",
+"Colossus",
+"Blink"
+],
+"d": 2
+},
+{
+"q": "Which Russian X-Man can turn his body into organic steel?",
+"a": "Colossus",
+"w": [
+"Omega Red",
+"Juggernaut",
+"Darkstar"
+],
+"d": 2
+},
+{
+"q": "The Juggernaut is the stepbrother of which X-Men character?",
+"a": "Professor X",
+"w": [
+"Magneto",
+"Cyclops",
+"Wolverine"
+],
+"d": 2
+},
+{
+"q": "Which time-traveling soldier joins the fight in Deadpool 2?",
+"a": "Cable",
+"w": [
+"Bishop",
+"Domino",
+"Shatterstar"
+],
+"d": 2
+},
+{
+"q": "Which actor played both Thanos and Cable?",
+"a": "Josh Brolin",
+"w": [
+"Dave Bautista",
+"Ryan Reynolds",
+"Ron Perlman"
+],
+"d": 2
+},
+{
+"q": "In what year was Deadpool and Wolverine released?",
+"a": "2024",
+"w": [
+"2022",
+"2023",
+"2025"
+],
+"d": 2
+},
+{
+"q": "What is the name of Deadpool's girlfriend in the first Deadpool film?",
+"a": "Vanessa",
+"w": [
+"Domino",
+"Blind Al",
+"Copycat"
+],
+"d": 2
+},
+{
+"q": "How many claws does Wolverine have on each hand?",
+"a": "Three",
+"w": [
+"Two",
+"Four",
+"Five"
+],
+"d": 1
+},
+{
+"q": "What is Wolverine's birth name in the comics?",
+"a": "James Howlett",
+"w": [
+"James Hudson",
+"Victor Creed",
+"John Logan"
+],
+"d": 3
+},
+{
+"q": "What is the real name of Sabretooth?",
+"a": "Victor Creed",
+"w": [
+"Cain Marko",
+"Erik Lehnsherr",
+"Fred Dukes"
+],
+"d": 3
+},
+{
+"q": "Who is the young mutant girl with claws in Logan (2017)?",
+"a": "Laura, aka X-23",
+"w": [
+"Jubilee",
+"Rogue",
+"Kitty Pryde"
+],
+"d": 2
+},
+{
+"q": "In what year did The X-Men #1 first hit newsstands?",
+"a": "1963",
+"w": [
+"1961",
+"1966",
+"1970"
+],
+"d": 3
+},
+{
+"q": "Which of these was NOT one of the original five X-Men in 1963?",
+"a": "Wolverine",
+"w": [
+"Cyclops",
+"Iceman",
+"Angel"
+],
+"d": 2
+},
+{
+"q": "Who played the ancient mutant villain in X-Men: Apocalypse?",
+"a": "Oscar Isaac",
+"w": [
+"Michael Fassbender",
+"Kevin Bacon",
+"Evan Peters"
+],
+"d": 3
+},
+{
+"q": "Who played Quicksilver in the Fox X-Men films?",
+"a": "Evan Peters",
+"w": [
+"Aaron Taylor-Johnson",
+"Nicholas Hoult",
+"Tye Sheridan"
+],
+"d": 3
+},
+{
+"q": "Aaron Taylor-Johnson played Quicksilver in which film?",
+"a": "Avengers: Age of Ultron",
+"w": [
+"X-Men: Days of Future Past",
+"Captain America: Civil War",
+"X-Men: Apocalypse"
+],
+"d": 3
+},
+{
+"q": "Who is Quicksilver's twin sister?",
+"a": "Scarlet Witch",
+"w": [
+"Polaris",
+"Mystique",
+"Black Widow"
+],
+"d": 1
+},
+{
+"q": "In which sitcom-style town is WandaVision set?",
+"a": "Westview",
+"w": [
+"Smallville",
+"Riverdale",
+"Pleasantville"
+],
+"d": 2
+},
+{
+"q": "Which nosy neighbor is revealed to be a witch in WandaVision?",
+"a": "Agatha Harkness",
+"w": [
+"Monica Rambeau",
+"Dottie Jones",
+"Darcy Lewis"
+],
+"d": 1
+},
+{
+"q": "In the Loki series, which organization arrests Loki for crimes against the timeline?",
+"a": "Time Variance Authority",
+"w": [
+"S.W.O.R.D.",
+"S.H.I.E.L.D.",
+"Damage Control"
+],
+"d": 2
+},
+{
+"q": "Which character does Owen Wilson play in the Loki series?",
+"a": "Mobius",
+"w": [
+"He Who Remains",
+"Hunter B-15",
+"Casey"
+],
+"d": 3
+},
+{
+"q": "What is the name of the TVA's animated clock mascot in Loki?",
+"a": "Miss Minutes",
+"w": [
+"Miss Hours",
+"Tick-Tock",
+"Lady Time"
+],
+"d": 2
+},
+{
+"q": "Who is revealed at the end of time in Loki season one?",
+"a": "He Who Remains",
+"w": [
+"Mephisto",
+"The Living Tribunal",
+"Dormammu"
+],
+"d": 2
+},
+{
+"q": "What is the name of the female Loki variant in the Loki series?",
+"a": "Sylvie",
+"w": [
+"Lady Sif",
+"Enchantress",
+"Hela"
+],
+"d": 2
+},
+{
+"q": "Which young archer does Clint Barton mentor in the Hawkeye series?",
+"a": "Kate Bishop",
+"w": [
+"Yelena Belova",
+"Maya Lopez",
+"Laura Barton"
+],
+"d": 2
+},
+{
+"q": "Which deaf warrior first appeared in Hawkeye before getting her own series, Echo?",
+"a": "Maya Lopez",
+"w": [
+"Kate Bishop",
+"Yelena Belova",
+"Laura Barton"
+],
+"d": 2
+},
+{
+"q": "During which holiday season is the Hawkeye series set?",
+"a": "Christmas",
+"w": [
+"Halloween",
+"Thanksgiving",
+"Fourth of July"
+],
+"d": 1
+},
+{
+"q": "What Broadway show about Captain America does Clint watch in Hawkeye?",
+"a": "Rogers: The Musical",
+"w": [
+"Shield of Liberty",
+"Star-Spangled Man",
+"Cap! The Musical"
+],
+"d": 2
+},
+{
+"q": "In Moon Knight, Steven Grant works in a museum gift shop in which city?",
+"a": "London",
+"w": [
+"Cairo",
+"New York",
+"Chicago"
+],
+"d": 2
+},
+{
+"q": "Which Egyptian moon god is bound to Moon Knight?",
+"a": "Khonshu",
+"w": [
+"Anubis",
+"Ammit",
+"Osiris"
+],
+"d": 2
+},
+{
+"q": "What is Ms. Marvel's real name?",
+"a": "Kamala Khan",
+"w": [
+"Riri Williams",
+"Kate Bishop",
+"America Chavez"
+],
+"d": 1
+},
+{
+"q": "Kamala Khan lives in Jersey City in which state?",
+"a": "New Jersey",
+"w": [
+"New York",
+"Pennsylvania",
+"Delaware"
+],
+"d": 2
+},
+{
+"q": "What is She-Hulk's real name?",
+"a": "Jennifer Walters",
+"w": [
+"Betty Ross",
+"Janet van Dyne",
+"Darcy Lewis"
+],
+"d": 1
+},
+{
+"q": "What is She-Hulk's day job?",
+"a": "Lawyer",
+"w": [
+"Doctor",
+"Journalist",
+"Accountant"
+],
+"d": 1
+},
+{
+"q": "Which cosmic being narrates the animated series What If...?",
+"a": "The Watcher",
+"w": [
+"The Collector",
+"The Living Tribunal",
+"Eternity"
+],
+"d": 2
+},
+{
+"q": "In What If...?, who takes the super-soldier serum instead of Steve Rogers?",
+"a": "Peggy Carter",
+"w": [
+"Bucky Barnes",
+"Howard Stark",
+"Sharon Carter"
+],
+"d": 2
+},
+{
+"q": "What is Ironheart's real name?",
+"a": "Riri Williams",
+"w": [
+"Kamala Khan",
+"Shuri",
+"America Chavez"
+],
+"d": 3
+},
+{
+"q": "Which agent killed by Loki in The Avengers returned in Agents of S.H.I.E.L.D.?",
+"a": "Phil Coulson",
+"w": [
+"Maria Hill",
+"Jasper Sitwell",
+"Melinda May"
+],
+"d": 2
+},
+{
+"q": "Which Disney+ series sees Nick Fury uncover Skrulls posing as world figures?",
+"a": "Secret Invasion",
+"w": [
+"Secret Wars",
+"Agents of S.W.O.R.D.",
+"The Skrull Agenda"
+],
+"d": 2
+},
+{
+"q": "Which 2022 Marvel Halloween special introduced Jack Russell?",
+"a": "Werewolf by Night",
+"w": [
+"Monster Hunters",
+"Midnight Sons",
+"Legion of Monsters"
+],
+"d": 3
+},
+{
+"q": "Which 2025 Disney+ series brought back Charlie Cox as Daredevil?",
+"a": "Daredevil: Born Again",
+"w": [
+"Daredevil: Reborn",
+"Hell's Kitchen",
+"The Man Without Fear"
+],
+"d": 2
+},
+{
+"q": "Which 2024 Disney+ series revived a classic 1990s animated show?",
+"a": "X-Men '97",
+"w": [
+"Spider-Man '94",
+"Avengers '99",
+"Iron Man '96"
+],
+"d": 2
+},
+{
+"q": "What is Daredevil's real name?",
+"a": "Matt Murdock",
+"w": [
+"Foggy Nelson",
+"Danny Rand",
+"Luke Cage"
+],
+"d": 1
+},
+{
+"q": "Who played Daredevil in the Netflix series?",
+"a": "Charlie Cox",
+"w": [
+"Jon Bernthal",
+"Mike Colter",
+"Finn Jones"
+],
+"d": 2
+},
+{
+"q": "Which New York neighborhood does Daredevil protect?",
+"a": "Hell's Kitchen",
+"w": [
+"Harlem",
+"The Bronx",
+"Brooklyn Heights"
+],
+"d": 1
+},
+{
+"q": "What is the Kingpin's real name?",
+"a": "Wilson Fisk",
+"w": [
+"Lonnie Lincoln",
+"Herman Schultz",
+"Silvio Manfredi"
+],
+"d": 3
+},
+{
+"q": "Who played Kingpin in the Netflix Daredevil series?",
+"a": "Vincent D'Onofrio",
+"w": [
+"Jon Bernthal",
+"David Tennant",
+"Mahershala Ali"
+],
+"d": 3
+},
+{
+"q": "What is the Punisher's real name?",
+"a": "Frank Castle",
+"w": [
+"Matt Murdock",
+"Danny Rand",
+"Luke Cage"
+],
+"d": 1
+},
+{
+"q": "Who played Jessica Jones in the Netflix series?",
+"a": "Krysten Ritter",
+"w": [
+"Rosario Dawson",
+"Deborah Ann Woll",
+"Elodie Yung"
+],
+"d": 3
+},
+{
+"q": "Luke Cage protects which New York neighborhood in his Netflix series?",
+"a": "Harlem",
+"w": [
+"Hell's Kitchen",
+"Queens",
+"Staten Island"
+],
+"d": 2
+},
+{
+"q": "What is Iron Fist's real name?",
+"a": "Danny Rand",
+"w": [
+"Frank Castle",
+"Matt Murdock",
+"Marc Spector"
+],
+"d": 3
+},
+{
+"q": "In which country is Tony Stark held captive in Iron Man (2008)?",
+"a": "Afghanistan",
+"w": [
+"Iraq",
+"Pakistan",
+"Syria"
+],
+"d": 2
+},
+{
+"q": "Which terrorist group kidnaps Tony Stark in the first Iron Man film?",
+"a": "The Ten Rings",
+"w": [
+"HYDRA",
+"A.I.M.",
+"The Watchdogs"
+],
+"d": 2
+},
+{
+"q": "Who is the main villain of the first Iron Man film?",
+"a": "Obadiah Stane",
+"w": [
+"Justin Hammer",
+"Ivan Vanko",
+"Aldrich Killian"
+],
+"d": 2
+},
+{
+"q": "Who played Obadiah Stane in Iron Man (2008)?",
+"a": "Jeff Bridges",
+"w": [
+"Mickey Rourke",
+"Sam Rockwell",
+"Guy Pearce"
+],
+"d": 3
+},
+{
+"q": "Mickey Rourke plays which whip-wielding villain in Iron Man 2?",
+"a": "Ivan Vanko",
+"w": [
+"Justin Hammer",
+"Aldrich Killian",
+"Obadiah Stane"
+],
+"d": 3
+},
+{
+"q": "Who played the fake Mandarin, Trevor Slattery, in Iron Man 3?",
+"a": "Ben Kingsley",
+"w": [
+"Guy Pearce",
+"Tony Leung",
+"Sam Rockwell"
+],
+"d": 2
+},
+{
+"q": "Who is the true villain behind the Mandarin hoax in Iron Man 3?",
+"a": "Aldrich Killian",
+"w": [
+"Trevor Slattery",
+"Justin Hammer",
+"Ivan Vanko"
+],
+"d": 2
+},
+{
+"q": "Who played Wenwu, the real leader of the Ten Rings, in Shang-Chi?",
+"a": "Tony Leung",
+"w": [
+"Ben Kingsley",
+"Benedict Wong",
+"Ronny Chieng"
+],
+"d": 3
+},
+{
+"q": "Who played the title hero in Shang-Chi and the Legend of the Ten Rings?",
+"a": "Simu Liu",
+"w": [
+"Ludi Lin",
+"Harry Shum Jr.",
+"Andrew Koji"
+],
+"d": 1
+},
+{
+"q": "What is the name of the hidden mystical village in Shang-Chi?",
+"a": "Ta Lo",
+"w": [
+"K'un-Lun",
+"Kamar-Taj",
+"Talokan"
+],
+"d": 3
+},
+{
+"q": "Which AI replaces J.A.R.V.I.S. as Tony Stark's assistant?",
+"a": "F.R.I.D.A.Y.",
+"w": [
+"Karen",
+"E.D.I.T.H.",
+"Jocasta"
+],
+"d": 2
+},
+{
+"q": "What is the name of Tony Stark's daughter?",
+"a": "Morgan",
+"w": [
+"Pepper",
+"Maria",
+"Natasha"
+],
+"d": 1
+},
+{
+"q": "Tony's daughter says she loves him how much?",
+"a": "3000",
+"w": [
+"A million",
+"To the moon",
+"Infinity"
+],
+"d": 1
+},
+{
+"q": "What is the name of Tony Stark's father?",
+"a": "Howard Stark",
+"w": [
+"Edwin Jarvis",
+"Hank Pym",
+"Anton Vanko"
+],
+"d": 1
+},
+{
+"q": "Who played Pepper Potts in the MCU?",
+"a": "Gwyneth Paltrow",
+"w": [
+"Scarlett Johansson",
+"Rachel McAdams",
+"Natalie Portman"
+],
+"d": 1
+},
+{
+"q": "What armored hero name does Pepper Potts use in Avengers: Endgame?",
+"a": "Rescue",
+"w": [
+"Iron Maiden",
+"Ironheart",
+"Valkyrie"
+],
+"d": 2
+},
+{
+"q": "What is the name of Tony Stark's company?",
+"a": "Stark Industries",
+"w": [
+"Stark Enterprises",
+"Oscorp",
+"Roxxon"
+],
+"d": 1
+},
+{
+"q": "What was the name of the first Iron Man suit Tony built in a cave?",
+"a": "Mark I",
+"w": [
+"Model Zero",
+"Prototype A",
+"Mark Alpha"
+],
+"d": 1
+},
+{
+"q": "What is the name of Tony Stark's clumsy robotic arm assistant?",
+"a": "Dum-E",
+"w": [
+"Clanky",
+"Robbie",
+"Sparky"
+],
+"d": 3
+},
+{
+"q": "What food do the Avengers silently eat in The Avengers' end-credits scene?",
+"a": "Shawarma",
+"w": [
+"Pizza",
+"Tacos",
+"Hot dogs"
+],
+"d": 1
+},
+{
+"q": "In The Avengers, what secret does Bruce Banner reveal before transforming at will?",
+"a": "He's always angry",
+"w": [
+"He counts backward",
+"He thinks of Betty",
+"He holds his breath"
+],
+"d": 2
+},
+{
+"q": "After smashing Loki into the floor, what does the Hulk call him?",
+"a": "Puny god",
+"w": [
+"Tiny king",
+"Little prince",
+"Silly goat"
+],
+"d": 2
+},
+{
+"q": "At the end of The First Avenger, Steve Rogers crashes a plane into which region?",
+"a": "The Arctic",
+"w": [
+"The Alps",
+"Siberia",
+"The North Sea"
+],
+"d": 2
+},
+{
+"q": "In which New York borough did Steve Rogers grow up?",
+"a": "Brooklyn",
+"w": [
+"Queens",
+"The Bronx",
+"Staten Island"
+],
+"d": 1
+},
+{
+"q": "Which scientist created the super-soldier serum given to Steve Rogers?",
+"a": "Dr. Abraham Erskine",
+"w": [
+"Arnim Zola",
+"Howard Stark",
+"Hank Pym"
+],
+"d": 2
+},
+{
+"q": "Which hero's catchphrase is \"I can do this all day\"?",
+"a": "Captain America",
+"w": [
+"Iron Man",
+"Thor",
+"Spider-Man"
+],
+"d": 1
+},
+{
+"q": "What was HYDRA's helicarrier plan called in Captain America: The Winter Soldier?",
+"a": "Project Insight",
+"w": [
+"Project Pegasus",
+"Operation Overlord",
+"Project Rebirth"
+],
+"d": 3
+},
+{
+"q": "Which HYDRA leader in The Winter Soldier was played by Robert Redford?",
+"a": "Alexander Pierce",
+"w": [
+"Jasper Sitwell",
+"Arnim Zola",
+"Brock Rumlow"
+],
+"d": 2
+},
+{
+"q": "In The Winter Soldier, which HYDRA scientist's mind survives inside a computer?",
+"a": "Arnim Zola",
+"w": [
+"Johann Schmidt",
+"Werner Reinhardt",
+"Wolfgang von Strucker"
+],
+"d": 3
+},
+{
+"q": "What is the name of Sam Wilson's bird-shaped drone?",
+"a": "Redwing",
+"w": [
+"Bluejay",
+"Sparrowhawk",
+"Kestrel"
+],
+"d": 2
+},
+{
+"q": "What was the name of Captain America's WWII squad?",
+"a": "The Howling Commandos",
+"w": [
+"The Invaders",
+"The Liberty Legion",
+"The Screaming Eagles"
+],
+"d": 2
+},
+{
+"q": "In what year was Captain America: The First Avenger released?",
+"a": "2011",
+"w": [
+"2009",
+"2013",
+"2010"
+],
+"d": 3
+},
+{
+"q": "Who plays Yellowjacket's alter ego Darren Cross?",
+"a": "Corey Stoll",
+"w": [
+"Michael Pena",
+"Walton Goggins",
+"Bobby Cannavale"
+],
+"d": 3
+},
+{
+"q": "Who played Hank Pym in the Ant-Man films?",
+"a": "Michael Douglas",
+"w": [
+"Michael Keaton",
+"Kurt Russell",
+"Jeff Bridges"
+],
+"d": 3
+},
+{
+"q": "Who is Hope van Dyne's mother, the original Wasp?",
+"a": "Janet van Dyne",
+"w": [
+"Maria Rambeau",
+"Peggy Carter",
+"Frigga"
+],
+"d": 2
+},
+{
+"q": "Who is the main villain of Ant-Man and the Wasp: Quantumania?",
+"a": "Kang the Conqueror",
+"w": [
+"Yellowjacket",
+"Ghost",
+"The Leader"
+],
+"d": 2
+},
+{
+"q": "In Quantumania, Darren Cross is reborn as which villain?",
+"a": "M.O.D.O.K.",
+"w": [
+"Yellowjacket",
+"Ultron",
+"The Leader"
+],
+"d": 3
+},
+{
+"q": "Which phasing villain does Ant-Man face in Ant-Man and the Wasp?",
+"a": "Ghost",
+"w": [
+"Yellowjacket",
+"Whirlwind",
+"Taskmaster"
+],
+"d": 2
+},
+{
+"q": "What is the name of Scott Lang's daughter?",
+"a": "Cassie",
+"w": [
+"Hope",
+"Morgan",
+"Lila"
+],
+"d": 2
+},
+{
+"q": "In what year is Captain Marvel (2019) mostly set?",
+"a": "1995",
+"w": [
+"1989",
+"1999",
+"1992"
+],
+"d": 2
+},
+{
+"q": "What is the name of the cat-like Flerken in Captain Marvel?",
+"a": "Goose",
+"w": [
+"Maverick",
+"Iceman",
+"Biscuit"
+],
+"d": 1
+},
+{
+"q": "What name do the Kree call Carol Danvers in Captain Marvel?",
+"a": "Vers",
+"w": [
+"Mar-Vell",
+"Minn-Erva",
+"Yon-Rogg"
+],
+"d": 3
+},
+{
+"q": "Carol Danvers gains her powers from an engine powered by which Infinity Stone?",
+"a": "Space Stone",
+"w": [
+"Power Stone",
+"Mind Stone",
+"Reality Stone"
+],
+"d": 2
+},
+{
+"q": "Who plays the Skrull general Talos in the MCU?",
+"a": "Ben Mendelsohn",
+"w": [
+"Jude Law",
+"Clark Gregg",
+"Lee Pace"
+],
+"d": 3
+},
+{
+"q": "Which villain copies her opponents' fighting styles in Black Widow (2021)?",
+"a": "Taskmaster",
+"w": [
+"Crossbones",
+"Ghost",
+"The Winter Soldier"
+],
+"d": 2
+},
+{
+"q": "What is the name of the program that trained Black Widows?",
+"a": "The Red Room",
+"w": [
+"The Grey Room",
+"The Black Room",
+"Room 101"
+],
+"d": 2
+},
+{
+"q": "Who played Yelena Belova in Black Widow?",
+"a": "Florence Pugh",
+"w": [
+"Scarlett Johansson",
+"Rachel Weisz",
+"Olga Kurylenko"
+],
+"d": 2
+},
+{
+"q": "Who played the Red Guardian in Black Widow?",
+"a": "David Harbour",
+"w": [
+"Ray Winstone",
+"Jon Bernthal",
+"Alexander Skarsgard"
+],
+"d": 3
+},
+{
+"q": "Which city do Natasha and Clint keep referencing from a shared past mission?",
+"a": "Budapest",
+"w": [
+"Prague",
+"Vienna",
+"Moscow"
+],
+"d": 2
+},
+{
+"q": "Which Eternal does Gemma Chan play?",
+"a": "Sersi",
+"w": [
+"Thena",
+"Sprite",
+"Makkari"
+],
+"d": 3
+},
+{
+"q": "Which superstar plays the warrior Thena in Eternals?",
+"a": "Angelina Jolie",
+"w": [
+"Salma Hayek",
+"Charlize Theron",
+"Gal Gadot"
+],
+"d": 2
+},
+{
+"q": "What is the name of the Celestial emerging from inside the Earth in Eternals?",
+"a": "Tiamut",
+"w": [
+"Arishem",
+"Ego",
+"Eson"
+],
+"d": 3
+},
+{
+"q": "Who is the main villain of Doctor Strange in the Multiverse of Madness?",
+"a": "Scarlet Witch",
+"w": [
+"Dormammu",
+"Mordo",
+"Gargantos"
+],
+"d": 2
+},
+{
+"q": "Which teen can punch star-shaped portals between universes?",
+"a": "America Chavez",
+"w": [
+"Kamala Khan",
+"Kate Bishop",
+"Cassie Lang"
+],
+"d": 2
+},
+{
+"q": "Doctor Strange traps which dark dimension ruler in a time loop?",
+"a": "Dormammu",
+"w": [
+"Mephisto",
+"Shuma-Gorath",
+"Nightmare"
+],
+"d": 2
+},
+{
+"q": "Who played the villain Kaecilius in Doctor Strange (2016)?",
+"a": "Mads Mikkelsen",
+"w": [
+"Chiwetel Ejiofor",
+"Benedict Wong",
+"Michael Stuhlbarg"
+],
+"d": 3
+},
+{
+"q": "What is the name of Doctor Strange's living red cape?",
+"a": "Cloak of Levitation",
+"w": [
+"Cloak of Agamotto",
+"Mantle of Vishanti",
+"Cape of Cyttorak"
+],
+"d": 1
+},
+{
+"q": "In which city is the mystical training center Kamar-Taj located?",
+"a": "Kathmandu",
+"w": [
+"Lhasa",
+"Delhi",
+"Bangkok"
+],
+"d": 2
+},
+{
+"q": "In Captain America: Civil War, what does Spider-Man take from Cap during the airport battle?",
+"a": "His shield",
+"w": [
+"His helmet",
+"His compass",
+"His motorcycle"
+],
+"d": 2
+},
+{
+"q": "In which country does the airport battle in Civil War take place?",
+"a": "Germany",
+"w": [
+"Austria",
+"Romania",
+"Russia"
+],
+"d": 3
+},
+{
+"q": "Who kills Loki at the start of Avengers: Infinity War?",
+"a": "Thanos",
+"w": [
+"Ebony Maw",
+"Proxima Midnight",
+"Corvus Glaive"
+],
+"d": 2
+},
+{
+"q": "Which hero says \"I don't feel so good\" as he fades away in Infinity War?",
+"a": "Spider-Man",
+"w": [
+"Star-Lord",
+"Black Panther",
+"Doctor Strange"
+],
+"d": 1
+},
+{
+"q": "Who does Nick Fury page as he turns to dust at the end of Infinity War?",
+"a": "Captain Marvel",
+"w": [
+"Captain America",
+"Maria Hill",
+"Phil Coulson"
+],
+"d": 2
+},
+{
+"q": "How many years pass after the snap before the Avengers reverse it in Endgame?",
+"a": "Five",
+"w": [
+"Two",
+"Ten",
+"One"
+],
+"d": 1
+},
+{
+"q": "What do the Avengers call their time-travel plan in Endgame?",
+"a": "Time Heist",
+"w": [
+"Quantum Run",
+"Infinity Grab",
+"Operation Rewind"
+],
+"d": 2
+},
+{
+"q": "In Endgame, Thor has a heartfelt talk with which family member in 2013 Asgard?",
+"a": "His mother, Frigga",
+"w": [
+"His father, Odin",
+"His sister, Hela",
+"His brother, Loki"
+],
+"d": 2
+},
+{
+"q": "What animal accidentally frees Scott Lang from the Quantum Realm in Endgame?",
+"a": "A rat",
+"w": [
+"A cat",
+"A pigeon",
+"A raccoon"
+],
+"d": 1
+},
+{
+"q": "In what year was Avengers: Endgame released?",
+"a": "2019",
+"w": [
+"2018",
+"2020",
+"2017"
+],
+"d": 2
+},
+{
+"q": "What does Thanos declare just before snapping in Endgame?",
+"a": "I am inevitable",
+"w": [
+"I am the storm",
+"All will kneel",
+"This ends now"
+],
+"d": 1
+},
+{
+"q": "What Earth animal was Rocket genetically engineered from?",
+"a": "Raccoon",
+"w": [
+"Fox",
+"Badger",
+"Red panda"
+],
+"d": 1
+},
+{
+"q": "How does Yondu control his deadly arrow?",
+"a": "By whistling",
+"w": [
+"By snapping his fingers",
+"With a remote control",
+"By humming"
+],
+"d": 1
+},
+{
+"q": "Which Ravager captain does Sylvester Stallone play in Guardians Vol. 2?",
+"a": "Stakar Ogord",
+"w": [
+"Yondu Udonta",
+"Kraglin",
+"Taserface"
+],
+"d": 3
+},
+{
+"q": "The mining colony Knowhere is built inside what?",
+"a": "The severed head of a Celestial",
+"w": [
+"A dead Kree warship",
+"A hollowed-out moon",
+"A frozen star"
+],
+"d": 2
+},
+{
+"q": "Who played Adam Warlock in Guardians of the Galaxy Vol. 3?",
+"a": "Will Poulter",
+"w": [
+"Joe Keery",
+"Charlie Heaton",
+"Jacob Elordi"
+],
+"d": 3
+},
+{
+"q": "Which telepathic Soviet space dog helps the Guardians?",
+"a": "Cosmo",
+"w": [
+"Laika",
+"Belka",
+"Strelka"
+],
+"d": 2
+},
+{
+"q": "In the Guardians Holiday Special, Mantis is revealed to be Star-Lord's what?",
+"a": "Half-sister",
+"w": [
+"Cousin",
+"Aunt",
+"Adopted daughter"
+],
+"d": 3
+},
+{
+"q": "Which actor do the Guardians kidnap as a Christmas present for Peter Quill?",
+"a": "Kevin Bacon",
+"w": [
+"Kevin Costner",
+"Tom Cruise",
+"Patrick Swayze"
+],
+"d": 2
+},
+{
+"q": "What does Groot say as he shields his friends at the end of the first Guardians film?",
+"a": "We are Groot",
+"w": [
+"I am Groot",
+"Goodbye, Groot",
+"Groot forever"
+],
+"d": 2
+},
+{
+"q": "In what year was young Peter Quill abducted from Earth?",
+"a": "1988",
+"w": [
+"1980",
+"1985",
+"1991"
+],
+"d": 3
+},
+{
+"q": "Ego, Star-Lord's father, is what type of cosmic being?",
+"a": "A Celestial",
+"w": [
+"An Eternal",
+"A Watcher",
+"An Elder of the Universe"
+],
+"d": 2
+},
+{
+"q": "What is Nebula's relationship to Thanos?",
+"a": "Adopted daughter",
+"w": [
+"Sister",
+"Wife",
+"Niece"
+],
+"d": 1
+},
+{
+"q": "Black Panther first appeared in 1966 in which comic series?",
+"a": "Fantastic Four",
+"w": [
+"The Avengers",
+"Tales of Suspense",
+"Daredevil"
+],
+"d": 3
+},
+{
+"q": "What was Carol Danvers' first superhero codename in the comics?",
+"a": "Ms. Marvel",
+"w": [
+"Spider-Woman",
+"Photon",
+"Captain Universe"
+],
+"d": 2
+},
+{
+"q": "In his 1962 debut issue, what color was the Hulk's skin?",
+"a": "Gray",
+"w": [
+"Red",
+"Blue",
+"Purple"
+],
+"d": 2
+},
+{
+"q": "What kind of radiation turned Bruce Banner into the Hulk?",
+"a": "Gamma radiation",
+"w": [
+"Cosmic radiation",
+"Beta radiation",
+"Alpha radiation"
+],
+"d": 1
+},
+{
+"q": "What gave the Fantastic Four their powers?",
+"a": "Cosmic rays",
+"w": [
+"Gamma radiation",
+"A meteorite",
+"A magic spell"
+],
+"d": 2
+},
+{
+"q": "How was Matt Murdock blinded as a boy?",
+"a": "Radioactive chemicals from a truck",
+"w": [
+"A lab explosion",
+"A ninja attack",
+"A lightning strike"
+],
+"d": 2
+},
+{
+"q": "In the original 1962 comic, what bite gave Peter Parker his powers?",
+"a": "A radioactive spider",
+"w": [
+"A gamma-irradiated wasp",
+"An alien symbiote",
+"A mutant ant"
+],
+"d": 1
+},
+{
+"q": "During which 1984 event did Spider-Man first get his black alien costume?",
+"a": "Secret Wars",
+"w": [
+"Civil War",
+"Infinity Gauntlet",
+"Maximum Carnage"
+],
+"d": 3
+},
+{
+"q": "Which writer-artist created Thanos in 1973?",
+"a": "Jim Starlin",
+"w": [
+"Jack Kirby",
+"John Byrne",
+"Frank Miller"
+],
+"d": 3
+},
+{
+"q": "In the comics, Thanos kills to win the affection of which cosmic entity?",
+"a": "Death",
+"w": [
+"Eternity",
+"Galactus",
+"The Watcher"
+],
+"d": 3
+},
+{
+"q": "Which Spider-Man villain is a big-game hunter?",
+"a": "Kraven the Hunter",
+"w": [
+"Rhino",
+"Scorpion",
+"Jackal"
+],
+"d": 1
+},
+{
+"q": "Otto Octavius is better known as which villain?",
+"a": "Doctor Octopus",
+"w": [
+"Green Goblin",
+"Vulture",
+"Mysterio"
+],
+"d": 1
+},
+{
+"q": "Norman Osborn is better known as which villain?",
+"a": "Green Goblin",
+"w": [
+"Hobgoblin",
+"Doctor Octopus",
+"Kingpin"
+],
+"d": 1
+},
+{
+"q": "What is the Lizard's real name?",
+"a": "Curt Connors",
+"w": [
+"Adrian Toomes",
+"Max Dillon",
+"Flint Marko"
+],
+"d": 3
+},
+{
+"q": "What is the Sandman's real name?",
+"a": "Flint Marko",
+"w": [
+"Cain Marko",
+"Max Dillon",
+"Adrian Toomes"
+],
+"d": 3
+},
+{
+"q": "In Mary Jane's famous first line, what does she call Peter?",
+"a": "Tiger",
+"w": [
+"Spidey",
+"Sport",
+"Ace"
+],
+"d": 3
+},
+{
+"q": "What two colors are Iron Man's classic armor?",
+"a": "Red and gold",
+"w": [
+"Blue and silver",
+"Red and black",
+"Green and gold"
+],
+"d": 1
+},
+{
+"q": "Which hero was NOT a founding member in The Avengers #1 (1963)?",
+"a": "Captain America",
+"w": [
+"Thor",
+"The Hulk",
+"The Wasp"
+],
+"d": 3
+},
+{
+"q": "In which issue of The Avengers was Captain America found frozen in ice?",
+"a": "#4",
+"w": [
+"#1",
+"#10",
+"#16"
+],
+"d": 3
+},
+{
+"q": "In the comics, who is the Avengers' loyal butler?",
+"a": "Edwin Jarvis",
+"w": [
+"Alfred Pennyworth",
+"Happy Hogan",
+"Phineas Mason"
+],
+"d": 2
+},
+{
+"q": "Which classic 1979 Iron Man storyline tackled Tony Stark's alcoholism?",
+"a": "Demon in a Bottle",
+"w": [
+"Extremis",
+"Armor Wars",
+"Iron Monger Rising"
+],
+"d": 3
+},
+{
+"q": "What is the Hulk's famous two-word catchphrase?",
+"a": "Hulk smash!",
+"w": [
+"Hulk angry!",
+"Hulk strong!",
+"Hulk win!"
+],
+"d": 1
+},
+{
+"q": "Which Inhuman king can level cities with a whisper?",
+"a": "Black Bolt",
+"w": [
+"Maximus",
+"Karnak",
+"Gorgon"
+],
+"d": 2
+},
+{
+"q": "What title is Namor, the undersea king, known by in the comics?",
+"a": "The Sub-Mariner",
+"w": [
+"The Deep One",
+"The Tidecaller",
+"The Sea Lord"
+],
+"d": 2
+},
+{
+"q": "What was the original 1939 Human Torch?",
+"a": "An android",
+"w": [
+"A mutant",
+"An alien",
+"A sorcerer"
+],
+"d": 3
+},
+{
+"q": "In what year did Marvel Comics #1 hit newsstands?",
+"a": "1939",
+"w": [
+"1936",
+"1941",
+"1945"
+],
+"d": 3
+},
+{
+"q": "Nicolas Cage played which Ghost Rider?",
+"a": "Johnny Blaze",
+"w": [
+"Robbie Reyes",
+"Johnny Storm",
+"Marc Spector"
+],
+"d": 3
+},
+{
+"q": "Who played the vampire hunter Blade in the 1998 film?",
+"a": "Wesley Snipes",
+"w": [
+"Denzel Washington",
+"Laurence Fishburne",
+"Will Smith"
+],
+"d": 1
+},
+{
+"q": "Blade is a vampire hunter who is part what himself?",
+"a": "Vampire",
+"w": [
+"Werewolf",
+"Demon",
+"Ghost"
+],
+"d": 2
+},
+{
+"q": "Who played Morbius in the 2022 film?",
+"a": "Jared Leto",
+"w": [
+"Jake Gyllenhaal",
+"Tom Hardy",
+"Matt Smith"
+],
+"d": 3
+},
+{
+"q": "Who played Elektra in the 2005 film?",
+"a": "Jennifer Garner",
+"w": [
+"Jessica Alba",
+"Halle Berry",
+"Kate Beckinsale"
+],
+"d": 3
+},
+{
+"q": "Who played Daredevil in the 2003 film?",
+"a": "Ben Affleck",
+"w": [
+"Matt Damon",
+"Colin Farrell",
+"Josh Hartnett"
+],
+"d": 2
+},
+{
+"q": "Before playing Captain America, Chris Evans played which Fantastic Four member?",
+"a": "The Human Torch",
+"w": [
+"The Thing",
+"Mr. Fantastic",
+"Doctor Doom"
+],
+"d": 2
+},
+{
+"q": "Who played Reed Richards in The Fantastic Four: First Steps (2025)?",
+"a": "Pedro Pascal",
+"w": [
+"Ioan Gruffudd",
+"Miles Teller",
+"John Krasinski"
+],
+"d": 2
+},
+{
+"q": "Which 2025 Marvel film sees Yelena Belova lead a team of antiheroes?",
+"a": "Thunderbolts*",
+"w": [
+"Dark Avengers",
+"Secret Warriors",
+"Young Avengers"
+],
+"d": 2
+},
+{
+"q": "In Captain America: Brave New World, which character transforms into Red Hulk?",
+"a": "Thaddeus Ross",
+"w": [
+"Samuel Sterns",
+"Emil Blonsky",
+"Joaquin Torres"
+],
+"d": 2
+},
+{
+"q": "Harrison Ford took over the role of Thaddeus Ross from which late actor?",
+"a": "William Hurt",
+"w": [
+"Bill Paxton",
+"Christopher Plummer",
+"Ray Liotta"
+],
+"d": 3
+},
+{
+"q": "In the MCU, what color is the Soul Stone?",
+"a": "Orange",
+"w": [
+"Green",
+"Yellow",
+"Purple"
+],
+"d": 2
+},
+{
+"q": "In the MCU, what color is the Power Stone?",
+"a": "Purple",
+"w": [
+"Red",
+"Blue",
+"Orange"
+],
+"d": 2
+},
+{
+"q": "Which Infinity Stone is green in the MCU?",
+"a": "Time Stone",
+"w": [
+"Soul Stone",
+"Mind Stone",
+"Reality Stone"
+],
+"d": 2
+},
+{
+"q": "Who played Aunt May in the Tom Holland Spider-Man films?",
+"a": "Marisa Tomei",
+"w": [
+"Sally Field",
+"Rosemary Harris",
+"Laura Linney"
+],
+"d": 2
+},
+{
+"q": "Who played the grown-up Monica Rambeau in WandaVision?",
+"a": "Teyonah Parris",
+"w": [
+"Kat Dennings",
+"Lashana Lynch",
+"Danai Gurira"
+],
+"d": 3
+},
+{
+"q": "Who played Clint Barton, aka Hawkeye, in the MCU?",
+"a": "Jeremy Renner",
+"w": [
+"Jeremy Irons",
+"Jon Bernthal",
+"Frank Grillo"
+],
+"d": 1
+},
+{
+"q": "Who played Natasha Romanoff in the MCU?",
+"a": "Scarlett Johansson",
+"w": [
+"Elizabeth Olsen",
+"Emily Blunt",
+"Brie Larson"
+],
+"d": 1
+},
+{
+"q": "Who played S.H.I.E.L.D. agent Maria Hill?",
+"a": "Cobie Smulders",
+"w": [
+"Hayley Atwell",
+"Emily VanCamp",
+"Ming-Na Wen"
+],
+"d": 2
+},
+{
+"q": "Who played Agent Phil Coulson?",
+"a": "Clark Gregg",
+"w": [
+"Paul Bettany",
+"Jon Favreau",
+"Clark Duke"
+],
+"d": 2
+},
+{
+"q": "Which film first teased the Avengers Initiative in a post-credits scene?",
+"a": "Iron Man",
+"w": [
+"The Incredible Hulk",
+"Thor",
+"Iron Man 2"
+],
+"d": 2
+},
+{
+"q": "In the final scene of The Incredible Hulk (2008), who approaches General Ross in a bar?",
+"a": "Tony Stark",
+"w": [
+"Nick Fury",
+"Phil Coulson",
+"Steve Rogers"
+],
+"d": 3
+},
+{
+"q": "What does Captain America finally shout before the final battle in Endgame?",
+"a": "Avengers, assemble!",
+"w": [
+"Avengers, attack!",
+"For Asgard!",
+"Wakanda forever!"
+],
+"d": 1
+},
+{
+"q": "According to its inscription, what must you be to lift Mjolnir?",
+"a": "Worthy",
+"w": [
+"Strong",
+"Royal",
+"Brave"
+],
+"d": 1
+},
+{
+"q": "In Age of Ultron, which newborn hero casually hands Thor his hammer?",
+"a": "Vision",
+"w": [
+"The Hulk",
+"Scarlet Witch",
+"Quicksilver"
+],
+"d": 2
+},
+{
+"q": "Which battle cry and salute is used by the people of Wakanda?",
+"a": "Wakanda forever!",
+"w": [
+"Long live the king!",
+"Hail Wakanda!",
+"Bast protects!"
+],
+"d": 1
+},
+{
+"q": "Who played T'Challa's mother, Queen Ramonda?",
+"a": "Angela Bassett",
+"w": [
+"Viola Davis",
+"Lupita Nyong'o",
+"Alfre Woodard"
+],
+"d": 3
+},
+{
+"q": "Which actor plays CIA agent Everett Ross?",
+"a": "Martin Freeman",
+"w": [
+"Benedict Cumberbatch",
+"Simon Pegg",
+"Andy Serkis"
+],
+"d": 3
+},
+{
+"q": "Which actor plays arms dealer Ulysses Klaue?",
+"a": "Andy Serkis",
+"w": [
+"Martin Freeman",
+"Sterling K. Brown",
+"Tim Roth"
+],
+"d": 3
+},
+{
+"q": "Black Panther was the first superhero film nominated for which Oscar?",
+"a": "Best Picture",
+"w": [
+"Best Director",
+"Best Actor",
+"Best Original Screenplay"
+],
+"d": 3
+},
+{
+"q": "Which Led Zeppelin song powers Thor's battles in Thor: Ragnarok?",
+"a": "Immigrant Song",
+"w": [
+"Whole Lotta Love",
+"Kashmir",
+"Black Dog"
+],
+"d": 2
+},
+{
+"q": "In Endgame, New Asgard is a fishing village in which country?",
+"a": "Norway",
+"w": [
+"Iceland",
+"Scotland",
+"Denmark"
+],
+"d": 2
+},
+{
+"q": "What armored suit does Tony give Peter in Avengers: Infinity War?",
+"a": "The Iron Spider",
+"w": [
+"The Spider-Armor",
+"The Stark Web",
+"The War Spider"
+],
+"d": 2
+},
+{
+"q": "Which school does Peter Parker attend in the MCU?",
+"a": "Midtown School of Science and Technology",
+"w": [
+"Empire State University",
+"Queens Science Academy",
+"Brooklyn Tech"
+],
+"d": 2
+},
+{
+"q": "Which Italian city is attacked by a water creature in Far From Home?",
+"a": "Venice",
+"w": [
+"Rome",
+"Florence",
+"Milan"
+],
+"d": 2
+},
+{
+"q": "What explosive weapons does the Green Goblin throw?",
+"a": "Pumpkin bombs",
+"w": [
+"Goblin grenades",
+"Skull bombs",
+"Acid balls"
+],
+"d": 1
+},
+{
+"q": "Which character dies in The Amazing Spider-Man 2?",
+"a": "Gwen Stacy",
+"w": [
+"Mary Jane Watson",
+"Aunt May",
+"Harry Osborn"
+],
+"d": 2
+},
+{
+"q": "In the Raimi films, what was unusual about Tobey Maguire's webs?",
+"a": "His body produced them",
+"w": [
+"They were magical",
+"They came from Stark tech",
+"They were made of vibranium"
+],
+"d": 2
+},
+{
+"q": "What wrestling name does Peter use in Spider-Man (2002) before the announcer renames him?",
+"a": "The Human Spider",
+"w": [
+"The Amazing Arachnid",
+"The Web Slinger",
+"Bug Boy"
+],
+"d": 3
+},
+{
+"q": "Who played Mary Jane Watson in Spider-Man (2002)?",
+"a": "Kirsten Dunst",
+"w": [
+"Emma Stone",
+"Zendaya",
+"Bryce Dallas Howard"
+],
+"d": 1
+},
+{
+"q": "Who played Gwen Stacy in The Amazing Spider-Man films?",
+"a": "Emma Stone",
+"w": [
+"Kirsten Dunst",
+"Bryce Dallas Howard",
+"Shailene Woodley"
+],
+"d": 1
+},
+{
+"q": "What does Magneto's helmet protect him from?",
+"a": "Telepathy",
+"w": [
+"Bullets",
+"Radiation",
+"Fire"
+],
+"d": 1
+},
+{
+"q": "What is Cerebro?",
+"a": "A device that amplifies telepathy to find mutants",
+"w": [
+"The X-Men's jet",
+"A mutant-hunting robot",
+"The X-Men's training room"
+],
+"d": 2
+},
+{
+"q": "What is the name of the X-Men's supersonic jet?",
+"a": "The Blackbird",
+"w": [
+"The Quinjet",
+"The Raven",
+"The Nightwing"
+],
+"d": 2
+},
+{
+"q": "What is the X-Men's training facility called?",
+"a": "The Danger Room",
+"w": [
+"The War Room",
+"The Combat Chamber",
+"The Sim Hall"
+],
+"d": 2
+},
+{
+"q": "What are the giant mutant-hunting robots in X-Men called?",
+"a": "Sentinels",
+"w": [
+"Ultrons",
+"Doombots",
+"Mandroids"
+],
+"d": 2
+},
+{
+"q": "Who played Bolivar Trask in X-Men: Days of Future Past?",
+"a": "Peter Dinklage",
+"w": [
+"Kevin Bacon",
+"Oscar Isaac",
+"Warwick Davis"
+],
+"d": 3
+},
+{
+"q": "Which X-Man charges playing cards with explosive energy?",
+"a": "Gambit",
+"w": [
+"Cyclops",
+"Havok",
+"Bishop"
+],
+"d": 2
+},
+{
+"q": "Which X-Man can phase through solid walls?",
+"a": "Kitty Pryde",
+"w": [
+"Nightcrawler",
+"Jubilee",
+"Iceman"
+],
+"d": 1
+},
+{
+"q": "In X-Men (2000), Magneto's powers first emerge at which concentration camp?",
+"a": "Auschwitz",
+"w": [
+"Dachau",
+"Treblinka",
+"Buchenwald"
+],
+"d": 2
+},
+{
+"q": "What is Wolverine's home country?",
+"a": "Canada",
+"w": [
+"United States",
+"Australia",
+"Scotland"
+],
+"d": 1
+},
+{
+"q": "Besides his claws, what is Wolverine's signature mutant power?",
+"a": "Healing factor",
+"w": [
+"Super speed",
+"Telepathy",
+"Flight"
+],
+"d": 1
+},
+{
+"q": "In which 2017 film did Hugh Jackman play an aging, weary Wolverine?",
+"a": "Logan",
+"w": [
+"The Wolverine",
+"X-Men Origins: Wolverine",
+"Old Man Logan"
+],
+"d": 2
+},
+{
+"q": "Which X-Man with an unwieldy name joins Colossus in Deadpool (2016)?",
+"a": "Negasonic Teenage Warhead",
+"w": [
+"Jubilee",
+"Boom-Boom",
+"Dazzler"
+],
+"d": 3
+},
+{
+"q": "Who created Ultron in Avengers: Age of Ultron?",
+"a": "Tony Stark and Bruce Banner",
+"w": [
+"Hank Pym",
+"Arnim Zola",
+"Tony Stark and Hank Pym"
+],
+"d": 2
+},
+{
+"q": "In the comics, which hero originally built Ultron?",
+"a": "Hank Pym",
+"w": [
+"Tony Stark",
+"Reed Richards",
+"Bruce Banner"
+],
+"d": 3
+},
+{
+"q": "What vigilante alias did Clint Barton adopt during the Blip?",
+"a": "Ronin",
+"w": [
+"Shogun",
+"Samurai",
+"Nomad"
+],
+"d": 2
+},
+{
+"q": "Which video game is Korg playing in Avengers: Endgame?",
+"a": "Fortnite",
+"w": [
+"Minecraft",
+"Call of Duty",
+"Halo"
+],
+"d": 2
+},
+{
+"q": "Who played Lady Sif in the Thor films?",
+"a": "Jaimie Alexander",
+"w": [
+"Tessa Thompson",
+"Jaimie Chung",
+"Elsa Pataky"
+],
+"d": 3
+},
+{
+"q": "Which of these is NOT one of the Warriors Three?",
+"a": "Heimdall",
+"w": [
+"Fandral",
+"Hogun",
+"Volstagg"
+],
+"d": 2
+},
+{
+"q": "Loki is the biological son of which Frost Giant king?",
+"a": "Laufey",
+"w": [
+"Ymir",
+"Surtur",
+"Malekith"
+],
+"d": 2
+},
+{
+"q": "What is the name of the realm of the Frost Giants?",
+"a": "Jotunheim",
+"w": [
+"Muspelheim",
+"Svartalfheim",
+"Niflheim"
+],
+"d": 2
+},
+{
+"q": "How many realms are connected by Yggdrasil in the Thor films?",
+"a": "Nine",
+"w": [
+"Seven",
+"Twelve",
+"Five"
+],
+"d": 1
+},
+{
+"q": "What is the name of the rainbow bridge connecting Asgard to other realms?",
+"a": "The Bifrost",
+"w": [
+"The Gjallarbru",
+"The Aurora",
+"The Skyway"
+],
+"d": 1
+},
+{
+"q": "What is HYDRA's motto about what happens when you cut off one head?",
+"a": "Two more shall take its place",
+"w": [
+"It grows back stronger",
+"Ten more rise up",
+"The body still fights"
+],
+"d": 2
+},
+{
+"q": "What is the name of Thor's axe in Infinity War?",
+"a": "Stormbreaker",
+"w": [
+"Jarnbjorn",
+"Mjolnir",
+"Gungnir"
+],
+"d": 1
+},
+{
+"q": "Who played the Hulk in the 1970s Incredible Hulk TV series?",
+"a": "Lou Ferrigno",
+"w": [
+"Arnold Schwarzenegger",
+"Hulk Hogan",
+"Dave Bautista"
+],
+"d": 1
+},
+{
+"q": "Who played Dr. David Banner in The Incredible Hulk TV series?",
+"a": "Bill Bixby",
+"w": [
+"Lee Majors",
+"Lyle Waggoner",
+"Richard Hatch"
+],
+"d": 3
+},
+{
+"q": "Which studio developed the 2018 PlayStation game Marvel's Spider-Man?",
+"a": "Insomniac Games",
+"w": [
+"Naughty Dog",
+"Rocksteady",
+"Sucker Punch"
+],
+"d": 2
+},
+{
+"q": "Which classic 1966 Fantastic Four storyline introduced Galactus?",
+"a": "The Galactus Trilogy",
+"w": [
+"The Coming of Doom",
+"Planet Hunger",
+"The World Eater Saga"
+],
+"d": 3
+},
+{
+"q": "What is the name of the Fantastic Four's headquarters?",
+"a": "The Baxter Building",
+"w": [
+"Avengers Tower",
+"The Triskelion",
+"Stark Tower"
+],
+"d": 2
+},
+{
+"q": "Magneto leads which team of mutant villains?",
+"a": "The Brotherhood of Mutants",
+"w": [
+"The Hellfire Club",
+"The Morlocks",
+"The Marauders"
+],
+"d": 2
+},
+{
+"q": "What is the name of the Asgardian king, father of Thor?",
+"a": "Odin",
+"w": [
+"Bor",
+"Laufey",
+"Heimdall"
+],
+"d": 1
+},
+{
+"q": "In Doctor Strange (2016), who played Karl Mordo?",
+"a": "Chiwetel Ejiofor",
+"w": [
+"Benedict Wong",
+"Mads Mikkelsen",
+"Idris Elba"
+],
+"d": 3
+}
+]

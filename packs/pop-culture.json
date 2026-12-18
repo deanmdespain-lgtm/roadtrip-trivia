@@ -1,0 +1,5162 @@
+[
+ {
+  "q": "On \"Friends,\" what is the name of the coffee shop where the gang hangs out?",
+  "a": "Central Perk",
+  "w": [
+   "The Grind",
+   "Java Joe's",
+   "Monk's Café"
+  ],
+  "d": 1
+ },
+ {
+  "q": "On \"Seinfeld,\" what is the name of the diner where Jerry and friends often eat?",
+  "a": "Monk's Café",
+  "w": [
+   "Central Perk",
+   "Al's Diner",
+   "Luke's Diner"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"The Office\" (US), what paper company do Michael Scott and his staff work for?",
+  "a": "Dunder Mifflin",
+  "w": [
+   "Sabre",
+   "Staples",
+   "Wernham Hogg"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of Walter White's drug-dealing alias in \"Breaking Bad\"?",
+  "a": "Heisenberg",
+  "w": [
+   "Gus",
+   "Mr. Pink",
+   "Cap'n Cook"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the fictional town where \"Stranger Things\" takes place?",
+  "a": "Hawkins",
+  "w": [
+   "Derry",
+   "Twin Peaks",
+   "Castle Rock"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"Stranger Things,\" what food does Eleven famously love?",
+  "a": "Eggo waffles",
+  "w": [
+   "Pop-Tarts",
+   "Pizza rolls",
+   "Hot Pockets"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the family name of the main characters in \"Schitt's Creek\"?",
+  "a": "Rose",
+  "w": [
+   "Bluth",
+   "Pritchett",
+   "Dunphy"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On \"Seinfeld,\" what is Kramer's first name?",
+  "a": "Cosmo",
+  "w": [
+   "Newman",
+   "Kenny",
+   "Elaine"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which \"Friends\" character famously says \"How you doin'?\"",
+  "a": "Joey",
+  "w": [
+   "Chandler",
+   "Ross",
+   "Monica"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of Ross's pet monkey on \"Friends\"?",
+  "a": "Marcel",
+  "w": [
+   "Bubbles",
+   "Abu",
+   "George"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On \"Friends,\" Ross and Rachel's famous dispute centers on the claim that they were what?",
+  "a": "On a break",
+  "w": [
+   "Just friends",
+   "Already divorced",
+   "Engaged"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"The Office\" (US), what object does Jim put in Jell-O as a prank on Dwight?",
+  "a": "A stapler",
+  "w": [
+   "A phone",
+   "A calculator",
+   "His keys"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is Dwight Schrute's family farm known for growing in \"The Office\"?",
+  "a": "Beets",
+  "w": [
+   "Potatoes",
+   "Corn",
+   "Pumpkins"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"Parks and Recreation,\" what Indiana town does Leslie Knope work for?",
+  "a": "Pawnee",
+  "w": [
+   "Eagleton",
+   "Muncie",
+   "Springfield"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which miniature horse does Pawnee famously adore in \"Parks and Recreation\"?",
+  "a": "Li'l Sebastian",
+  "w": [
+   "Tiny Tim",
+   "Pony Boy",
+   "Little Bucky"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the bar where the gang drinks in \"How I Met Your Mother\"?",
+  "a": "MacLaren's Pub",
+  "w": [
+   "Paddy's Pub",
+   "Cheers",
+   "The Drunken Clam"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"How I Met Your Mother,\" what is Barney Stinson's favorite catchphrase-word, often split in two?",
+  "a": "Legendary",
+  "w": [
+   "Awesome",
+   "Classic",
+   "Epic"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the bar owned by the gang in \"It's Always Sunny in Philadelphia\"?",
+  "a": "Paddy's Pub",
+  "w": [
+   "MacLaren's",
+   "Moe's Tavern",
+   "The Snakehole Lounge"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On \"The Big Bang Theory,\" what is Sheldon's famous one-word gotcha catchphrase?",
+  "a": "Bazinga",
+  "w": [
+   "Gotcha",
+   "Zing",
+   "Boom"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On \"The Big Bang Theory,\" what job does Penny have when the series begins?",
+  "a": "Waitress at the Cheesecake Factory",
+  "w": [
+   "Pharmaceutical sales rep",
+   "Bartender",
+   "Barista"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which HBO drama follows a mob boss who sees a therapist named Dr. Melfi?",
+  "a": "The Sopranos",
+  "w": [
+   "Boardwalk Empire",
+   "The Wire",
+   "Oz"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In which city is \"The Wire\" set?",
+  "a": "Baltimore",
+  "w": [
+   "Philadelphia",
+   "Detroit",
+   "Chicago"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the island-surviving plane flight in \"Lost\"?",
+  "a": "Oceanic Flight 815",
+  "w": [
+   "Oceanic Flight 316",
+   "Pan Am 103",
+   "Ajira Flight 23"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"Game of Thrones,\" what is the name of Jon Snow's direwolf?",
+  "a": "Ghost",
+  "w": [
+   "Nymeria",
+   "Summer",
+   "Grey Wind"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"Game of Thrones,\" what is the family motto of House Stark?",
+  "a": "Winter Is Coming",
+  "w": [
+   "Fire and Blood",
+   "Hear Me Roar",
+   "We Do Not Sow"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who sits on the Iron Throne at the very end of \"Game of Thrones\"?",
+  "a": "Nobody; Bran is king and the throne is destroyed",
+  "w": [
+   "Jon Snow",
+   "Daenerys Targaryen",
+   "Sansa Stark"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which family runs the fictional Waystar Royco in HBO's \"Succession\"?",
+  "a": "The Roys",
+  "w": [
+   "The Waystars",
+   "The Pierces",
+   "The Lancasters"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"Mad Men,\" what is the name of Don Draper's original advertising agency?",
+  "a": "Sterling Cooper",
+  "w": [
+   "McCann Erickson",
+   "Pearson Hardman",
+   "Ogilvy"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What fictional New York law firm is at the center of \"Suits\"?",
+  "a": "Pearson Hardman",
+  "w": [
+   "Wolfram & Hart",
+   "Crane, Poole & Schmidt",
+   "Sterling Cooper"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In \"Grey's Anatomy,\" what is the name of the hospital in the early seasons?",
+  "a": "Seattle Grace Hospital",
+  "w": [
+   "Sacred Heart",
+   "County General",
+   "Princeton-Plainsboro"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On \"Scrubs,\" what is the name of the hospital where J.D. works?",
+  "a": "Sacred Heart",
+  "w": [
+   "Seattle Grace",
+   "Chicago Hope",
+   "St. Eligius"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On \"ER,\" which actor played Dr. Doug Ross before becoming a movie star?",
+  "a": "George Clooney",
+  "w": [
+   "Noah Wyle",
+   "Anthony Edwards",
+   "Eriq La Salle"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"The Fresh Prince of Bel-Air,\" which city did Will originally come from?",
+  "a": "West Philadelphia",
+  "w": [
+   "Compton",
+   "Brooklyn",
+   "Baltimore"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the butler's name on \"The Fresh Prince of Bel-Air\"?",
+  "a": "Geoffrey",
+  "w": [
+   "Jeeves",
+   "Alfred",
+   "Niles"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On \"Full House,\" what is the name of the youngest Tanner daughter, played by the Olsen twins?",
+  "a": "Michelle",
+  "w": [
+   "Stephanie",
+   "D.J.",
+   "Becky"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the Tanner family's dog on \"Full House\"?",
+  "a": "Comet",
+  "w": [
+   "Buddy",
+   "Rusty",
+   "Spot"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On \"Saved by the Bell,\" what is the name of the high school?",
+  "a": "Bayside High",
+  "w": [
+   "Sunnydale High",
+   "West Beverly High",
+   "Capeside High"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What was the fictional California zip code in the title of the 1990s teen drama?",
+  "a": "90210",
+  "w": [
+   "91210",
+   "90120",
+   "92010"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"Buffy the Vampire Slayer,\" what is the name of Buffy's hometown?",
+  "a": "Sunnydale",
+  "w": [
+   "Mystic Falls",
+   "Smallville",
+   "Riverdale"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the Connecticut town where \"Gilmore Girls\" is set?",
+  "a": "Stars Hollow",
+  "w": [
+   "Stoneybrook",
+   "Capeside",
+   "Tree Hill"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On \"Gilmore Girls,\" what is the name of Luke's business?",
+  "a": "Luke's Diner",
+  "w": [
+   "Luke's Bar & Grill",
+   "Luke's Coffee",
+   "Luke's Café"
+  ],
+  "d": 1
+ },
+ {
+  "q": "On \"Seinfeld,\" which character's catchphrase is \"Hello, Newman\" said through gritted teeth?",
+  "a": "Jerry",
+  "w": [
+   "George",
+   "Kramer",
+   "Elaine"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"Seinfeld,\" what is the name of the made-up holiday celebrated by George's father?",
+  "a": "Festivus",
+  "w": [
+   "Chrismukkah",
+   "Kwanzaa",
+   "Hanukwanza"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What chain of stores is the setting for the workplace sitcom \"Superstore\"?",
+  "a": "Cloud 9",
+  "w": [
+   "Buy More",
+   "Big Box",
+   "Mega Mart"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What electronics store is Chuck Bartowski's workplace on \"Chuck\"?",
+  "a": "Buy More",
+  "w": [
+   "Best Buy",
+   "Circuit City",
+   "Cloud 9"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which host famously said \"The tribe has spoken\" on \"Survivor\"?",
+  "a": "Jeff Probst",
+  "w": [
+   "Phil Keoghan",
+   "Ryan Seacrest",
+   "Julie Chen"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who won the very first season of \"American Idol\" in 2002?",
+  "a": "Kelly Clarkson",
+  "w": [
+   "Carrie Underwood",
+   "Ruben Studdard",
+   "Fantasia Barrino"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who won season 4 of \"American Idol\" and became a country superstar?",
+  "a": "Carrie Underwood",
+  "w": [
+   "Kelly Clarkson",
+   "Kellie Pickler",
+   "Jennifer Hudson"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which original \"American Idol\" judge was known for brutal honesty and a British accent?",
+  "a": "Simon Cowell",
+  "w": [
+   "Piers Morgan",
+   "Randy Jackson",
+   "Gordon Ramsay"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which singer, who finished seventh on \"American Idol,\" later won an Oscar for \"Dreamgirls\"?",
+  "a": "Jennifer Hudson",
+  "w": [
+   "Fantasia Barrino",
+   "Jordin Sparks",
+   "Katharine McPhee"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What does Padma Lakshmi tell eliminated chefs on \"Top Chef\"?",
+  "a": "Please pack your knives and go",
+  "w": [
+   "You're chopped",
+   "You're fired",
+   "Your time is up"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On \"Project Runway,\" Heidi Klum tells eliminated designers that one day you're in, and the next day you're what?",
+  "a": "Out",
+  "w": [
+   "Gone",
+   "Done",
+   "Through"
+  ],
+  "d": 1
+ },
+ {
+  "q": "On which reality show does Donald Trump famously say \"You're fired\"?",
+  "a": "The Apprentice",
+  "w": [
+   "Shark Tank",
+   "Dragons' Den",
+   "The Celebrity Board"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which reality show followed Ozzy Osbourne and his family starting in 2002?",
+  "a": "The Osbournes",
+  "w": [
+   "Meet the Osbournes",
+   "Ozzy Knows Best",
+   "Sharon & Ozzy"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which reality series about a newlywed pop star and her husband debuted on MTV in 2003?",
+  "a": "Newlyweds: Nick and Jessica",
+  "w": [
+   "Til Death Do Us Part: Carmen and Dave",
+   "Being Bobby Brown",
+   "The Simple Life"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In \"The Simple Life,\" which celebrity starred alongside Nicole Richie?",
+  "a": "Paris Hilton",
+  "w": [
+   "Lindsay Lohan",
+   "Kim Kardashian",
+   "Nicky Hilton"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which MTV spinoff of \"Laguna Beach\" followed Lauren Conrad in Los Angeles?",
+  "a": "The Hills",
+  "w": [
+   "The City",
+   "Newport Harbor",
+   "Real World: LA"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which New Jersey shore town gave the MTV reality show \"Jersey Shore\" its setting in season 1?",
+  "a": "Seaside Heights",
+  "w": [
+   "Atlantic City",
+   "Point Pleasant",
+   "Asbury Park"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On \"Jersey Shore,\" what was the nickname of Mike Sorrentino?",
+  "a": "The Situation",
+  "w": [
+   "The Sitch Master",
+   "Mr. Abs",
+   "The Snooki"
+  ],
+  "d": 1
+ },
+ {
+  "q": "\"Jersey Shore\" popularized the acronym GTL. What does it stand for?",
+  "a": "Gym, Tan, Laundry",
+  "w": [
+   "Girls, Tan, Lounge",
+   "Gym, Tacos, Lifting",
+   "Go To Las Vegas"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On which network did \"Keeping Up with the Kardashians\" originally air?",
+  "a": "E!",
+  "w": [
+   "MTV",
+   "Bravo",
+   "VH1"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which franchise includes \"Beverly Hills,\" \"New Jersey,\" and \"Atlanta\" editions on Bravo?",
+  "a": "The Real Housewives",
+  "w": [
+   "Vanderpump Rules",
+   "Below Deck",
+   "Million Dollar Listing"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which dating show ends each episode with a rose ceremony?",
+  "a": "The Bachelor",
+  "w": [
+   "Love Island",
+   "Married at First Sight",
+   "Love Is Blind"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In Netflix's \"Love Is Blind,\" where do couples first get to know each other without seeing one another?",
+  "a": "The pods",
+  "w": [
+   "The villa",
+   "The cabins",
+   "The booths"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What Netflix documentary series made Joe Exotic a household name in 2020?",
+  "a": "Tiger King",
+  "w": [
+   "Making a Murderer",
+   "Wild Wild Country",
+   "Fyre"
+  ],
+  "d": 1
+ },
+ {
+  "q": "\"Making a Murderer\" centered on which Wisconsin man?",
+  "a": "Steven Avery",
+  "w": [
+   "Adnan Syed",
+   "Robert Durst",
+   "Joe Exotic"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Two competing 2019 documentaries covered which disastrous luxury music festival in the Bahamas?",
+  "a": "Fyre Festival",
+  "w": [
+   "Woodstock 99",
+   "Coachella",
+   "Bonnaroo"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"Squid Game,\" what childhood game is played in the very first round?",
+  "a": "Red Light, Green Light",
+  "w": [
+   "Tug of war",
+   "Marbles",
+   "Hopscotch"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the chess prodigy at the center of \"The Queen's Gambit\"?",
+  "a": "Beth Harmon",
+  "w": [
+   "Jolene Harmon",
+   "Alma Wheatley",
+   "Beth March"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In Netflix's \"Bridgerton,\" what is the pen name of the anonymous society gossip writer?",
+  "a": "Lady Whistledown",
+  "w": [
+   "Gossip Girl",
+   "Lady Danbury",
+   "Miss Featherington"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who is the anonymous narrator and blogger in \"Gossip Girl\" revealed to be in the original series finale?",
+  "a": "Dan Humphrey",
+  "w": [
+   "Serena van der Woodsen",
+   "Jenny Humphrey",
+   "Chuck Bass"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"The Mandalorian,\" fans nicknamed the small green character \"Baby Yoda.\" What is his real name?",
+  "a": "Grogu",
+  "w": [
+   "Din",
+   "Yaddle",
+   "Kuiil"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the fictional football club in \"Ted Lasso\"?",
+  "a": "AFC Richmond",
+  "w": [
+   "West Ham Rovers",
+   "Nottingham City",
+   "Richmond Rangers"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What word is written on the sign Ted Lasso tapes above his office door?",
+  "a": "Believe",
+  "w": [
+   "Hope",
+   "Courage",
+   "Kindness"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"The Bear,\" what kind of food does the family restaurant primarily serve at first?",
+  "a": "Italian beef sandwiches",
+  "w": [
+   "Deep-dish pizza",
+   "Hot dogs",
+   "Barbecue ribs"
+  ],
+  "d": 3
+ },
+ {
+  "q": "\"The Bear\" is set in which city?",
+  "a": "Chicago",
+  "w": [
+   "New York",
+   "Philadelphia",
+   "Boston"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the sci-fi anthology series where each episode is a dark tale about technology?",
+  "a": "Black Mirror",
+  "w": [
+   "The Outer Limits",
+   "Electric Dreams",
+   "Love, Death & Robots"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"Westworld,\" what are the robotic park inhabitants called?",
+  "a": "Hosts",
+  "w": [
+   "Synths",
+   "Replicants",
+   "Androids"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On \"Seinfeld,\" what does the Soup Nazi say to customers who displease him?",
+  "a": "No soup for you",
+  "w": [
+   "Next",
+   "Get out",
+   "Soup is over"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"Arrested Development,\" what is the name of the family's frozen-banana stand?",
+  "a": "Bluth's Original Frozen Banana",
+  "w": [
+   "Banana Republic",
+   "Bluth's Banana Hut",
+   "The Banana Shack"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On \"30 Rock,\" what is the name of the sketch show Liz Lemon writes for?",
+  "a": "TGS with Tracy Jordan",
+  "w": [
+   "Saturday Night Tonight",
+   "Studio 60",
+   "The Liz Lemon Hour"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What's the name of Phil and Claire Dunphy's youngest son on \"Modern Family\"?",
+  "a": "Luke",
+  "w": [
+   "Manny",
+   "Joe",
+   "Lily"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On \"Brooklyn Nine-Nine,\" what is the name of Captain Holt's beloved corgi?",
+  "a": "Cheddar",
+  "w": [
+   "Biscuit",
+   "Brie",
+   "Waffles"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which sitcom featured a group of community college students in a study group at Greendale?",
+  "a": "Community",
+  "w": [
+   "Undeclared",
+   "The Goldbergs",
+   "Abed's World"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On \"Everybody Loves Raymond,\" what does Ray do for a living?",
+  "a": "Sportswriter",
+  "w": [
+   "Cop",
+   "Accountant",
+   "Talk radio host"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On \"Frasier,\" what does Frasier do for a living in Seattle?",
+  "a": "Radio psychiatrist",
+  "w": [
+   "Talk show host",
+   "College professor",
+   "Therapist at a hospital"
+  ],
+  "d": 1
+ },
+ {
+  "q": "On \"Frasier,\" what is the name of Martin Crane's dog?",
+  "a": "Eddie",
+  "w": [
+   "Murray",
+   "Comet",
+   "Buddy"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On \"Home Improvement,\" what is the name of the show-within-the-show?",
+  "a": "Tool Time",
+  "w": [
+   "Hammer Time",
+   "Fix It Up",
+   "Tim's Toolbox"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On \"Home Improvement,\" what is unusual about neighbor Wilson?",
+  "a": "You never see the lower half of his face",
+  "w": [
+   "He only speaks in rhymes",
+   "He never leaves his house",
+   "He is never seen at all"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which sitcom featured Kelso, Hyde, Fez, and Jackie in a Wisconsin basement?",
+  "a": "That '70s Show",
+  "w": [
+   "Freaks and Geeks",
+   "Happy Days",
+   "The Wonder Years"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"That '70s Show,\" what is the name of the fictional Wisconsin town?",
+  "a": "Point Place",
+  "w": [
+   "Kenosha",
+   "Green Bay",
+   "Pine Valley"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which band released the 1991 album \"Nevermind\"?",
+  "a": "Nirvana",
+  "w": [
+   "Pearl Jam",
+   "Soundgarden",
+   "Alice in Chains"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Seattle band released the album \"Ten\" in 1991?",
+  "a": "Pearl Jam",
+  "w": [
+   "Nirvana",
+   "Soundgarden",
+   "Mudhoney"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What was the name of Britney Spears's 1999 debut album?",
+  "a": "...Baby One More Time",
+  "w": [
+   "Oops!... I Did It Again",
+   "Britney",
+   "Circus"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which boy band released the album \"No Strings Attached\" in 2000?",
+  "a": "NSYNC",
+  "w": [
+   "Backstreet Boys",
+   "98 Degrees",
+   "O-Town"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which boy band released \"Millennium\" in 1999?",
+  "a": "Backstreet Boys",
+  "w": [
+   "NSYNC",
+   "Boyz II Men",
+   "Westlife"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Spice Girl was nicknamed \"Posh\"?",
+  "a": "Victoria Beckham",
+  "w": [
+   "Geri Halliwell",
+   "Emma Bunton",
+   "Mel B"
+  ],
+  "d": 1
+ },
+ {
+  "q": "How many members were in the Spice Girls at their peak?",
+  "a": "Five",
+  "w": [
+   "Four",
+   "Three",
+   "Six"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Spice Girl was known as \"Baby Spice\"?",
+  "a": "Emma Bunton",
+  "w": [
+   "Mel C",
+   "Geri Halliwell",
+   "Victoria Beckham"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the title of Beyoncé's 2016 visual album?",
+  "a": "Lemonade",
+  "w": [
+   "Renaissance",
+   "4",
+   "Cowboy Carter"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the title of Beyoncé's 2024 country-influenced album?",
+  "a": "Cowboy Carter",
+  "w": [
+   "Lemonade",
+   "Renaissance",
+   "Texas Hold 'Em"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is Taylor Swift's 2014 album named after her birth year?",
+  "a": "1989",
+  "w": [
+   "1990",
+   "1987",
+   "1991"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Taylor Swift album was released by surprise in July 2020, during the pandemic?",
+  "a": "Folklore",
+  "w": [
+   "Evermore",
+   "Lover",
+   "Midnights"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Taylor Swift's record-breaking tour that began in 2023 was called what?",
+  "a": "The Eras Tour",
+  "w": [
+   "The Reputation Tour",
+   "The Lover Tour",
+   "The Midnights Tour"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What word does Taylor Swift add in parentheses to her re-recorded albums?",
+  "a": "Taylor's Version",
+  "w": [
+   "Re-Recorded",
+   "Swift Edition",
+   "Deluxe Version"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Adele's albums are famously named after what?",
+  "a": "Her age when she made them",
+  "w": [
+   "Years they were released",
+   "Her lucky numbers",
+   "Track counts"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which British singer released the 2006 album \"Back to Black\"?",
+  "a": "Amy Winehouse",
+  "w": [
+   "Adele",
+   "Lily Allen",
+   "Joss Stone"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is Lady Gaga's 2008 debut album titled?",
+  "a": "The Fame",
+  "w": [
+   "The Fame Monster",
+   "Born This Way",
+   "Artpop"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which artist wore a dress made of raw meat to the 2010 MTV VMAs?",
+  "a": "Lady Gaga",
+  "w": [
+   "Katy Perry",
+   "Nicki Minaj",
+   "Kesha"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which rapper interrupted Taylor Swift's acceptance speech at the 2009 MTV VMAs?",
+  "a": "Kanye West",
+  "w": [
+   "Jay-Z",
+   "Eminem",
+   "Drake"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is Eminem's alter ego, which appears in the title of his 1999 and 2000 albums?",
+  "a": "Slim Shady",
+  "w": [
+   "Marshall Mathers",
+   "Stan",
+   "Rabbit"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Eminem's semi-autobiographical 2002 film is named after what Detroit road?",
+  "a": "8 Mile",
+  "w": [
+   "7 Mile",
+   "Woodward",
+   "Gratiot"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which rapper founded Roc-A-Fella Records and released \"The Blueprint\" in 2001?",
+  "a": "Jay-Z",
+  "w": [
+   "Nas",
+   "DMX",
+   "50 Cent"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What was 50 Cent's 2003 debut studio album called?",
+  "a": "Get Rich or Die Tryin'",
+  "w": [
+   "The Massacre",
+   "Curtis",
+   "Before I Self Destruct"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which artist released \"To Pimp a Butterfly\" and won a Pulitzer Prize for \"DAMN.\"?",
+  "a": "Kendrick Lamar",
+  "w": [
+   "J. Cole",
+   "Childish Gambino",
+   "Chance the Rapper"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who headlined the Super Bowl LVIII halftime show in Las Vegas in February 2024?",
+  "a": "Usher",
+  "w": [
+   "Rihanna",
+   "The Weeknd",
+   "Kendrick Lamar"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who headlined the Super Bowl halftime show in 2023 and revealed she was pregnant?",
+  "a": "Rihanna",
+  "w": [
+   "Beyoncé",
+   "Shakira",
+   "Jennifer Lopez"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which two singers co-headlined the 2020 Super Bowl halftime show in Miami?",
+  "a": "Shakira and Jennifer Lopez",
+  "w": [
+   "Beyoncé and Bruno Mars",
+   "Lady Gaga and Katy Perry",
+   "Rihanna and Cardi B"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What wardrobe incident at the 2004 Super Bowl halftime show caused a national uproar?",
+  "a": "Janet Jackson's costume malfunction",
+  "w": [
+   "Britney Spears falling",
+   "Madonna's cape catching fire",
+   "Mariah Carey's lip-sync failure"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who headlined the 2018 Super Bowl halftime show, 14 years after his infamous 2004 appearance with Janet Jackson?",
+  "a": "Justin Timberlake",
+  "w": [
+   "Bruno Mars",
+   "Prince",
+   "Usher"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which artist performed \"Purple Rain\" during a rainstorm at the 2007 Super Bowl halftime?",
+  "a": "Prince",
+  "w": [
+   "Bruce Springsteen",
+   "Tom Petty",
+   "The Rolling Stones"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which musician famously changed his name to an unpronounceable symbol in 1993?",
+  "a": "Prince",
+  "w": [
+   "Puff Daddy",
+   "Sting",
+   "Moby"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Sean Combs has gone by which of these names?",
+  "a": "Puff Daddy",
+  "w": [
+   "Lil Wayne",
+   "Ice Cube",
+   "Tupac"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What was the real name of the rapper known as The Notorious B.I.G.?",
+  "a": "Christopher Wallace",
+  "w": [
+   "Tupac Shakur",
+   "Andre Young",
+   "Calvin Broadus"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is Snoop Dogg's real first name?",
+  "a": "Calvin",
+  "w": [
+   "Cordell",
+   "Curtis",
+   "Clifford"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which group released \"Hey Ya!\" in 2003?",
+  "a": "OutKast",
+  "w": [
+   "The Black Eyed Peas",
+   "N.E.R.D.",
+   "Gnarls Barkley"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which duo was made up of Andre 3000 and Big Boi?",
+  "a": "OutKast",
+  "w": [
+   "Kris Kross",
+   "Gnarls Barkley",
+   "Run the Jewels"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which pop-rap duo from the early 1990s famously wore their clothes backwards?",
+  "a": "Kris Kross",
+  "w": [
+   "Salt-N-Pepa",
+   "DJ Jazzy Jeff & the Fresh Prince",
+   "Milli Vanilli"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which 1980s-90s duo lost their Grammy after it was revealed they didn't sing on their records?",
+  "a": "Milli Vanilli",
+  "w": [
+   "Kris Kross",
+   "Wham!",
+   "Roxette"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Icelandic singer famously wore a swan dress to the 2001 Oscars?",
+  "a": "Björk",
+  "w": [
+   "Sinéad O'Connor",
+   "Enya",
+   "Alanis Morissette"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Canadian singer's 1995 album \"Jagged Little Pill\" became a huge hit?",
+  "a": "Alanis Morissette",
+  "w": [
+   "Avril Lavigne",
+   "Shania Twain",
+   "Sarah McLachlan"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Canadian country-pop star released \"Come On Over\" in 1997, one of the best-selling albums ever?",
+  "a": "Shania Twain",
+  "w": [
+   "Faith Hill",
+   "Celine Dion",
+   "LeAnn Rimes"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Celine Dion sang the theme song for which 1997 blockbuster?",
+  "a": "Titanic",
+  "w": [
+   "Armageddon",
+   "The Bodyguard",
+   "Pearl Harbor"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Whitney Houston's huge 1992 cover of \"I Will Always Love You\" was from which film?",
+  "a": "The Bodyguard",
+  "w": [
+   "Waiting to Exhale",
+   "The Preacher's Wife",
+   "Sparkle"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who originally wrote and recorded \"I Will Always Love You\"?",
+  "a": "Dolly Parton",
+  "w": [
+   "Linda Ronstadt",
+   "Patsy Cline",
+   "Reba McEntire"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Gwen Stefani rose to fame as the lead singer of which band?",
+  "a": "No Doubt",
+  "w": [
+   "Garbage",
+   "Hole",
+   "The Cranberries"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who sang \"Genie in a Bottle\" in 1999?",
+  "a": "Christina Aguilera",
+  "w": [
+   "Britney Spears",
+   "Mandy Moore",
+   "Jessica Simpson"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which future pop stars were on \"The All-New Mickey Mouse Club\" together in the early 1990s?",
+  "a": "Britney Spears, Justin Timberlake, and Christina Aguilera",
+  "w": [
+   "Miley Cyrus and Selena Gomez",
+   "Jessica Simpson and Nick Lachey",
+   "Demi Lovato and the Jonas Brothers"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In \"Hannah Montana,\" Miley's real-life dad plays her dad. Who is he?",
+  "a": "Billy Ray Cyrus",
+  "w": [
+   "Garth Brooks",
+   "Kenny Chesney",
+   "Tim McGraw"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which brothers starred in Disney's \"Camp Rock\"?",
+  "a": "The Jonas Brothers",
+  "w": [
+   "Hanson",
+   "The Sprouse twins",
+   "The Hemsworths"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which band of brothers had a 1997 hit with \"MMMBop\"?",
+  "a": "Hanson",
+  "w": [
+   "The Jonas Brothers",
+   "The Moffatts",
+   "Five"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which 1996 song by Los del Río became a worldwide dance craze?",
+  "a": "Macarena",
+  "w": [
+   "La Bamba",
+   "Livin' la Vida Loca",
+   "Mambo No. 5"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who sang \"Livin' la Vida Loca\" in 1999?",
+  "a": "Ricky Martin",
+  "w": [
+   "Enrique Iglesias",
+   "Marc Anthony",
+   "Lou Bega"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Lou Bega's 1999 hit listed several women's names. What was the song's title?",
+  "a": "Mambo No. 5",
+  "w": [
+   "Mambo No. 3",
+   "Cha Cha No. 5",
+   "Salsa No. 7"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What 2012 K-pop song by Psy became the first YouTube video to reach a billion views?",
+  "a": "Gangnam Style",
+  "w": [
+   "Gentleman",
+   "Daddy",
+   "Hangover"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which K-pop group's members include RM, Jin, Suga, j-hope, Jimin, V, and Jungkook?",
+  "a": "BTS",
+  "w": [
+   "EXO",
+   "Big Bang",
+   "Seventeen"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which K-pop girl group performed at Coachella in 2019 and released \"How You Like That\"?",
+  "a": "Blackpink",
+  "w": [
+   "Twice",
+   "Red Velvet",
+   "Girls' Generation"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who sang \"Despacito\" with Daddy Yankee in the hit 2017 song?",
+  "a": "Luis Fonsi",
+  "w": [
+   "J Balvin",
+   "Bad Bunny",
+   "Enrique Iglesias"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Puerto Rican star released the 2022 album \"Un Verano Sin Ti\"?",
+  "a": "Bad Bunny",
+  "w": [
+   "Daddy Yankee",
+   "Ozuna",
+   "Rauw Alejandro"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What 2019 Lil Nas X song broke the record for most weeks at No. 1 on the Billboard Hot 100 at that time?",
+  "a": "Old Town Road",
+  "w": [
+   "Montero",
+   "Panini",
+   "Industry Baby"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who joined Lil Nas X on the remix of \"Old Town Road\"?",
+  "a": "Billy Ray Cyrus",
+  "w": [
+   "Garth Brooks",
+   "Blake Shelton",
+   "Keith Urban"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the real name of the singer known as The Weeknd?",
+  "a": "Abel Tesfaye",
+  "w": [
+   "Aubrey Graham",
+   "Shawn Carter",
+   "Donald Glover"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Childish Gambino song won Record of the Year at the 2019 Grammys?",
+  "a": "This Is America",
+  "w": [
+   "Redbone",
+   "Feels Like Summer",
+   "3005"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which singer released the albums \"Sour\" and \"Guts\"?",
+  "a": "Olivia Rodrigo",
+  "w": [
+   "Billie Eilish",
+   "Sabrina Carpenter",
+   "Gracie Abrams"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Billie Eilish album won Album of the Year at the 2020 Grammys?",
+  "a": "When We All Fall Asleep, Where Do We Go?",
+  "w": [
+   "Happier Than Ever",
+   "Hit Me Hard and Soft",
+   "Don't Smile at Me"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who is Billie Eilish's brother and main collaborator?",
+  "a": "Finneas",
+  "w": [
+   "Jack Antonoff",
+   "Max Martin",
+   "Charlie Puth"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Bruno Mars and Mark Ronson song was a massive 2014-2015 hit?",
+  "a": "Uptown Funk",
+  "w": [
+   "Treasure",
+   "24K Magic",
+   "Locked Out of Heaven"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which singer had a 2013 hit with \"Happy\" from \"Despicable Me 2\"?",
+  "a": "Pharrell Williams",
+  "w": [
+   "Robin Thicke",
+   "CeeLo Green",
+   "Bruno Mars"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which singer had a hit with \"Call Me Maybe\" in 2012?",
+  "a": "Carly Rae Jepsen",
+  "w": [
+   "Selena Gomez",
+   "Ellie Goulding",
+   "Ashley Tisdale"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which British boy band was formed on \"The X Factor\" in 2010?",
+  "a": "One Direction",
+  "w": [
+   "The Wanted",
+   "Take That",
+   "JLS"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which One Direction member left the band in 2015 before the hiatus?",
+  "a": "Zayn Malik",
+  "w": [
+   "Harry Styles",
+   "Niall Horan",
+   "Louis Tomlinson"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Harry Styles's 2022 album that included \"As It Was\" is called what?",
+  "a": "Harry's House",
+  "w": [
+   "Fine Line",
+   "Harry Styles",
+   "Watermelon Sugar"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which singer was discovered on YouTube and signed partly thanks to Usher?",
+  "a": "Justin Bieber",
+  "w": [
+   "Shawn Mendes",
+   "Charlie Puth",
+   "Austin Mahone"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Katy Perry's breakout 2008 single was titled what?",
+  "a": "I Kissed a Girl",
+  "w": [
+   "Firework",
+   "Roar",
+   "California Gurls"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which singer is from Barbados and had a 2007 hit with \"Umbrella\"?",
+  "a": "Rihanna",
+  "w": [
+   "Ciara",
+   "Nelly Furtado",
+   "Shakira"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Rihanna's cosmetics brand is called what?",
+  "a": "Fenty Beauty",
+  "w": [
+   "Glossier",
+   "Rare Beauty",
+   "Haus Labs"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Selena Gomez's makeup brand is called what?",
+  "a": "Rare Beauty",
+  "w": [
+   "Fenty Beauty",
+   "Kylie Cosmetics",
+   "Ilia"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which band sang \"Mr. Brightside\" in 2004?",
+  "a": "The Killers",
+  "w": [
+   "The Strokes",
+   "Franz Ferdinand",
+   "Kings of Leon"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which band, led by Chris Martin, released \"Yellow\" in 2000?",
+  "a": "Coldplay",
+  "w": [
+   "Radiohead",
+   "Travis",
+   "Keane"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which British band released \"OK Computer\" in 1997?",
+  "a": "Radiohead",
+  "w": [
+   "Blur",
+   "Oasis",
+   "Pulp"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which brothers led the Britpop band Oasis?",
+  "a": "Liam and Noel Gallagher",
+  "w": [
+   "Damon and Graham Albarn",
+   "Ray and Dave Davies",
+   "Jarvis and Steve Cocker"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which pop-punk band released \"Dookie\" in 1994 and \"American Idiot\" in 2004?",
+  "a": "Green Day",
+  "w": [
+   "Blink-182",
+   "The Offspring",
+   "Sum 41"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which band released \"Enema of the State\" in 1999?",
+  "a": "Blink-182",
+  "w": [
+   "Green Day",
+   "Good Charlotte",
+   "Fall Out Boy"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which band's 2006 album \"The Black Parade\" became an emo landmark?",
+  "a": "My Chemical Romance",
+  "w": [
+   "Fall Out Boy",
+   "Panic! at the Disco",
+   "Paramore"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Hayley Williams is the lead singer of which band?",
+  "a": "Paramore",
+  "w": [
+   "Evanescence",
+   "Flyleaf",
+   "Garbage"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which nu-metal band released \"Hybrid Theory\" in 2000?",
+  "a": "Linkin Park",
+  "w": [
+   "Limp Bizkit",
+   "Korn",
+   "Papa Roach"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which singer led Linkin Park until his death in 2017?",
+  "a": "Chester Bennington",
+  "w": [
+   "Chris Cornell",
+   "Scott Weiland",
+   "Layne Staley"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which country star released the 1990 hit \"Friends in Low Places\"?",
+  "a": "Garth Brooks",
+  "w": [
+   "George Strait",
+   "Alan Jackson",
+   "Clint Black"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which trio, formerly called the Dixie Chicks, shortened their name in 2020?",
+  "a": "The Chicks",
+  "w": [
+   "The Belles",
+   "The Band Perry",
+   "Lady A"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which group, formerly known as Lady Antebellum, shortened its name in 2020?",
+  "a": "Lady A",
+  "w": [
+   "The Chicks",
+   "Little Big Town",
+   "Sugarland"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which band's \"Crash\" album included \"Crash Into Me\" in 1996?",
+  "a": "Dave Matthews Band",
+  "w": [
+   "Hootie & the Blowfish",
+   "Counting Crows",
+   "Matchbox Twenty"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who was the lead singer of Hootie & the Blowfish?",
+  "a": "Darius Rucker",
+  "w": [
+   "Rob Thomas",
+   "Adam Duritz",
+   "Dave Matthews"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Rob Thomas fronted which band before collaborating with Santana on \"Smooth\"?",
+  "a": "Matchbox Twenty",
+  "w": [
+   "Third Eye Blind",
+   "Counting Crows",
+   "Collective Soul"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which streaming service launched in Sweden in 2008 and changed music listening?",
+  "a": "Spotify",
+  "w": [
+   "Pandora",
+   "Tidal",
+   "Deezer"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What file-sharing service shut down in 2001 after lawsuits led by Metallica and others?",
+  "a": "Napster",
+  "w": [
+   "LimeWire",
+   "Kazaa",
+   "BitTorrent"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What was Microsoft's competitor to the iPod, launched in 2006?",
+  "a": "Zune",
+  "w": [
+   "Surface",
+   "Rio",
+   "Walkman"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which 1997 film won 11 Oscars including Best Picture and starred Leonardo DiCaprio?",
+  "a": "Titanic",
+  "w": [
+   "The English Patient",
+   "Good Will Hunting",
+   "L.A. Confidential"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which film finally won Leonardo DiCaprio his first Best Actor Oscar?",
+  "a": "The Revenant",
+  "w": [
+   "The Wolf of Wall Street",
+   "The Departed",
+   "Once Upon a Time in Hollywood"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"Forrest Gump,\" what does Forrest's mother say life is like?",
+  "a": "A box of chocolates",
+  "w": [
+   "A long road",
+   "A game of ping-pong",
+   "A bowl of cherries"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of Forrest Gump's shrimp company?",
+  "a": "Bubba Gump Shrimp Co.",
+  "w": [
+   "Gump & Dan Shrimp",
+   "Jenny's Shrimp",
+   "Alabama Shrimp Co."
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which 1999 film features a red pill and a blue pill?",
+  "a": "The Matrix",
+  "w": [
+   "Fight Club",
+   "eXistenZ",
+   "Dark City"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the first rule of Fight Club?",
+  "a": "You do not talk about Fight Club",
+  "w": [
+   "No shirts, no shoes",
+   "Fights go on as long as they have to",
+   "Only two guys to a fight"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who plays Tyler Durden in \"Fight Club\"?",
+  "a": "Brad Pitt",
+  "w": [
+   "Edward Norton",
+   "Jared Leto",
+   "Matt Damon"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which 1994 Quentin Tarantino film features a dance contest at Jack Rabbit Slim's?",
+  "a": "Pulp Fiction",
+  "w": [
+   "Reservoir Dogs",
+   "Jackie Brown",
+   "Kill Bill"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"Jurassic Park,\" what does the T. rex's approach first cause to ripple?",
+  "a": "A cup of water",
+  "w": [
+   "A puddle of mud",
+   "A pool",
+   "A bowl of soup"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"Home Alone,\" where are the McCallisters flying when they leave Kevin behind?",
+  "a": "Paris",
+  "w": [
+   "London",
+   "Rome",
+   "Miami"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"Home Alone 2,\" which city does Kevin end up in?",
+  "a": "New York City",
+  "w": [
+   "Chicago",
+   "Miami",
+   "Los Angeles"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What are the two burglars called in \"Home Alone\"?",
+  "a": "The Wet Bandits",
+  "w": [
+   "The Sticky Bandits",
+   "The Dumb Bandits",
+   "The Bumbling Burglars"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What 1990 film starred Julia Roberts as Vivian alongside Richard Gere?",
+  "a": "Pretty Woman",
+  "w": [
+   "Runaway Bride",
+   "Notting Hill",
+   "My Best Friend's Wedding"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"Clueless,\" what is the name of Alicia Silverstone's character?",
+  "a": "Cher Horowitz",
+  "w": [
+   "Tai Frasier",
+   "Dionne Davenport",
+   "Amber Mariens"
+  ],
+  "d": 2
+ },
+ {
+  "q": "\"Clueless\" is a modern updating of which Jane Austen novel?",
+  "a": "Emma",
+  "w": [
+   "Pride and Prejudice",
+   "Persuasion",
+   "Sense and Sensibility"
+  ],
+  "d": 2
+ },
+ {
+  "q": "\"10 Things I Hate About You\" is loosely based on which Shakespeare play?",
+  "a": "The Taming of the Shrew",
+  "w": [
+   "Much Ado About Nothing",
+   "Twelfth Night",
+   "A Midsummer Night's Dream"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"Mean Girls,\" what day of the week do the Plastics wear pink?",
+  "a": "Wednesday",
+  "w": [
+   "Monday",
+   "Friday",
+   "Tuesday"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"Mean Girls,\" what is the name of the book of insults the Plastics keep?",
+  "a": "The Burn Book",
+  "w": [
+   "The Slam Book",
+   "The Pink Book",
+   "The Plastic Book"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who played Cady Heron in the original 2004 \"Mean Girls\"?",
+  "a": "Lindsay Lohan",
+  "w": [
+   "Rachel McAdams",
+   "Amanda Seyfried",
+   "Lacey Chabert"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"Napoleon Dynamite,\" what does Napoleon's brother Kip spend all day doing?",
+  "a": "Chatting online",
+  "w": [
+   "Practicing karate",
+   "Playing video games",
+   "Selling Tupperware"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What 2004 comedy features the Average Joe's gym team?",
+  "a": "Dodgeball: A True Underdog Story",
+  "w": [
+   "Old School",
+   "Blades of Glory",
+   "Balls of Fury"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"Anchorman,\" what city is Ron Burgundy a news anchor in?",
+  "a": "San Diego",
+  "w": [
+   "Los Angeles",
+   "Phoenix",
+   "San Francisco"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of Ron Burgundy's dog in \"Anchorman\"?",
+  "a": "Baxter",
+  "w": [
+   "Buster",
+   "Bruno",
+   "Rufus"
+  ],
+  "d": 2
+ },
+ {
+  "q": "According to Buddy in \"Elf,\" which of these is one of the four main elf food groups?",
+  "a": "Syrup",
+  "w": [
+   "Gingerbread",
+   "Hot cocoa",
+   "Marshmallows"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which actor played the Grinch in the 2000 live-action \"How the Grinch Stole Christmas\"?",
+  "a": "Jim Carrey",
+  "w": [
+   "Mike Myers",
+   "Robin Williams",
+   "Eddie Murphy"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"Austin Powers,\" what is the name of Dr. Evil's tiny clone?",
+  "a": "Mini-Me",
+  "w": [
+   "Little Evil",
+   "Number Two",
+   "Scott"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"Wayne's World,\" what city is Wayne's basement cable show based in?",
+  "a": "Aurora, Illinois",
+  "w": [
+   "Naperville, Illinois",
+   "Gary, Indiana",
+   "Joliet, Illinois"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Adam Sandler movie features a hockey player turned golfer?",
+  "a": "Happy Gilmore",
+  "w": [
+   "Billy Madison",
+   "The Waterboy",
+   "Big Daddy"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"The Waterboy,\" Bobby's mama insists that foosball is what?",
+  "a": "The devil",
+  "w": [
+   "A sin",
+   "For fools",
+   "A waste of time"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which 1993 film has Bill Murray living the same day over and over?",
+  "a": "Groundhog Day",
+  "w": [
+   "Scrooged",
+   "What About Bob?",
+   "Stripes"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"Groundhog Day,\" what Pennsylvania town is Phil Connors stuck in?",
+  "a": "Punxsutawney",
+  "w": [
+   "Hershey",
+   "Scranton",
+   "Altoona"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What phrase, meaning \"no worries,\" do Timon and Pumbaa teach Simba?",
+  "a": "Hakuna Matata",
+  "w": [
+   "Asante Sana",
+   "Jambo Bwana",
+   "Circle of Life"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which 1995 film was the first fully computer-animated feature film?",
+  "a": "Toy Story",
+  "w": [
+   "A Bug's Life",
+   "Antz",
+   "Shrek"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the evil emperor in Buzz Lightyear's backstory?",
+  "a": "Zurg",
+  "w": [
+   "Zorg",
+   "Zarkon",
+   "Zod"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In \"Finding Nemo,\" what kind of fish is Dory?",
+  "a": "Blue tang",
+  "w": [
+   "Clownfish",
+   "Angelfish",
+   "Butterflyfish"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In \"Finding Nemo,\" what address does Dory memorize?",
+  "a": "P. Sherman, 42 Wallaby Way, Sydney",
+  "w": [
+   "P. Sherman, 24 Kangaroo Lane, Sydney",
+   "42 Coral Way, Melbourne",
+   "P. Sherman, 42 Reef Road, Perth"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"Monsters, Inc.,\" what are monsters collecting from children to power their city?",
+  "a": "Screams",
+  "w": [
+   "Laughs",
+   "Dreams",
+   "Tears"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the little girl in \"Monsters, Inc.\"?",
+  "a": "Boo",
+  "w": [
+   "Dot",
+   "Mabel",
+   "Penny"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"The Incredibles,\" what is the name of the costume designer who hates capes?",
+  "a": "Edna Mode",
+  "w": [
+   "Mirage",
+   "Evelyn Deavor",
+   "Helen Parr"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"Shrek,\" what does Shrek compare ogres to, because they have layers?",
+  "a": "Onions",
+  "w": [
+   "Cakes",
+   "Parfaits",
+   "Lasagna"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which comedian voiced Donkey in \"Shrek\"?",
+  "a": "Eddie Murphy",
+  "w": [
+   "Chris Rock",
+   "Martin Lawrence",
+   "Chris Tucker"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which 2021 Disney film includes the song \"We Don't Talk About Bruno\"?",
+  "a": "Encanto",
+  "w": [
+   "Coco",
+   "Moana",
+   "Raya and the Last Dragon"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"Moana,\" who voices the demigod Maui?",
+  "a": "Dwayne Johnson",
+  "w": [
+   "Jason Momoa",
+   "Vin Diesel",
+   "Kevin Hart"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"Coco,\" what holiday is central to the plot?",
+  "a": "Día de los Muertos",
+  "w": [
+   "Cinco de Mayo",
+   "Christmas",
+   "Las Posadas"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What 2023 film about a doll became the year's highest-grossing release worldwide?",
+  "a": "Barbie",
+  "w": [
+   "Oppenheimer",
+   "The Super Mario Bros. Movie",
+   "Wonka"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who directed \"Barbie\" (2023)?",
+  "a": "Greta Gerwig",
+  "w": [
+   "Sofia Coppola",
+   "Olivia Wilde",
+   "Noah Baumbach"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who directed \"Oppenheimer\" (2023)?",
+  "a": "Christopher Nolan",
+  "w": [
+   "Denis Villeneuve",
+   "Steven Spielberg",
+   "David Fincher"
+  ],
+  "d": 1
+ },
+ {
+  "q": "The simultaneous July 2023 release of two very different films inspired what portmanteau?",
+  "a": "Barbenheimer",
+  "w": [
+   "Oppenbarbie",
+   "Pinkbomb",
+   "Barbiebomb"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which film won Best Picture at the 2023 Oscars and follows a laundromat owner across the multiverse?",
+  "a": "Everything Everywhere All at Once",
+  "w": [
+   "The Banshees of Inisherin",
+   "Top Gun: Maverick",
+   "The Fabelmans"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which film became the first non-English language film to win Best Picture, in 2020?",
+  "a": "Parasite",
+  "w": [
+   "Roma",
+   "Crouching Tiger, Hidden Dragon",
+   "Life Is Beautiful"
+  ],
+  "d": 2
+ },
+ {
+  "q": "At the 2017 Oscars, \"La La Land\" was mistakenly announced as Best Picture instead of which film?",
+  "a": "Moonlight",
+  "w": [
+   "Hidden Figures",
+   "Arrival",
+   "Manchester by the Sea"
+  ],
+  "d": 2
+ },
+ {
+  "q": "At the 2022 Oscars, Will Smith slapped which presenter on stage?",
+  "a": "Chris Rock",
+  "w": [
+   "Kevin Hart",
+   "Jimmy Kimmel",
+   "Ricky Gervais"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"Titanic,\" what is the name of the necklace's blue diamond?",
+  "a": "The Heart of the Ocean",
+  "w": [
+   "The Star of India",
+   "The Blue Heart",
+   "The Hope of the Sea"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which James Cameron film overtook \"Titanic\" to become the highest-grossing film at the time, in 2010?",
+  "a": "Avatar",
+  "w": [
+   "Terminator 2",
+   "The Abyss",
+   "True Lies"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"Terminator 2,\" what model is the shape-shifting liquid metal Terminator?",
+  "a": "T-1000",
+  "w": [
+   "T-800",
+   "T-X",
+   "T-3000"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"Men in Black,\" what device erases people's memories?",
+  "a": "Neuralyzer",
+  "w": [
+   "Memory Wand",
+   "Mind Zapper",
+   "Blinker"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"Twister\" (1996), what is the name of the sensor device the storm chasers try to launch into a tornado?",
+  "a": "Dorothy",
+  "w": [
+   "Toto",
+   "Glinda",
+   "Auntie Em"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In \"The Sixth Sense,\" what does young Cole famously say he sees?",
+  "a": "Dead people",
+  "w": [
+   "Ghosts everywhere",
+   "Monsters",
+   "Strange lights"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who directed \"The Sixth Sense,\" \"Unbreakable,\" and \"Signs\"?",
+  "a": "M. Night Shyamalan",
+  "w": [
+   "Steven Spielberg",
+   "Sam Raimi",
+   "David Fincher"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What 1999 found-footage horror film was famously marketed as real?",
+  "a": "The Blair Witch Project",
+  "w": [
+   "Paranormal Activity",
+   "Cloverfield",
+   "REC"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which horror franchise features the masked killer Ghostface?",
+  "a": "Scream",
+  "w": [
+   "Halloween",
+   "I Know What You Did Last Summer",
+   "Urban Legend"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"Get Out\" (2017), what is the hypnotic void the main character falls into called?",
+  "a": "The Sunken Place",
+  "w": [
+   "The Dark Room",
+   "The Hollow",
+   "The Basement"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who wrote and directed \"Get Out\"?",
+  "a": "Jordan Peele",
+  "w": [
+   "Ari Aster",
+   "Jason Blum",
+   "Keegan-Michael Key"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"The Silence of the Lambs,\" what is Hannibal Lecter's nickname?",
+  "a": "Hannibal the Cannibal",
+  "w": [
+   "The Chianti Killer",
+   "Doctor Death",
+   "Buffalo Bill"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which film franchise follows Dominic Toretto and his \"family\"?",
+  "a": "The Fast and the Furious",
+  "w": [
+   "Need for Speed",
+   "Transporter",
+   "Gone in 60 Seconds"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"John Wick,\" what event sets John on his path of revenge?",
+  "a": "His dog is killed",
+  "w": [
+   "His car is wrecked",
+   "His wife is kidnapped",
+   "His house is burned"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of Captain Jack Sparrow's ship?",
+  "a": "The Black Pearl",
+  "w": [
+   "The Flying Dutchman",
+   "Queen Anne's Revenge",
+   "The Interceptor"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What did Gollum call the One Ring?",
+  "a": "My precious",
+  "w": [
+   "My treasure",
+   "My darling",
+   "My gold"
+  ],
+  "d": 1
+ },
+ {
+  "q": "\"The Lord of the Rings\" films were shot primarily in which country?",
+  "a": "New Zealand",
+  "w": [
+   "Australia",
+   "Ireland",
+   "Iceland"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which film won Best Picture at the 2004 Oscars, sweeping all 11 of its nominations?",
+  "a": "The Lord of the Rings: The Return of the King",
+  "w": [
+   "Master and Commander",
+   "Mystic River",
+   "Lost in Translation"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"The Hunger Games,\" what district is Katniss Everdeen from?",
+  "a": "District 12",
+  "w": [
+   "District 13",
+   "District 11",
+   "District 1"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In the \"Twilight\" saga, what is Bella's vampire love interest's name?",
+  "a": "Edward Cullen",
+  "w": [
+   "Jacob Black",
+   "Jasper Hale",
+   "Carlisle Cullen"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Jacob Black in \"Twilight\" belongs to what kind of supernatural group?",
+  "a": "Shape-shifting wolves",
+  "w": [
+   "Vampires",
+   "Witches",
+   "Fae"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"The Devil Wears Prada,\" what is the name of the fashion magazine editor played by Meryl Streep?",
+  "a": "Miranda Priestly",
+  "w": [
+   "Emily Charlton",
+   "Andrea Sachs",
+   "Nigel Kipling"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which musical film features the song \"This Is Me\" and stars Hugh Jackman as P.T. Barnum?",
+  "a": "The Greatest Showman",
+  "w": [
+   "Les Misérables",
+   "Moulin Rouge!",
+   "Chicago"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which ABBA-song-filled movie musical was released in 2008?",
+  "a": "Mamma Mia!",
+  "w": [
+   "Hairspray",
+   "Rock of Ages",
+   "Dreamgirls"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"Top Gun: Maverick\" (2022), who reprised his role as Iceman?",
+  "a": "Val Kilmer",
+  "w": [
+   "Anthony Edwards",
+   "Tom Skerritt",
+   "Kelly McGillis"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"Meet the Parents\" (2000), what is Greg Focker's profession?",
+  "a": "Male nurse",
+  "w": [
+   "Doctor",
+   "Schoolteacher",
+   "Lawyer"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In \"Zoolander,\" what is Derek Zoolander's signature look?",
+  "a": "Blue Steel",
+  "w": [
+   "Magnum",
+   "Le Tigre",
+   "Ferrari"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"The Princess Diaries,\" what fictional country does Mia learn she is heir to?",
+  "a": "Genovia",
+  "w": [
+   "Aldovia",
+   "Belgravia",
+   "Ruritania"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"Legally Blonde,\" which law school does Elle Woods attend?",
+  "a": "Harvard",
+  "w": [
+   "Yale",
+   "Stanford",
+   "Columbia"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of Elle Woods's Chihuahua in \"Legally Blonde\"?",
+  "a": "Bruiser",
+  "w": [
+   "Peanut",
+   "Tinkerbell",
+   "Coco"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What 1998 Nintendo Game Boy game introduced Pikachu to most Americans?",
+  "a": "Pokémon Red and Blue",
+  "w": [
+   "Pokémon Gold and Silver",
+   "Pokémon Yellow",
+   "Pokémon Snap"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In Pokémon Red and Blue, which three starter Pokémon can you choose from?",
+  "a": "Bulbasaur, Charmander, Squirtle",
+  "w": [
+   "Pikachu, Eevee, Jigglypuff",
+   "Chikorita, Cyndaquil, Totodile",
+   "Treecko, Torchic, Mudkip"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of Ash Ketchum's hometown in the Pokémon anime?",
+  "a": "Pallet Town",
+  "w": [
+   "Viridian City",
+   "Cerulean City",
+   "Lavender Town"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What 2016 mobile game had people wandering their neighborhoods catching creatures?",
+  "a": "Pokémon Go",
+  "w": [
+   "Ingress",
+   "Harry Potter: Wizards Unite",
+   "Monster Hunter Now"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What electronic pet from Japan was a huge fad in the late 1990s?",
+  "a": "Tamagotchi",
+  "w": [
+   "Furby",
+   "Giga Pet",
+   "Neopet"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What furry, owl-like talking toy was the must-have gift of the 1998 holiday season?",
+  "a": "Furby",
+  "w": [
+   "Tickle Me Elmo",
+   "Teddy Ruxpin",
+   "Zhu Zhu Pet"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Sesame Street toy caused stampedes during the 1996 holiday season?",
+  "a": "Tickle Me Elmo",
+  "w": [
+   "Big Bird Talker",
+   "Cookie Monster Chomper",
+   "Furby"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which small, bean-filled plush toys became a 1990s collector frenzy?",
+  "a": "Beanie Babies",
+  "w": [
+   "Pound Puppies",
+   "Cabbage Patch Kids",
+   "Polly Pocket"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What company made Beanie Babies?",
+  "a": "Ty",
+  "w": [
+   "Mattel",
+   "Hasbro",
+   "Fisher-Price"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What fidget toy with a ball-bearing center became a massive fad in 2017?",
+  "a": "Fidget spinner",
+  "w": [
+   "Fidget cube",
+   "Pop It",
+   "Tangle"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which handheld spinning-top battle toy, introduced in Japan around 2000, was popular with kids?",
+  "a": "Beyblade",
+  "w": [
+   "Bakugan",
+   "Yo-kai Watch",
+   "Pogs"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What 1990s schoolyard game involved stacking and slamming cardboard discs?",
+  "a": "Pogs",
+  "w": [
+   "Tazos",
+   "Milk caps bingo",
+   "Tiddlywinks"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What line of edgy, big-eyed fashion dolls debuted in 2001 to rival Barbie?",
+  "a": "Bratz",
+  "w": [
+   "Monster High",
+   "Polly Pocket",
+   "My Scene"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What was Nintendo's motion-controlled console released in 2006?",
+  "a": "Wii",
+  "w": [
+   "GameCube",
+   "Switch",
+   "DS"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which console did Microsoft release in 2001 to enter the video game market?",
+  "a": "Xbox",
+  "w": [
+   "Xbox 360",
+   "Zune",
+   "Dreamcast"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What was Sega's final home console, released in North America in 1999?",
+  "a": "Dreamcast",
+  "w": [
+   "Saturn",
+   "Genesis",
+   "Game Gear"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which 1997 Nintendo 64 shooter based on a spy franchise was a split-screen favorite?",
+  "a": "GoldenEye 007",
+  "w": [
+   "Perfect Dark",
+   "Turok",
+   "Duke Nukem 64"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"Minecraft,\" what green creature sneaks up and explodes?",
+  "a": "Creeper",
+  "w": [
+   "Enderman",
+   "Zombie",
+   "Slime"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which battle royale game popularized dances like \"the Floss\" and building forts?",
+  "a": "Fortnite",
+  "w": [
+   "PUBG",
+   "Apex Legends",
+   "Warzone"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What 2018 social deduction game exploded in popularity in 2020 with its \"sus\" crewmates?",
+  "a": "Among Us",
+  "w": [
+   "Fall Guys",
+   "Werewolf Online",
+   "Town of Salem"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which puzzle game based on guessing a five-letter word went viral in early 2022?",
+  "a": "Wordle",
+  "w": [
+   "Spelling Bee",
+   "Quordle",
+   "Connections"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which newspaper bought Wordle in 2022?",
+  "a": "The New York Times",
+  "w": [
+   "The Washington Post",
+   "The Guardian",
+   "The Wall Street Journal"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What 2009 mobile game involved slingshotting birds at pigs?",
+  "a": "Angry Birds",
+  "w": [
+   "Flappy Bird",
+   "Cut the Rope",
+   "Fruit Ninja"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which simple 2013 mobile game, pulled by its creator in 2014, had a bird flying through pipes?",
+  "a": "Flappy Bird",
+  "w": [
+   "Angry Birds",
+   "Doodle Jump",
+   "Tiny Wings"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Facebook farming game was a social media craze around 2009?",
+  "a": "FarmVille",
+  "w": [
+   "Hay Day",
+   "Stardew Valley",
+   "Harvest Moon"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"Grand Theft Auto V,\" which fictional city stands in for Los Angeles?",
+  "a": "Los Santos",
+  "w": [
+   "Vice City",
+   "Liberty City",
+   "San Fierro"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the made-up language spoken by the characters in \"The Sims\"?",
+  "a": "Simlish",
+  "w": [
+   "Simspeak",
+   "Plumbobian",
+   "Gibberese"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the diamond that floats over the head of a Sim?",
+  "a": "Plumbob",
+  "w": [
+   "Simstone",
+   "Moodlet",
+   "Wishgem"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On MySpace, who was automatically everyone's first friend?",
+  "a": "Tom",
+  "w": [
+   "Chris",
+   "Mark",
+   "Jack"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What was the original character limit for a tweet?",
+  "a": "140",
+  "w": [
+   "160",
+   "120",
+   "280"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What does \"GIF\" stand for?",
+  "a": "Graphics Interchange Format",
+  "w": [
+   "Graphic Image File",
+   "General Image Format",
+   "Graphical Internet File"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What was the first video ever uploaded to YouTube, in 2005, set at the San Diego Zoo?",
+  "a": "Me at the zoo",
+  "w": [
+   "Elephants at noon",
+   "Zoo day",
+   "Big ears"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which viral 2007 video featured a toddler biting his older brother's finger?",
+  "a": "Charlie Bit My Finger",
+  "w": [
+   "David After Dentist",
+   "Kids Gone Wild",
+   "Baby Bites"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the prank of tricking someone into clicking a Rick Astley music video called?",
+  "a": "Rickrolling",
+  "w": [
+   "Astleying",
+   "Never-gonna-ing",
+   "Rick-flipping"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In what year was Rick Astley's song used in Rickrolling originally released?",
+  "a": "1987",
+  "w": [
+   "1983",
+   "1990",
+   "1994"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The Ice Bucket Challenge raised money for research into what disease?",
+  "a": "ALS",
+  "w": [
+   "Multiple sclerosis",
+   "Parkinson's",
+   "Cystic fibrosis"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What color was the dress in the viral 2015 debate, in reality?",
+  "a": "Blue and black",
+  "w": [
+   "White and gold",
+   "Blue and gold",
+   "White and black"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What 2011 viral video featured a pixelated cat with a Pop-Tart body flying through space?",
+  "a": "Nyan Cat",
+  "w": [
+   "Keyboard Cat",
+   "Grumpy Cat",
+   "Longcat"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which internet-famous cat, whose real name was Tardar Sauce, had a permanent frown?",
+  "a": "Grumpy Cat",
+  "w": [
+   "Lil Bub",
+   "Maru",
+   "Keyboard Cat"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the Shiba Inu meme that inspired a cryptocurrency?",
+  "a": "Doge",
+  "w": [
+   "Bonk",
+   "Shibe",
+   "Cheems"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the meme of a frog often seen saying \"feels good, man\"?",
+  "a": "Pepe",
+  "w": [
+   "Kermit",
+   "Freddie",
+   "Hypnotoad"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What 2012 viral video campaign aimed to make African warlord Joseph Kony famous?",
+  "a": "Kony 2012",
+  "w": [
+   "Find Kony",
+   "Stop Kony Now",
+   "Catch Kony"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What dance, from a 2013 song by Baauer, inspired thousands of viral videos?",
+  "a": "Harlem Shake",
+  "w": [
+   "Dougie",
+   "Nae Nae",
+   "Stanky Leg"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What viral video meme involves a group frozen like statues, popularized in 2016?",
+  "a": "Mannequin Challenge",
+  "w": [
+   "Freeze Frame Challenge",
+   "Statue Challenge",
+   "Planking"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What 2011 fad involved lying face-down, stiff as a board, in odd places?",
+  "a": "Planking",
+  "w": [
+   "Owling",
+   "Tebowing",
+   "Horsemanning"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What was the name of the gesture of kneeling in prayer, named after a quarterback, in 2011?",
+  "a": "Tebowing",
+  "w": [
+   "Mannings",
+   "Bradying",
+   "Kaepernicking"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which video app, known as Musical.ly before merging, exploded in popularity in 2019-2020?",
+  "a": "TikTok",
+  "w": [
+   "Vine",
+   "Snapchat",
+   "Triller"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What was the maximum length of a video on Vine?",
+  "a": "Six seconds",
+  "w": [
+   "Ten seconds",
+   "Fifteen seconds",
+   "Thirty seconds"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In what year did Twitter officially rebrand to \"X\"?",
+  "a": "2023",
+  "w": [
+   "2022",
+   "2021",
+   "2024"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Bernie Sanders's 2021 inauguration photo went viral largely because of what he wore on his hands?",
+  "a": "Hand-knit mittens",
+  "w": [
+   "Leather gloves",
+   "Fingerless gloves",
+   "Oven mitts"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which beer brand's late-1990s ads featured friends yelling \"Wassup?!\" into the phone?",
+  "a": "Budweiser",
+  "w": [
+   "Miller Lite",
+   "Coors",
+   "Heineken"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In a long-running ad campaign, what phrase does the Verizon guy repeat into his phone?",
+  "a": "Can you hear me now?",
+  "w": [
+   "Are you there?",
+   "Testing, testing",
+   "How about now?"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which insurance company's mascot is a British-accented gecko?",
+  "a": "Geico",
+  "w": [
+   "Progressive",
+   "Allstate",
+   "State Farm"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of Progressive Insurance's cheerful spokeswoman character?",
+  "a": "Flo",
+  "w": [
+   "Jo",
+   "Mo",
+   "Lo"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which company's ads asked \"Got Milk?\" — a campaign that began in 1993?",
+  "a": "The California Milk Processor Board",
+  "w": [
+   "Nestlé",
+   "Dairy Queen",
+   "Land O'Lakes"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which brand's 2010 ad campaign featured \"The Man Your Man Could Smell Like\"?",
+  "a": "Old Spice",
+  "w": [
+   "Axe",
+   "Dove Men+Care",
+   "Gillette"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Apple ad campaign featured a young guy and a man in a suit as computers?",
+  "a": "Get a Mac",
+  "w": [
+   "Think Different",
+   "Switch",
+   "Shot on iPhone"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In what year was the first iPhone released?",
+  "a": "2007",
+  "w": [
+   "2005",
+   "2008",
+   "2010"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What phrase did Steve Jobs famously use before revealing a surprise product?",
+  "a": "One more thing",
+  "w": [
+   "But wait, there's more",
+   "And finally",
+   "Here's the twist"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What subscription movie-rental company famously mailed red envelopes?",
+  "a": "Netflix",
+  "w": [
+   "Blockbuster",
+   "Redbox",
+   "Hollywood Video"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What movie rental chain's last remaining store is in Bend, Oregon?",
+  "a": "Blockbuster",
+  "w": [
+   "Hollywood Video",
+   "Movie Gallery",
+   "Family Video"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What fear swept the world about computers failing at the turn of 2000?",
+  "a": "Y2K",
+  "w": [
+   "Code Red",
+   "The Big Freeze",
+   "Year Zero"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which 1998 romantic comedy is named after AOL's famous greeting?",
+  "a": "You've Got Mail",
+  "w": [
+   "Sleepless in Seattle",
+   "Message in a Bottle",
+   "Inbox Love"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which couple was famously nicknamed \"Brangelina\"?",
+  "a": "Brad Pitt and Angelina Jolie",
+  "w": [
+   "Ben Affleck and Jennifer Lopez",
+   "Brad Pitt and Jennifer Aniston",
+   "Billy Bob Thornton and Angelina Jolie"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which couple was nicknamed \"Bennifer\" in the early 2000s?",
+  "a": "Ben Affleck and Jennifer Lopez",
+  "w": [
+   "Ben Stiller and Jennifer Aniston",
+   "Ben Affleck and Jennifer Garner",
+   "Ben Harper and Jennifer Love Hewitt"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In 2005, which actor jumped on Oprah's couch declaring his love for Katie Holmes?",
+  "a": "Tom Cruise",
+  "w": [
+   "John Travolta",
+   "Tom Hanks",
+   "Will Smith"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which talk show host gave every audience member a car in 2004?",
+  "a": "Oprah Winfrey",
+  "w": [
+   "Ellen DeGeneres",
+   "Rosie O'Donnell",
+   "Jay Leno"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which late-night host left \"The Tonight Show\" in 2010 amid a scheduling feud with Jay Leno?",
+  "a": "Conan O'Brien",
+  "w": [
+   "Jimmy Fallon",
+   "David Letterman",
+   "Craig Ferguson"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who succeeded David Letterman as host of \"The Late Show\" in 2015?",
+  "a": "Stephen Colbert",
+  "w": [
+   "Jimmy Fallon",
+   "James Corden",
+   "Seth Meyers"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What segment of \"The Late Late Show\" had James Corden singing with stars in a car?",
+  "a": "Carpool Karaoke",
+  "w": [
+   "Drive Time Duets",
+   "Car Pool Party",
+   "Road Trip Sing-Along"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which late-night host's \"Mean Tweets\" segment has celebrities read insults about themselves?",
+  "a": "Jimmy Kimmel",
+  "w": [
+   "Jimmy Fallon",
+   "Conan O'Brien",
+   "Seth Meyers"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which SNL sketch featured Christopher Walken demanding \"more cowbell\"?",
+  "a": "Behind the Music: Blue Öyster Cult",
+  "w": [
+   "The Lazy Sunday",
+   "Celebrity Jeopardy!",
+   "Wayne's World"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Andy Samberg group made SNL digital shorts like \"Lazy Sunday\"?",
+  "a": "The Lonely Island",
+  "w": [
+   "Broken Lizard",
+   "The State",
+   "Kids in the Hall"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which actress portrayed Sarah Palin on SNL in 2008?",
+  "a": "Tina Fey",
+  "w": [
+   "Amy Poehler",
+   "Kristen Wiig",
+   "Maya Rudolph"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which voice actress has voiced Bart Simpson since the show began?",
+  "a": "Nancy Cartwright",
+  "w": [
+   "Yeardley Smith",
+   "Julie Kavner",
+   "Tress MacNeille"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On \"The Simpsons,\" what is the name of the bar Homer frequents?",
+  "a": "Moe's Tavern",
+  "w": [
+   "The Drunken Clam",
+   "Paddy's Pub",
+   "Krusty's Bar"
+  ],
+  "d": 1
+ },
+ {
+  "q": "On \"South Park,\" which character is repeatedly killed in early seasons?",
+  "a": "Kenny",
+  "w": [
+   "Kyle",
+   "Stan",
+   "Butters"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the Griffin family's talking dog on \"Family Guy\"?",
+  "a": "Brian",
+  "w": [
+   "Stewie",
+   "Klaus",
+   "Santa's Little Helper"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What fictional Texas town is the setting of \"King of the Hill\"?",
+  "a": "Arlen",
+  "w": [
+   "Langley Falls",
+   "Quahog",
+   "Dimmsdale"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the name of Plankton's restaurant, the Krusty Krab's rival?",
+  "a": "The Chum Bucket",
+  "w": [
+   "The Salty Spitoon",
+   "Weenie Hut Jr's",
+   "The Rusty Anchor"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What Nickelodeon game show featured contestants racing through the Temple?",
+  "a": "Legends of the Hidden Temple",
+  "w": [
+   "Double Dare",
+   "Guts",
+   "Figure It Out"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the green slime-covered mountain climbing finale on Nickelodeon's \"Guts\"?",
+  "a": "The Aggro Crag",
+  "w": [
+   "The Mega Peak",
+   "Slime Summit",
+   "The Rock of Doom"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What 1990s Nickelodeon show starred a boy named Arnold with a football-shaped head?",
+  "a": "Hey Arnold!",
+  "w": [
+   "Doug",
+   "Rugrats",
+   "The Wild Thornberrys"
+  ],
+  "d": 1
+ },
+ {
+  "q": "On \"Rugrats,\" what is the name of the bossy older cousin?",
+  "a": "Angelica",
+  "w": [
+   "Susie",
+   "Lil",
+   "Kimi"
+  ],
+  "d": 1
+ },
+ {
+  "q": "On \"Doug,\" what is the name of Doug's crush?",
+  "a": "Patti Mayonnaise",
+  "w": [
+   "Beebe Bluff",
+   "Connie Benge",
+   "Judy Funnie"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Bill Nye's 1990s TV show gave him what famous nickname?",
+  "a": "The Science Guy",
+  "w": [
+   "The Bow Tie Guy",
+   "Mr. Wizard",
+   "The Lab Guy"
+  ],
+  "d": 1
+ },
+ {
+  "q": "On \"Blue's Clues,\" what does Blue leave on objects as clues?",
+  "a": "Paw prints",
+  "w": [
+   "Footprints",
+   "Stickers",
+   "Spots of paint"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which British preschool show starring Tinky Winky, Dipsy, Laa-Laa, and Po debuted in 1997?",
+  "a": "Teletubbies",
+  "w": [
+   "In the Night Garden",
+   "Boohbah",
+   "Tweenies"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which hard-hitting early-90s TV competition had athletes named Nitro and Laser?",
+  "a": "American Gladiators",
+  "w": [
+   "Battle of the Network Stars",
+   "Guts",
+   "Wipeout"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which ABC show, hosted by Regis Philbin, asked \"Is that your final answer?\"",
+  "a": "Who Wants to Be a Millionaire",
+  "w": [
+   "Twenty One",
+   "The Weakest Link",
+   "Greed"
+  ],
+  "d": 1
+ },
+ {
+  "q": "On \"Deal or No Deal,\" who hosted the original U.S. version?",
+  "a": "Howie Mandel",
+  "w": [
+   "Wayne Brady",
+   "Drew Carey",
+   "Steve Harvey"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which comedian took over as host of \"The Price Is Right\" in 2007?",
+  "a": "Drew Carey",
+  "w": [
+   "Howie Mandel",
+   "Wayne Brady",
+   "Steve Harvey"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which \"Jeopardy!\" contestant won 74 consecutive games in 2004?",
+  "a": "Ken Jennings",
+  "w": [
+   "Brad Rutter",
+   "James Holzhauer",
+   "Amy Schneider"
+  ],
+  "d": 2
+ },
+ {
+  "q": "After Alex Trebek's death, which longtime champion became a host of \"Jeopardy!\"?",
+  "a": "Ken Jennings",
+  "w": [
+   "Brad Rutter",
+   "James Holzhauer",
+   "Mattea Roach"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What 1990s WWF wrestler's catchphrase was \"Austin 3:16\"?",
+  "a": "Stone Cold Steve Austin",
+  "w": [
+   "The Undertaker",
+   "Hulk Hogan",
+   "Triple H"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What was the name of the WWF's rebellious late-1990s era known for edgier content?",
+  "a": "The Attitude Era",
+  "w": [
+   "The Ruthless Aggression Era",
+   "The New Generation Era",
+   "The Golden Era"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What color were the silicone Livestrong wristbands that became a 2004 fashion trend?",
+  "a": "Yellow",
+  "w": [
+   "Pink",
+   "Red",
+   "Blue"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What 2010 kids' fad involved rubber bands shaped like animals and objects?",
+  "a": "Silly Bandz",
+  "w": [
+   "Rainbow Loom",
+   "Slap bracelets",
+   "Jelly bracelets"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What colorful kids' craft fad of 2013-2014 involved weaving rubber-band bracelets on a plastic pegboard?",
+  "a": "Rainbow Loom",
+  "w": [
+   "Silly Bandz",
+   "Perler beads",
+   "Shrinky Dinks"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On \"Seinfeld,\" what is Elaine's last name?",
+  "a": "Benes",
+  "w": [
+   "Costanza",
+   "Peterman",
+   "Puddy"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of Elaine's eccentric catalog-company boss on \"Seinfeld\"?",
+  "a": "J. Peterman",
+  "w": [
+   "Mr. Pitt",
+   "George Steinbrenner",
+   "Mr. Lippman"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On \"Friends,\" what is the name of Phoebe's most famous song, about a feline?",
+  "a": "Smelly Cat",
+  "w": [
+   "Stinky Cat",
+   "Alley Cat",
+   "Grumpy Cat"
+  ],
+  "d": 1
+ },
+ {
+  "q": "On \"Friends,\" what is the name of Joey's soap-opera character on \"Days of Our Lives\"?",
+  "a": "Dr. Drake Ramoray",
+  "w": [
+   "Dr. Doug Ross",
+   "Dr. Hans Ramoray",
+   "Dr. Victor Kiriakis"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On \"Friends,\" what is Chandler's middle name?",
+  "a": "Muriel",
+  "w": [
+   "Matthew",
+   "Monroe",
+   "Marion"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On \"Friends,\" what is the name of Rachel and Ross's daughter?",
+  "a": "Emma",
+  "w": [
+   "Ben",
+   "Erica",
+   "Mary-Angela"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On \"Friends,\" what is Ross's profession?",
+  "a": "Paleontologist",
+  "w": [
+   "Archaeologist",
+   "Geologist",
+   "Anthropologist"
+  ],
+  "d": 1
+ },
+ {
+  "q": "On \"The Office,\" what is the name of Michael Scott's movie, finally screened in a later season?",
+  "a": "Threat Level Midnight",
+  "w": [
+   "Agent Michael Scarn",
+   "Code Red Scranton",
+   "Mission: Midnight"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On \"The Office,\" what is the name of Andy Bernard's a cappella group at Cornell?",
+  "a": "Here Comes Treble",
+  "w": [
+   "Pitch Slapped",
+   "The Cornell Crooners",
+   "Treble Makers"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In \"The Office,\" what is the name of the annual employee awards Michael hosts at Chili's?",
+  "a": "The Dundies",
+  "w": [
+   "The Mifflins",
+   "The Scrantonies",
+   "The Paperies"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On \"Parks and Recreation,\" what is Ron Swanson's jazz saxophonist alter ego?",
+  "a": "Duke Silver",
+  "w": [
+   "Sonny Swanson",
+   "Miles Silver",
+   "Duke Ellington"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On \"Parks and Recreation,\" what is the best-known name of Andy Dwyer's band?",
+  "a": "Mouse Rat",
+  "w": [
+   "The Pawnee Goddesses",
+   "The Snakehole Boys",
+   "Li'l Sebastians"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On \"Breaking Bad,\" what is the name of the fast-food chain Gus Fring uses as a front?",
+  "a": "Los Pollos Hermanos",
+  "w": [
+   "El Pollo Loco",
+   "Taco Hermanos",
+   "Pollos Fring"
+  ],
+  "d": 1
+ },
+ {
+  "q": "On \"Lost,\" what are the six \"cursed\" numbers?",
+  "a": "4, 8, 15, 16, 23, 42",
+  "w": [
+   "3, 7, 11, 19, 23, 42",
+   "4, 8, 16, 23, 32, 42",
+   "1, 4, 8, 15, 23, 48"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On \"The Sopranos,\" what is the name of the strip club run by Tony's crew?",
+  "a": "Bada Bing!",
+  "w": [
+   "Satriale's",
+   "Vesuvio",
+   "Crazy Horse"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On \"Game of Thrones,\" what is the name of Arya Stark's sword?",
+  "a": "Needle",
+  "w": [
+   "Longclaw",
+   "Oathkeeper",
+   "Ice"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"Game of Thrones,\" what event at the Twins became one of TV's most shocking twists?",
+  "a": "The Red Wedding",
+  "w": [
+   "The Purple Wedding",
+   "The Battle of the Bastards",
+   "The Long Night"
+  ],
+  "d": 1
+ },
+ {
+  "q": "On \"The X-Files,\" what are the first names of agents Mulder and Scully?",
+  "a": "Fox and Dana",
+  "w": [
+   "Fox and Diana",
+   "Frank and Dana",
+   "John and Monica"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is written on the poster in Mulder's office on \"The X-Files\"?",
+  "a": "I Want to Believe",
+  "w": [
+   "The Truth Is Out There",
+   "Trust No One",
+   "They Are Here"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which \"Saved by the Bell\" character was famous for his cell phone and his ability to \"time out\"?",
+  "a": "Zack Morris",
+  "w": [
+   "A.C. Slater",
+   "Screech",
+   "Mr. Belding"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the full name of Screech on \"Saved by the Bell\"?",
+  "a": "Samuel Powers",
+  "w": [
+   "Stanley Peters",
+   "Samuel Pruitt",
+   "Simon Powell"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On \"Boy Meets World,\" what is the name of Cory's teacher and neighbor?",
+  "a": "Mr. Feeny",
+  "w": [
+   "Mr. Turner",
+   "Mr. Belding",
+   "Mr. Matthews"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On \"Boy Meets World,\" who is Cory's best friend?",
+  "a": "Shawn Hunter",
+  "w": [
+   "Eric Matthews",
+   "Stuart Minkus",
+   "Jack Hunter"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On \"Family Matters,\" what is the name of the nerdy neighbor famous for \"Did I do that?\"",
+  "a": "Steve Urkel",
+  "w": [
+   "Eddie Winslow",
+   "Carl Winslow",
+   "Stefan Urquelle"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of Urkel's suave alter ego on \"Family Matters\"?",
+  "a": "Stefan Urquelle",
+  "w": [
+   "Steven Urkelle",
+   "Steve Urkenstein",
+   "Stephan Urkowitz"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which baseball team does George Costanza work for on \"Seinfeld\"?",
+  "a": "The New York Yankees",
+  "w": [
+   "The New York Mets",
+   "The Boston Red Sox",
+   "The Baltimore Orioles"
+  ],
+  "d": 1
+ },
+ {
+  "q": "On \"Seinfeld,\" which company does George work for in the final seasons, under the boss Mr. Kruger?",
+  "a": "Kruger Industrial Smoothing",
+  "w": [
+   "Play Now",
+   "Pendant Publishing",
+   "Vandelay Industries"
+  ],
+  "d": 3
+ },
+ {
+  "q": "\"The Rachel\" was a famous 1990s what?",
+  "a": "Haircut",
+  "w": [
+   "Dress",
+   "Dance move",
+   "Cocktail"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which reality show's first winner was Richard Hatch, in 2000?",
+  "a": "Survivor",
+  "w": [
+   "Big Brother",
+   "The Amazing Race",
+   "The Mole"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which actress won the first season of \"Dancing with the Stars\" in 2005 with Alec Mazo?",
+  "a": "Kelly Monaco",
+  "w": [
+   "Kristi Yamaguchi",
+   "Drew Lachey",
+   "Rachel Hunter"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who hosts the long-running series \"The Amazing Race\"?",
+  "a": "Phil Keoghan",
+  "w": [
+   "Jeff Probst",
+   "Tom Bergeron",
+   "Chris Harrison"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which drag queen hosts a reality competition that began in 2009 on Logo?",
+  "a": "RuPaul",
+  "w": [
+   "Bianca Del Rio",
+   "Trixie Mattel",
+   "Michelle Visage"
+  ],
+  "d": 1
+ },
+ {
+  "q": "MTV's \"The Real World\" debuted in 1992 with its first season set in which city?",
+  "a": "New York",
+  "w": [
+   "Los Angeles",
+   "San Francisco",
+   "Miami"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In \"Toy Story 2,\" what is the name of the toy collector who steals Woody?",
+  "a": "Al",
+  "w": [
+   "Sid",
+   "Stinky Pete",
+   "Lotso"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In \"Toy Story 3,\" what is the name of the strawberry-scented bear who rules Sunnyside Daycare?",
+  "a": "Lotso",
+  "w": [
+   "Big Baby",
+   "Ken",
+   "Chuckles"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"WALL-E,\" what is the name of the sleek robot WALL-E falls for?",
+  "a": "EVE",
+  "w": [
+   "AUTO",
+   "M-O",
+   "ROSA"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"Ratatouille,\" what is the name of the rat who dreams of being a chef?",
+  "a": "Remy",
+  "w": [
+   "Emile",
+   "Linguini",
+   "Gusteau"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which 2004 Pixar film was Brad Bird's first for the studio?",
+  "a": "The Incredibles",
+  "w": [
+   "Cars",
+   "Ratatouille",
+   "Finding Nemo"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"The Lion King,\" what is the name of the hyena trio's leader played by Whoopi Goldberg?",
+  "a": "Shenzi",
+  "w": [
+   "Banzai",
+   "Ed",
+   "Nala"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In \"Aladdin\" (1992), who voiced the Genie?",
+  "a": "Robin Williams",
+  "w": [
+   "Billy Crystal",
+   "Eddie Murphy",
+   "Jim Carrey"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"Beauty and the Beast\" (1991), what is the name of the candelabra?",
+  "a": "Lumière",
+  "w": [
+   "Cogsworth",
+   "Chip",
+   "Babette"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What 1998 Disney film features a heroine who disguises herself as a man to join the army?",
+  "a": "Mulan",
+  "w": [
+   "Pocahontas",
+   "Hercules",
+   "Brave"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"Tangled,\" what is the name of Rapunzel's chameleon?",
+  "a": "Pascal",
+  "w": [
+   "Maximus",
+   "Flynn",
+   "Sebastian"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In \"Pulp Fiction,\" what is in the famous mysterious briefcase?",
+  "a": "It is never revealed",
+  "w": [
+   "Gold bars",
+   "Stolen cash",
+   "Diamonds"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"Pulp Fiction,\" what does Vincent Vega say they call a Quarter Pounder with Cheese in Paris?",
+  "a": "Royale with Cheese",
+  "w": [
+   "Le Big Mac",
+   "Quarter Royale",
+   "Le Cheese Deluxe"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"The Big Lebowski,\" what drink does The Dude favor?",
+  "a": "White Russian",
+  "w": [
+   "Black Russian",
+   "Old Fashioned",
+   "Gin and tonic"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"Office Space,\" what is the name of the company where Peter works?",
+  "a": "Initech",
+  "w": [
+   "Initrode",
+   "Intertrode",
+   "Chotchkie's"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In \"Office Space,\" what office item does Milton insist belongs to him?",
+  "a": "His red stapler",
+  "w": [
+   "His TPS reports",
+   "His desk lamp",
+   "His coffee mug"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"The Shawshank Redemption,\" what is the name of the prisoner played by Morgan Freeman?",
+  "a": "Red",
+  "w": [
+   "Andy",
+   "Brooks",
+   "Heywood"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"Good Will Hunting,\" which actor won an Oscar for playing therapist Sean Maguire?",
+  "a": "Robin Williams",
+  "w": [
+   "Ben Affleck",
+   "Matt Damon",
+   "Stellan Skarsgård"
+  ],
+  "d": 2
+ },
+ {
+  "q": "For which film did Matt Damon and Ben Affleck win the Oscar for Best Original Screenplay?",
+  "a": "Good Will Hunting",
+  "w": [
+   "Dogma",
+   "Chasing Amy",
+   "The Talented Mr. Ripley"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"Jerry Maguire,\" what phrase does Rod Tidwell make Jerry shout over the phone?",
+  "a": "Show me the money!",
+  "w": [
+   "You had me at hello!",
+   "Help me help you!",
+   "Pay the man!"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"Swingers,\" what does Trent repeatedly call Mikey and the guys?",
+  "a": "Money",
+  "w": [
+   "Baby",
+   "Dude",
+   "Champ"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In \"Rushmore,\" which private school does Max Fischer attend?",
+  "a": "Rushmore Academy",
+  "w": [
+   "Welton Academy",
+   "Wallingford Prep",
+   "Grover Cleveland"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In what Washington town does \"Twilight\" take place?",
+  "a": "Forks",
+  "w": [
+   "Port Angeles",
+   "La Push",
+   "Spokane"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"The Hunger Games,\" what is the name of the arena game-maker played by Wes Bentley?",
+  "a": "Seneca Crane",
+  "w": [
+   "Plutarch Heavensbee",
+   "Caesar Flickerman",
+   "Cinna"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the name of Katniss's younger sister in \"The Hunger Games\"?",
+  "a": "Primrose",
+  "w": [
+   "Rue",
+   "Madge",
+   "Johanna"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"Mean Girls,\" what is the name of the calorie-dense bars Cady gives Regina, claiming they help weight loss?",
+  "a": "Kälteen bars",
+  "w": [
+   "Swedish slim bars",
+   "Clif bars",
+   "Nutri-Bars"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In \"Mean Girls,\" what does Gretchen keep trying to make happen?",
+  "a": "Fetch",
+  "w": [
+   "Grool",
+   "Rad",
+   "Sick"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"Clueless,\" what does Cher say to dismiss someone's argument?",
+  "a": "As if!",
+  "w": [
+   "Whatever!",
+   "Talk to the hand!",
+   "Totally!"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"Wayne's World,\" which Queen song do the guys headbang to in the car?",
+  "a": "Bohemian Rhapsody",
+  "w": [
+   "We Will Rock You",
+   "Another One Bites the Dust",
+   "Killer Queen"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"Anchorman,\" what is the name of Brick Tamland's fellow newsman who carries a cologne called Sex Panther?",
+  "a": "Brian Fantana",
+  "w": [
+   "Champ Kind",
+   "Wes Mantooth",
+   "Garth Holliday"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In \"Step Brothers,\" what is the name of the entertainment company Dale and Brennan launch?",
+  "a": "Prestige Worldwide",
+  "w": [
+   "Step Bros Records",
+   "Catalina Entertainment",
+   "Dale & Brennan Inc."
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which band's video for \"Here It Goes Again\" featured them dancing on treadmills in 2006?",
+  "a": "OK Go",
+  "w": [
+   "Weezer",
+   "The Shins",
+   "Fountains of Wayne"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which band's 1994 video for \"Buddy Holly\" was set in the world of \"Happy Days\"?",
+  "a": "Weezer",
+  "w": [
+   "Green Day",
+   "Blur",
+   "Ben Folds Five"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Sir Mix-a-Lot song, released in 1992, opens with an unforgettable spoken intro by a valley girl?",
+  "a": "Baby Got Back",
+  "w": [
+   "Posse on Broadway",
+   "Jump on It",
+   "Put 'Em on the Glass"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which 1990s song by Chumbawamba is about getting knocked down and getting up again?",
+  "a": "Tubthumping",
+  "w": [
+   "Amnesia",
+   "Enough Is Enough",
+   "Top of the World"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What was Vanilla Ice's 1990 hit that sampled Queen and David Bowie's \"Under Pressure\"?",
+  "a": "Ice Ice Baby",
+  "w": [
+   "Play That Funky Music",
+   "Ninja Rap",
+   "Cool as Ice"
+  ],
+  "d": 1
+ },
+ {
+  "q": "MC Hammer's famous 1990 hit is titled what?",
+  "a": "U Can't Touch This",
+  "w": [
+   "2 Legit 2 Quit",
+   "Pray",
+   "Here Comes the Hammer"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What 1990s alternative band did Billy Corgan front?",
+  "a": "The Smashing Pumpkins",
+  "w": [
+   "Stone Temple Pilots",
+   "Silverchair",
+   "Bush"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Australian band released \"Frogstomp\" while its members were teenagers in 1995?",
+  "a": "Silverchair",
+  "w": [
+   "Savage Garden",
+   "Powderfinger",
+   "INXS"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which duo had 1997 hits with \"Truly Madly Deeply\" and \"I Want You\"?",
+  "a": "Savage Garden",
+  "w": [
+   "Roxette",
+   "Everything but the Girl",
+   "The Corrs"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Swedish group had a 1990s hit with \"The Sign\"?",
+  "a": "Ace of Base",
+  "w": [
+   "Roxette",
+   "The Cardigans",
+   "Aqua"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Danish-Norwegian group sang \"Barbie Girl\" in 1997?",
+  "a": "Aqua",
+  "w": [
+   "Ace of Base",
+   "Eiffel 65",
+   "Vengaboys"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Italian group had a 1999 hit with \"Blue (Da Ba Dee)\"?",
+  "a": "Eiffel 65",
+  "w": [
+   "Aqua",
+   "Vengaboys",
+   "Alice Deejay"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Liv Tyler starred in \"Armageddon\" while her father's band recorded its hit theme song. Which band?",
+  "a": "Aerosmith",
+  "w": [
+   "Bon Jovi",
+   "Def Leppard",
+   "Guns N' Roses"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Diane Warren-written song did Aerosmith record for \"Armageddon\"?",
+  "a": "I Don't Want to Miss a Thing",
+  "w": [
+   "Dream On",
+   "Crazy",
+   "Amazing"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who was the lead singer of the Irish band The Cranberries?",
+  "a": "Dolores O'Riordan",
+  "w": [
+   "Sinéad O'Connor",
+   "Andrea Corr",
+   "Gwen Stefani"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which rapper's 1995 hit \"Gangsta's Paradise\" was featured in \"Dangerous Minds\"?",
+  "a": "Coolio",
+  "w": [
+   "Warren G",
+   "Dr. Dre",
+   "Ice Cube"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which 1994 hit by Warren G and Nate Dogg samples Michael McDonald?",
+  "a": "Regulate",
+  "w": [
+   "Gin and Juice",
+   "Nuthin' but a \"G\" Thang",
+   "Shoop"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What was the name of the Notorious B.I.G.'s debut album?",
+  "a": "Ready to Die",
+  "w": [
+   "Life After Death",
+   "Illmatic",
+   "Reasonable Doubt"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which rapper released the 1994 debut album \"Illmatic\"?",
+  "a": "Nas",
+  "w": [
+   "Jay-Z",
+   "Mobb Deep",
+   "Big L"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Lauryn Hill album won Album of the Year at the 1999 Grammys?",
+  "a": "The Miseducation of Lauryn Hill",
+  "w": [
+   "The Score",
+   "Unplugged No. 2.0",
+   "Ex-Factor"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Lauryn Hill was a member of which hip-hop group?",
+  "a": "Fugees",
+  "w": [
+   "A Tribe Called Quest",
+   "The Roots",
+   "Digable Planets"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which 1998 Nintendo 64 game is often cited as one of the greatest games ever, featuring an ocarina?",
+  "a": "The Legend of Zelda: Ocarina of Time",
+  "w": [
+   "Majora's Mask",
+   "Banjo-Kazooie",
+   "Twilight Princess"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"Super Smash Bros.\" (1999), how many characters were playable from the start, before unlocks?",
+  "a": "8",
+  "w": [
+   "12",
+   "4",
+   "16"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which 2004 online game set in Azeroth had millions of subscribers?",
+  "a": "World of Warcraft",
+  "w": [
+   "EverQuest",
+   "RuneScape",
+   "Guild Wars"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"Halo,\" what is the name of the AI who assists Master Chief?",
+  "a": "Cortana",
+  "w": [
+   "Siri",
+   "Alexa",
+   "EDI"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What rhythm game used a plastic guitar controller and launched in 2005?",
+  "a": "Guitar Hero",
+  "w": [
+   "Rock Band",
+   "DJ Hero",
+   "Dance Dance Revolution"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What Konami arcade game had players stomping on arrows on a dance pad?",
+  "a": "Dance Dance Revolution",
+  "w": [
+   "Just Dance",
+   "Pump It Up",
+   "Beat Saber"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What 2020 Nintendo game about living on an island with animal villagers became a pandemic sensation?",
+  "a": "Animal Crossing: New Horizons",
+  "w": [
+   "Stardew Valley",
+   "Pokémon Sword and Shield",
+   "Island Life"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of Sonic's two-tailed fox sidekick?",
+  "a": "Tails",
+  "w": [
+   "Knuckles",
+   "Shadow",
+   "Amy"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which internet personality, Felix Kjellberg, became YouTube's most-subscribed individual creator in the 2010s?",
+  "a": "PewDiePie",
+  "w": [
+   "MrBeast",
+   "Markiplier",
+   "Ninja"
+  ],
+  "d": 2
+ },
+ {
+  "q": "MrBeast's real first name is what?",
+  "a": "Jimmy",
+  "w": [
+   "Jeremy",
+   "Johnny",
+   "Jason"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which streamer, known for Fortnite, signed a deal with Mixer in 2019?",
+  "a": "Ninja",
+  "w": [
+   "Shroud",
+   "DrDisrespect",
+   "TimTheTatman"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What 2006 viral video of a man doing a six-minute medley of dance styles was titled what?",
+  "a": "Evolution of Dance",
+  "w": [
+   "History of Dance",
+   "Dance Through Time",
+   "The Dance Medley"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What 2010 viral clip of a man describing a rainbow featured which phrase?",
+  "a": "Double rainbow",
+  "w": [
+   "Full rainbow",
+   "What does it mean?",
+   "So intense"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The \"Leave Britney Alone!\" video came out in what year, during Britney's turbulent period?",
+  "a": "2007",
+  "w": [
+   "2004",
+   "2010",
+   "2002"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On \"Seinfeld,\" what is the name of the fictional book publisher where Elaine works in early seasons?",
+  "a": "Pendant Publishing",
+  "w": [
+   "Random House",
+   "Peterman Press",
+   "Vandelay Books"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On \"Seinfeld,\" what candy does Kramer accidentally drop into a patient during surgery?",
+  "a": "A Junior Mint",
+  "w": [
+   "A Jujube",
+   "A Raisinet",
+   "A Twizzler"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On \"Friends,\" Chandler and Joey keep a pet chick and what other bird?",
+  "a": "A duck",
+  "w": [
+   "A parrot",
+   "A goose",
+   "A rooster"
+  ],
+  "d": 1
+ },
+ {
+  "q": "On \"Friends,\" what is the name of the Central Perk barista who pines for Rachel?",
+  "a": "Gunther",
+  "w": [
+   "Mr. Heckles",
+   "Janice",
+   "Paolo"
+  ],
+  "d": 1
+ },
+ {
+  "q": "On \"The Office,\" what is the name of Dwight's cousin who lives on the beet farm?",
+  "a": "Mose",
+  "w": [
+   "Jeb",
+   "Zeke",
+   "Amish Joe"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On \"The Office,\" which character starts a paper company with Michael and Ryan?",
+  "a": "Pam",
+  "w": [
+   "Jim",
+   "Dwight",
+   "Stanley"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On \"The Office,\" what is the name of Michael's real estate agent girlfriend, played by Nancy Walls?",
+  "a": "Carol Stills",
+  "w": [
+   "Jan Levinson",
+   "Holly Flax",
+   "Donna Newton"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the name of Michael Scott's love interest from HR who later becomes his wife?",
+  "a": "Holly Flax",
+  "w": [
+   "Jan Levinson",
+   "Carol Stills",
+   "Helene Beesly"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On \"Parks and Recreation,\" what is the name of Ann Perkins's job?",
+  "a": "Nurse",
+  "w": [
+   "Doctor",
+   "City planner",
+   "Teacher"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On \"Parks and Recreation,\" what is Leslie Knope's favorite breakfast food, served at JJ's Diner?",
+  "a": "Waffles",
+  "w": [
+   "Pancakes",
+   "French toast",
+   "Eggs Benedict"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On \"Parks and Recreation,\" what is Tom Haverford's elaborate holiday called?",
+  "a": "Treat Yo' Self",
+  "w": [
+   "Galentine's Day",
+   "Jamuary",
+   "Snakehole Day"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On \"Parks and Recreation,\" what holiday does Leslie celebrate with her female friends on Feb. 13?",
+  "a": "Galentine's Day",
+  "w": [
+   "Treat Yo' Self",
+   "Pal-entine's Day",
+   "Lady Day"
+  ],
+  "d": 1
+ },
+ {
+  "q": "On \"How I Met Your Mother,\" what object does the Mother famously carry when Ted first sees her?",
+  "a": "A yellow umbrella",
+  "w": [
+   "A blue French horn",
+   "A red cowboy boot",
+   "A pineapple"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On \"How I Met Your Mother,\" what blue item does Ted steal on his first date with Robin?",
+  "a": "A blue French horn",
+  "w": [
+   "A blue umbrella",
+   "A blue lobster",
+   "A blue guitar"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On \"The Sopranos,\" what is the name of Tony's pork store hangout?",
+  "a": "Satriale's",
+  "w": [
+   "Bada Bing!",
+   "Vesuvio",
+   "Holsten's"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In the \"Sopranos\" final scene, what song plays on the jukebox at Holsten's?",
+  "a": "Don't Stop Believin'",
+  "w": [
+   "Faithfully",
+   "Any Way You Want It",
+   "Wheel in the Sky"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On \"Mad Men,\" what is the name of Don Draper's real identity?",
+  "a": "Dick Whitman",
+  "w": [
+   "Roger Sterling",
+   "Pete Campbell",
+   "Bert Cooper"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On \"The West Wing,\" which actor played President Josiah Bartlet?",
+  "a": "Martin Sheen",
+  "w": [
+   "Rob Lowe",
+   "Bradley Whitford",
+   "John Spencer"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On \"24,\" what is the name of Kiefer Sutherland's counterterrorism agent?",
+  "a": "Jack Bauer",
+  "w": [
+   "Jack Ryan",
+   "Jason Bourne",
+   "Jack Reacher"
+  ],
+  "d": 1
+ },
+ {
+  "q": "On \"Lost,\" what is the name of the mysterious group of island inhabitants?",
+  "a": "The Others",
+  "w": [
+   "The Lost",
+   "The Dharma Crew",
+   "The Hostiles"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On \"Lost,\" what is the name of the scientific organization that built stations on the island?",
+  "a": "The Dharma Initiative",
+  "w": [
+   "Hanso Foundation Labs",
+   "Widmore Industries",
+   "The Others Program"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On \"The Wire,\" which character, a stick-up man who robs drug dealers, whistles \"The Farmer in the Dell\"?",
+  "a": "Omar Little",
+  "w": [
+   "Stringer Bell",
+   "Avon Barksdale",
+   "Marlo Stanfield"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On \"Dexter,\" what is Dexter Morgan's day job?",
+  "a": "Blood spatter analyst",
+  "w": [
+   "Medical examiner",
+   "Homicide detective",
+   "Crime scene photographer"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On \"Glee,\" what is the name of the high school glee club?",
+  "a": "New Directions",
+  "w": [
+   "Vocal Adrenaline",
+   "The Warblers",
+   "Sing Out"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On \"Glee,\" what is the name of the cheerleading coach played by Jane Lynch?",
+  "a": "Sue Sylvester",
+  "w": [
+   "Emma Pillsbury",
+   "Shelby Corcoran",
+   "Terri Schuester"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On \"Veronica Mars,\" what is the name of the California town where Veronica lives?",
+  "a": "Neptune",
+  "w": [
+   "Sunnydale",
+   "Newport",
+   "Capeside"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On \"The O.C.,\" what is the name of the made-up holiday blending Christmas and Hanukkah?",
+  "a": "Chrismukkah",
+  "w": [
+   "Hanukmas",
+   "Festivus",
+   "Christmukah Day"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On Disney Channel's \"That's So Raven,\" what special ability does Raven have?",
+  "a": "Psychic visions of the future",
+  "w": [
+   "Mind reading",
+   "Invisibility",
+   "Time travel"
+  ],
+  "d": 1
+ },
+ {
+  "q": "On \"Even Stevens,\" which actor played Louis Stevens?",
+  "a": "Shia LaBeouf",
+  "w": [
+   "Frankie Muniz",
+   "Zac Efron",
+   "Jesse McCartney"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which 2006 Disney Channel movie starred Zac Efron and Vanessa Hudgens as Troy and Gabriella?",
+  "a": "High School Musical",
+  "w": [
+   "Camp Rock",
+   "Lemonade Mouth",
+   "Starstruck"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What was the name of Lindsay Lohan's 1998 film in which she plays identical twins separated as babies?",
+  "a": "The Parent Trap",
+  "w": [
+   "Freaky Friday",
+   "Twin Switch",
+   "It Takes Two"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What 1995 film starred Mary-Kate and Ashley Olsen as look-alike strangers who swap places?",
+  "a": "It Takes Two",
+  "w": [
+   "The Parent Trap",
+   "Double Trouble",
+   "Passport to Paris"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In \"Austin Powers,\" what is the name of Dr. Evil's cat?",
+  "a": "Mr. Bigglesworth",
+  "w": [
+   "Mr. Whiskers",
+   "Mini-Meow",
+   "Sir Fluffington"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"Jurassic Park,\" what does Dennis Nedry's computer say when Ray Arnold tries to get in?",
+  "a": "Ah ah ah, you didn't say the magic word",
+  "w": [
+   "Access denied, try again",
+   "Nice try, Arnold",
+   "System locked forever"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"Jurassic Park,\" what does John Hammond's company call itself?",
+  "a": "InGen",
+  "w": [
+   "BioSyn",
+   "Masrani Global",
+   "Cyberdyne"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In \"The Matrix,\" what is the name of the ship captained by Morpheus?",
+  "a": "The Nebuchadnezzar",
+  "w": [
+   "The Logos",
+   "The Osiris",
+   "The Zion"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In \"Independence Day,\" what device does Jeff Goldblum's character use to infect the alien mothership?",
+  "a": "A computer virus uploaded from a laptop",
+  "w": [
+   "A nuclear bomb",
+   "A radio signal",
+   "A biological weapon"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"The Fast and the Furious\" (2001), what is Brian O'Conner secretly?",
+  "a": "An undercover cop",
+  "w": [
+   "A street racer from Miami",
+   "An FBI informant's brother",
+   "A car thief"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"Shrek 2,\" what is the name of the kingdom where Fiona's parents rule?",
+  "a": "Far Far Away",
+  "w": [
+   "Duloc",
+   "Faraway Kingdom",
+   "Never Never Land"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who voiced Woody in \"Toy Story\"?",
+  "a": "Tom Hanks",
+  "w": [
+   "Tim Allen",
+   "Billy Crystal",
+   "John Goodman"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which actor voiced Mr. Incredible in \"The Incredibles\"?",
+  "a": "Craig T. Nelson",
+  "w": [
+   "John Goodman",
+   "Samuel L. Jackson",
+   "Jason Lee"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Pixar film begins with a nearly wordless montage of Carl and Ellie's marriage?",
+  "a": "Up",
+  "w": [
+   "WALL-E",
+   "Inside Out",
+   "Coco"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"Inside Out,\" what is the name of Riley's imaginary friend?",
+  "a": "Bing Bong",
+  "w": [
+   "Mr. Snuggles",
+   "Rainbow Unicorn",
+   "Fritz"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which emotion, voiced by Amy Poehler, leads the team in \"Inside Out\"?",
+  "a": "Joy",
+  "w": [
+   "Sadness",
+   "Disgust",
+   "Anxiety"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"Frozen,\" what is the name of Kristoff's reindeer?",
+  "a": "Sven",
+  "w": [
+   "Olaf",
+   "Hans",
+   "Oaken"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which actor voiced Mufasa in the original \"The Lion King\"?",
+  "a": "James Earl Jones",
+  "w": [
+   "Morgan Freeman",
+   "Laurence Fishburne",
+   "Danny Glover"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which 1999 teen movie has Freddie Prinze Jr. betting he can make an unpopular girl prom queen?",
+  "a": "She's All That",
+  "w": [
+   "Can't Hardly Wait",
+   "Drive Me Crazy",
+   "Never Been Kissed"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In \"Bring It On\" (2000), what is the name of the Rancho Carne High cheerleading squad?",
+  "a": "The Toros",
+  "w": [
+   "The Clovers",
+   "The Bulldogs",
+   "The Titans"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which 1999 comedy features the pact of four friends to lose their virginity by prom?",
+  "a": "American Pie",
+  "w": [
+   "Can't Hardly Wait",
+   "Road Trip",
+   "EuroTrip"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In \"Men in Black,\" what are the first names of agents J and K's actors?",
+  "a": "Will and Tommy Lee",
+  "w": [
+   "Will and Kevin",
+   "Chris and Tommy Lee",
+   "Will and Josh"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which actor played the title role in \"Edward Scissorhands\"?",
+  "a": "Johnny Depp",
+  "w": [
+   "Christian Slater",
+   "Keanu Reeves",
+   "Winona Ryder"
+  ],
+  "d": 1
+ }
+]

@@ -1,0 +1,4692 @@
+[
+ {
+  "q": "What is the name of Harry Potter's snowy owl?",
+  "a": "Hedwig",
+  "w": [
+   "Errol",
+   "Pigwidgeon",
+   "Hermes"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Hogwarts house does the Sorting Hat place Harry in?",
+  "a": "Gryffindor",
+  "w": [
+   "Slytherin",
+   "Ravenclaw",
+   "Hufflepuff"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What position does Harry play on the Gryffindor Quidditch team?",
+  "a": "Seeker",
+  "w": [
+   "Keeper",
+   "Chaser",
+   "Beater"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What shape is the famous scar on Harry's forehead?",
+  "a": "A lightning bolt",
+  "w": [
+   "A star",
+   "A crescent moon",
+   "A cross"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who is headmaster of Hogwarts when Harry first arrives?",
+  "a": "Albus Dumbledore",
+  "w": [
+   "Severus Snape",
+   "Minerva McGonagall",
+   "Armando Dippet"
+  ],
+  "d": 1
+ },
+ {
+  "q": "From which platform at King's Cross does the Hogwarts Express depart?",
+  "a": "Platform Nine and Three-Quarters",
+  "w": [
+   "Platform Seven and a Half",
+   "Platform Ten and a Quarter",
+   "Platform Nine and a Half"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the Weasley family home?",
+  "a": "The Burrow",
+  "w": [
+   "Shell Cottage",
+   "Grimmauld Place",
+   "Spinner's End"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which spell knocks the wand out of an opponent's hand?",
+  "a": "Expelliarmus",
+  "w": [
+   "Stupefy",
+   "Petrificus Totalus",
+   "Expecto Patronum"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who is Harry's godfather?",
+  "a": "Sirius Black",
+  "w": [
+   "Remus Lupin",
+   "Arthur Weasley",
+   "Rubeus Hagrid"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the three-headed dog guarding the trapdoor in the first book?",
+  "a": "Fluffy",
+  "w": [
+   "Fang",
+   "Norbert",
+   "Grawp"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What kind of magical creature is Dobby?",
+  "a": "A house-elf",
+  "w": [
+   "A goblin",
+   "A gnome",
+   "A pixie"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which actor played Harry Potter in all eight films?",
+  "a": "Daniel Radcliffe",
+  "w": [
+   "Rupert Grint",
+   "Tom Felton",
+   "Matthew Lewis"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which actress played Hermione Granger in the films?",
+  "a": "Emma Watson",
+  "w": [
+   "Bonnie Wright",
+   "Evanna Lynch",
+   "Katie Leung"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which actor played Ron Weasley in the films?",
+  "a": "Rupert Grint",
+  "w": [
+   "Oliver Phelps",
+   "Matthew Lewis",
+   "Devon Murray"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What does the Mirror of Erised show the person looking into it?",
+  "a": "Their deepest desire",
+  "w": [
+   "Their future",
+   "Their worst fear",
+   "Their true identity"
+  ],
+  "d": 1
+ },
+ {
+  "q": "How many players are on a Quidditch team?",
+  "a": "Seven",
+  "w": [
+   "Six",
+   "Eight",
+   "Eleven"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which ball must a Seeker catch to end a Quidditch match?",
+  "a": "The Golden Snitch",
+  "w": [
+   "The Quaffle",
+   "A Bludger",
+   "The Bludger Ball"
+  ],
+  "d": 1
+ },
+ {
+  "q": "How many points is catching the Golden Snitch worth?",
+  "a": "150",
+  "w": [
+   "100",
+   "50",
+   "200"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is Lord Voldemort's birth name?",
+  "a": "Tom Marvolo Riddle",
+  "w": [
+   "Tom Morfin Riddle",
+   "Thomas Gaunt Riddle",
+   "Marvolo Salazar Gaunt"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Hogwarts house is represented by a badger?",
+  "a": "Hufflepuff",
+  "w": [
+   "Ravenclaw",
+   "Gryffindor",
+   "Slytherin"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In the books, which animal represents Ravenclaw house?",
+  "a": "An eagle",
+  "w": [
+   "A raven",
+   "An owl",
+   "A hawk"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In Fantastic Beasts, what term do American wizards use for non-magical people?",
+  "a": "No-Maj",
+  "w": [
+   "Muggle",
+   "Squib",
+   "Normie"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which wizarding sweet comes in flavors as odd as earwax and vomit?",
+  "a": "Bertie Bott's Every Flavour Beans",
+  "w": [
+   "Chocolate Frogs",
+   "Fizzing Whizzbees",
+   "Drooble's Best Blowing Gum"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of Argus Filch's cat?",
+  "a": "Mrs. Norris",
+  "w": [
+   "Crookshanks",
+   "Mrs. Figg",
+   "Tibbles"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of Hermione's ginger cat?",
+  "a": "Crookshanks",
+  "w": [
+   "Mrs. Norris",
+   "Tibbles",
+   "Snowy"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of Ron's pet rat?",
+  "a": "Scabbers",
+  "w": [
+   "Trevor",
+   "Whiskers",
+   "Nibbles"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What kind of pet is Neville's Trevor?",
+  "a": "A toad",
+  "w": [
+   "A rat",
+   "An owl",
+   "A cat"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which all-wizarding village near Hogwarts can older students visit on weekends?",
+  "a": "Hogsmeade",
+  "w": [
+   "Godric's Hollow",
+   "Little Hangleton",
+   "Ottery St Catchpole"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the wizarding bank in Diagon Alley?",
+  "a": "Gringotts",
+  "w": [
+   "Borgin and Burkes",
+   "Ollivanders",
+   "Flourish and Blotts"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which magical beings run Gringotts Bank?",
+  "a": "Goblins",
+  "w": [
+   "House-elves",
+   "Centaurs",
+   "Leprechauns"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In which Diagon Alley shop does Harry buy his wand?",
+  "a": "Ollivanders",
+  "w": [
+   "Gregorovitch's",
+   "Borgin and Burkes",
+   "Flourish and Blotts"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the wizarding prison guarded by Dementors?",
+  "a": "Azkaban",
+  "w": [
+   "Nurmengard",
+   "Gringotts",
+   "St Mungo's"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which charm conjures a guardian that drives away Dementors?",
+  "a": "Expecto Patronum",
+  "w": [
+   "Expelliarmus",
+   "Riddikulus",
+   "Protego"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What animal is Harry's Patronus?",
+  "a": "A stag",
+  "w": [
+   "A doe",
+   "A horse",
+   "A lion"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What animal is Hermione's Patronus?",
+  "a": "An otter",
+  "w": [
+   "A cat",
+   "A hare",
+   "A swan"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What breed of dog is Ron's Patronus?",
+  "a": "A Jack Russell terrier",
+  "w": [
+   "A beagle",
+   "A border collie",
+   "A dachshund"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What animal is Severus Snape's Patronus?",
+  "a": "A doe",
+  "w": [
+   "A stag",
+   "A raven",
+   "A snake"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In the US, the first book was titled Harry Potter and the ___ Stone. Fill in the blank.",
+  "a": "Sorcerer's",
+  "w": [
+   "Wizard's",
+   "Magician's",
+   "Alchemist's"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who wrote the Harry Potter books?",
+  "a": "J.K. Rowling",
+  "w": [
+   "Philip Pullman",
+   "Suzanne Collins",
+   "Cornelia Funke"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Weasley twin is killed during the Battle of Hogwarts?",
+  "a": "Fred",
+  "w": [
+   "George",
+   "Percy",
+   "Charlie"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is Harry's middle name?",
+  "a": "James",
+  "w": [
+   "Albus",
+   "Sirius",
+   "Arthur"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is Hermione's middle name?",
+  "a": "Jean",
+  "w": [
+   "Jane",
+   "Rose",
+   "Ann"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is Ron Weasley's middle name?",
+  "a": "Bilius",
+  "w": [
+   "Arthur",
+   "Septimus",
+   "Fabian"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the name of Dumbledore's brother, who runs the Hog's Head?",
+  "a": "Aberforth",
+  "w": [
+   "Abraxas",
+   "Alphard",
+   "Armando"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What was the name of Albus Dumbledore's younger sister?",
+  "a": "Ariana",
+  "w": [
+   "Bathilda",
+   "Arabella",
+   "Antonia"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What was the name of Albus Dumbledore's mother?",
+  "a": "Kendra",
+  "w": [
+   "Ariana",
+   "Bathilda",
+   "Merope"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What kind of creature is Aragog?",
+  "a": "A giant spider",
+  "w": [
+   "A basilisk",
+   "A hippogriff",
+   "A dragon"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What monster lurks in the Chamber of Secrets?",
+  "a": "A basilisk",
+  "w": [
+   "An acromantula",
+   "A dragon",
+   "A manticore"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Whom does Tom Riddle's diary possess to open the Chamber of Secrets in Harry's second year?",
+  "a": "Ginny Weasley",
+  "w": [
+   "Draco Malfoy",
+   "Neville Longbottom",
+   "Colin Creevey"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What does Harry stab with a basilisk fang at the end of Chamber of Secrets?",
+  "a": "Tom Riddle's diary",
+  "w": [
+   "Slytherin's locket",
+   "The Sorting Hat",
+   "Hufflepuff's cup"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who is revealed to be the 'Half-Blood Prince'?",
+  "a": "Severus Snape",
+  "w": [
+   "Tom Riddle",
+   "Harry Potter",
+   "Horace Slughorn"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What was the maiden name of Snape's mother, Eileen?",
+  "a": "Prince",
+  "w": [
+   "Black",
+   "Gaunt",
+   "Evans"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the first name of Harry's aunt, Lily's sister?",
+  "a": "Petunia",
+  "w": [
+   "Daisy",
+   "Iris",
+   "Violet"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What number on Privet Drive is the Dursleys' house?",
+  "a": "4",
+  "w": [
+   "12",
+   "7",
+   "9"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the address of the Order of the Phoenix headquarters?",
+  "a": "12 Grimmauld Place",
+  "w": [
+   "4 Grimmauld Place",
+   "12 Privet Drive",
+   "9 Spinner's End"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What does Hagrid give Dudley when they meet in the hut on the rock?",
+  "a": "A pig's tail",
+  "w": [
+   "Donkey ears",
+   "A pig's snout",
+   "A rat's tail"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What kind of creature is Buckbeak?",
+  "a": "A hippogriff",
+  "w": [
+   "A thestral",
+   "A griffin",
+   "An abraxan"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What name is Buckbeak given to disguise him after his escape?",
+  "a": "Witherwings",
+  "w": [
+   "Stormwings",
+   "Thunderclaw",
+   "Featherbeak"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which winged horses can only be seen by people who have witnessed death?",
+  "a": "Thestrals",
+  "w": [
+   "Hippogriffs",
+   "Abraxans",
+   "Granians"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What does Hagrid name the baby dragon he hatches in his hut?",
+  "a": "Norbert",
+  "w": [
+   "Fang",
+   "Grawp",
+   "Fluffy"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What breed of dragon is Hagrid's Norbert?",
+  "a": "Norwegian Ridgeback",
+  "w": [
+   "Hungarian Horntail",
+   "Welsh Green",
+   "Chinese Fireball"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which dragon does Harry face in the first task of the Triwizard Tournament?",
+  "a": "Hungarian Horntail",
+  "w": [
+   "Norwegian Ridgeback",
+   "Swedish Short-Snout",
+   "Chinese Fireball"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which dragon breed does Cedric Diggory face in the first task?",
+  "a": "Swedish Short-Snout",
+  "w": [
+   "Welsh Green",
+   "Chinese Fireball",
+   "Hungarian Horntail"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the name of Hagrid's giant half-brother?",
+  "a": "Grawp",
+  "w": [
+   "Aragog",
+   "Karkus",
+   "Golgomath"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which school does Viktor Krum attend?",
+  "a": "Durmstrang",
+  "w": [
+   "Beauxbatons",
+   "Ilvermorny",
+   "Castelobruxo"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which school does Fleur Delacour attend?",
+  "a": "Beauxbatons",
+  "w": [
+   "Durmstrang",
+   "Ilvermorny",
+   "Uagadou"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Hogwarts champion is killed at the end of the Triwizard Tournament?",
+  "a": "Cedric Diggory",
+  "w": [
+   "Fleur Delacour",
+   "Viktor Krum",
+   "Oliver Wood"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which future Twilight star played Cedric Diggory?",
+  "a": "Robert Pattinson",
+  "w": [
+   "Taylor Lautner",
+   "Kellan Lutz",
+   "Jamie Campbell Bower"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who secretly put Harry's name into the Goblet of Fire?",
+  "a": "Barty Crouch Jr.",
+  "w": [
+   "Igor Karkaroff",
+   "Ludo Bagman",
+   "Peter Pettigrew"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Barty Crouch Jr. spends Harry's fourth year impersonating which teacher?",
+  "a": "Mad-Eye Moody",
+  "w": [
+   "Remus Lupin",
+   "Gilderoy Lockhart",
+   "Quirinus Quirrell"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which potion lets the drinker take on another person's appearance?",
+  "a": "Polyjuice Potion",
+  "w": [
+   "Felix Felicis",
+   "Amortentia",
+   "Veritaserum"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the nickname of the potion Felix Felicis?",
+  "a": "Liquid Luck",
+  "w": [
+   "Liquid Gold",
+   "Bottled Fortune",
+   "Golden Draught"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which potion forces the drinker to tell the truth?",
+  "a": "Veritaserum",
+  "w": [
+   "Amortentia",
+   "Draught of Peace",
+   "Wit-Sharpening Potion"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which potion is described as the most powerful love potion in the world?",
+  "a": "Amortentia",
+  "w": [
+   "Polyjuice Potion",
+   "Felix Felicis",
+   "Draught of Living Death"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What prize does Harry win in his first Potions lesson with Slughorn?",
+  "a": "A vial of Felix Felicis",
+  "w": [
+   "A vial of Amortentia",
+   "A Firebolt",
+   "A bezoar"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What does Harry eat to breathe underwater in the second task?",
+  "a": "Gillyweed",
+  "w": [
+   "Mandrake root",
+   "Bubotuber",
+   "Fluxweed"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What had the Triwizard Cup been turned into before Harry and Cedric touched it?",
+  "a": "A Portkey",
+  "w": [
+   "A Horcrux",
+   "A Pensieve",
+   "A Time-Turner"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What device lets Hermione attend overlapping classes in her third year?",
+  "a": "A Time-Turner",
+  "w": [
+   "A Remembrall",
+   "A Sneakoscope",
+   "A Vanishing Cabinet"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which professor arranged for Hermione to receive a Time-Turner?",
+  "a": "Professor McGonagall",
+  "w": [
+   "Professor Flitwick",
+   "Professor Lupin",
+   "Professor Sprout"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What dark secret does Professor Lupin hide?",
+  "a": "He is a werewolf",
+  "w": [
+   "He is a vampire",
+   "He is a Death Eater",
+   "He is a Squib"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What was Remus Lupin's nickname among the Marauders?",
+  "a": "Moony",
+  "w": [
+   "Padfoot",
+   "Wormtail",
+   "Prongs"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Marauder was known as 'Wormtail'?",
+  "a": "Peter Pettigrew",
+  "w": [
+   "Sirius Black",
+   "James Potter",
+   "Remus Lupin"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What was Sirius Black's Animagus form?",
+  "a": "A large black dog",
+  "w": [
+   "A grey wolf",
+   "A black bear",
+   "A raven"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which phrase makes the Marauder's Map reveal itself?",
+  "a": "I solemnly swear that I am up to no good",
+  "w": [
+   "Mischief managed",
+   "I open at the close",
+   "Show me the way"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which object left to Harry carried the inscription 'I open at the close'?",
+  "a": "A Golden Snitch",
+  "w": [
+   "The Deluminator",
+   "The Sword of Gryffindor",
+   "Slytherin's locket"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What did Dumbledore leave Ron in his will?",
+  "a": "The Deluminator",
+  "w": [
+   "A Golden Snitch",
+   "The Tales of Beedle the Bard",
+   "A Pensieve"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What did Dumbledore leave Hermione in his will?",
+  "a": "The Tales of Beedle the Bard",
+  "w": [
+   "The Deluminator",
+   "A Time-Turner",
+   "Hogwarts: A History"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which of these is NOT one of the three Deathly Hallows?",
+  "a": "The Philosopher's Stone",
+  "w": [
+   "The Elder Wand",
+   "The Resurrection Stone",
+   "The Cloak of Invisibility"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the core of the Elder Wand?",
+  "a": "Thestral tail hair",
+  "w": [
+   "Phoenix feather",
+   "Dragon heartstring",
+   "Unicorn hair"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What wood is Harry's wand made from?",
+  "a": "Holly",
+  "w": [
+   "Yew",
+   "Elder",
+   "Vine"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What wood is Voldemort's wand made from?",
+  "a": "Yew",
+  "w": [
+   "Holly",
+   "Elder",
+   "Hawthorn"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What wood is Hermione's wand made from?",
+  "a": "Vine",
+  "w": [
+   "Willow",
+   "Hazel",
+   "Cherry"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which phoenix provided the core feathers for both Harry's and Voldemort's wands?",
+  "a": "Fawkes",
+  "w": [
+   "Fenwick",
+   "Phineas",
+   "Ember"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the effect called when Harry's and Voldemort's wands connect in the graveyard?",
+  "a": "Priori Incantatem",
+  "w": [
+   "Prior Incantato",
+   "Finite Incantatem",
+   "Wand Reversal"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which of these is NOT an Unforgivable Curse?",
+  "a": "Sectumsempra",
+  "w": [
+   "Imperio",
+   "Crucio",
+   "Avada Kedavra"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What does the spell Sectumsempra do?",
+  "a": "Slashes the target as if with a sword",
+  "w": [
+   "Turns the target to stone",
+   "Hoists the target by the ankle",
+   "Blinds the target"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which spell dangles a person upside down by the ankle?",
+  "a": "Levicorpus",
+  "w": [
+   "Wingardium Leviosa",
+   "Mobilicorpus",
+   "Ascendio"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which charm do first-years practice by levitating feathers?",
+  "a": "Wingardium Leviosa",
+  "w": [
+   "Lumos",
+   "Accio",
+   "Alohomora"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which spell unlocks doors?",
+  "a": "Alohomora",
+  "w": [
+   "Colloportus",
+   "Accio",
+   "Reparo"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which spell lights the tip of a wand?",
+  "a": "Lumos",
+  "w": [
+   "Nox",
+   "Incendio",
+   "Reparo"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which spell summons an object toward the caster?",
+  "a": "Accio",
+  "w": [
+   "Alohomora",
+   "Engorgio",
+   "Diffindo"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which spell mends broken objects, like Harry's glasses?",
+  "a": "Reparo",
+  "w": [
+   "Episkey",
+   "Reducio",
+   "Scourgify"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which spell erases a person's memories?",
+  "a": "Obliviate",
+  "w": [
+   "Legilimens",
+   "Confundo",
+   "Silencio"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which incantation lets a wizard look into another person's mind?",
+  "a": "Legilimens",
+  "w": [
+   "Obliviate",
+   "Imperio",
+   "Confundo"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the magical art of shielding your mind from intrusion called?",
+  "a": "Occlumency",
+  "w": [
+   "Legilimency",
+   "Transfiguration",
+   "Divination"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who gives Harry Occlumency lessons in his fifth year?",
+  "a": "Severus Snape",
+  "w": [
+   "Albus Dumbledore",
+   "Remus Lupin",
+   "Alastor Moody"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which shape-shifting creature is defeated with the spell 'Riddikulus'?",
+  "a": "A boggart",
+  "w": [
+   "A Dementor",
+   "A poltergeist",
+   "An Inferius"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What form does Professor Lupin's boggart take?",
+  "a": "A full moon",
+  "w": [
+   "A Dementor",
+   "A werewolf",
+   "A silver dagger"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What form does Ron's boggart take?",
+  "a": "A giant spider",
+  "w": [
+   "A snake",
+   "A clown",
+   "A failing grade"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the poltergeist who causes chaos at Hogwarts?",
+  "a": "Peeves",
+  "w": [
+   "Nearly Headless Nick",
+   "The Bloody Baron",
+   "The Fat Friar"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which ghost belongs to Gryffindor house?",
+  "a": "Nearly Headless Nick",
+  "w": [
+   "The Bloody Baron",
+   "The Fat Friar",
+   "The Grey Lady"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which ghost belongs to Slytherin house?",
+  "a": "The Bloody Baron",
+  "w": [
+   "Nearly Headless Nick",
+   "The Fat Friar",
+   "The Grey Lady"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which ghost belongs to Hufflepuff house?",
+  "a": "The Fat Friar",
+  "w": [
+   "The Bloody Baron",
+   "The Grey Lady",
+   "Nearly Headless Nick"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which ghost belongs to Ravenclaw house?",
+  "a": "The Grey Lady",
+  "w": [
+   "The Fat Friar",
+   "The Bloody Baron",
+   "Moaning Myrtle"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What was the Grey Lady's name in life?",
+  "a": "Helena Ravenclaw",
+  "w": [
+   "Rowena Ravenclaw",
+   "Ariana Dumbledore",
+   "Myrtle Warren"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which part of Hogwarts does Moaning Myrtle haunt?",
+  "a": "A girls' bathroom",
+  "w": [
+   "The library",
+   "The Astronomy Tower",
+   "The Great Hall"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What killed Moaning Myrtle when she was a student?",
+  "a": "The basilisk's gaze",
+  "w": [
+   "A Dementor's Kiss",
+   "An acromantula bite",
+   "A fall from the Astronomy Tower"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who framed Hagrid for opening the Chamber of Secrets fifty years earlier?",
+  "a": "Tom Riddle",
+  "w": [
+   "Lucius Malfoy",
+   "Argus Filch",
+   "Gellert Grindelwald"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Where does Hagrid hide the pieces of his snapped wand?",
+  "a": "In a pink umbrella",
+  "w": [
+   "In a walking stick",
+   "In his crossbow",
+   "In his moleskin coat lining"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of Hagrid's boarhound?",
+  "a": "Fang",
+  "w": [
+   "Fluffy",
+   "Padfoot",
+   "Bruno"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who played Hagrid in the films?",
+  "a": "Robbie Coltrane",
+  "w": [
+   "Brendan Gleeson",
+   "Jim Broadbent",
+   "Timothy Spall"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who played Dumbledore in the first two Harry Potter films?",
+  "a": "Richard Harris",
+  "w": [
+   "Michael Gambon",
+   "Ian McKellen",
+   "Christopher Lee"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who played Dumbledore from Prisoner of Azkaban onward?",
+  "a": "Michael Gambon",
+  "w": [
+   "Richard Harris",
+   "John Hurt",
+   "Derek Jacobi"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who plays a younger Albus Dumbledore in the Fantastic Beasts films?",
+  "a": "Jude Law",
+  "w": [
+   "Eddie Redmayne",
+   "Colin Farrell",
+   "Ezra Miller"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who played Severus Snape in the films?",
+  "a": "Alan Rickman",
+  "w": [
+   "Gary Oldman",
+   "Jason Isaacs",
+   "Ralph Fiennes"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who played Lord Voldemort in the films?",
+  "a": "Ralph Fiennes",
+  "w": [
+   "Jason Isaacs",
+   "Gary Oldman",
+   "David Thewlis"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who played Lucius Malfoy in the films?",
+  "a": "Jason Isaacs",
+  "w": [
+   "Ralph Fiennes",
+   "Tom Felton",
+   "Kenneth Branagh"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who played Sirius Black in the films?",
+  "a": "Gary Oldman",
+  "w": [
+   "David Thewlis",
+   "Alan Rickman",
+   "Brendan Gleeson"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who played Remus Lupin in the films?",
+  "a": "David Thewlis",
+  "w": [
+   "Gary Oldman",
+   "Ciaran Hinds",
+   "Rhys Ifans"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who played Bellatrix Lestrange in the films?",
+  "a": "Helena Bonham Carter",
+  "w": [
+   "Imelda Staunton",
+   "Helen McCrory",
+   "Emma Thompson"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who played Dolores Umbridge in the films?",
+  "a": "Imelda Staunton",
+  "w": [
+   "Maggie Smith",
+   "Julie Walters",
+   "Miriam Margolyes"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who played Professor McGonagall in the films?",
+  "a": "Maggie Smith",
+  "w": [
+   "Judi Dench",
+   "Julie Walters",
+   "Fiona Shaw"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who played Molly Weasley in the films?",
+  "a": "Julie Walters",
+  "w": [
+   "Fiona Shaw",
+   "Imelda Staunton",
+   "Zoe Wanamaker"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who played Professor Trelawney in the films?",
+  "a": "Emma Thompson",
+  "w": [
+   "Helena Bonham Carter",
+   "Miriam Margolyes",
+   "Imelda Staunton"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who played Gilderoy Lockhart in Chamber of Secrets?",
+  "a": "Kenneth Branagh",
+  "w": [
+   "Hugh Grant",
+   "Rupert Everett",
+   "Colin Firth"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who played Horace Slughorn in the films?",
+  "a": "Jim Broadbent",
+  "w": [
+   "Timothy Spall",
+   "John Hurt",
+   "Robbie Coltrane"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who played Peter Pettigrew in the films?",
+  "a": "Timothy Spall",
+  "w": [
+   "Jim Broadbent",
+   "Warwick Davis",
+   "David Bradley"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who played the caretaker Argus Filch in the films?",
+  "a": "David Bradley",
+  "w": [
+   "Timothy Spall",
+   "Warwick Davis",
+   "Jim Carter"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which actor played both Professor Flitwick and the goblin Griphook?",
+  "a": "Warwick Davis",
+  "w": [
+   "Verne Troyer",
+   "Mark Williams",
+   "David Bradley"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who played the wandmaker Ollivander in the films?",
+  "a": "John Hurt",
+  "w": [
+   "Michael Gambon",
+   "David Bradley",
+   "Jim Broadbent"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who played Draco Malfoy in the films?",
+  "a": "Tom Felton",
+  "w": [
+   "Jamie Campbell Bower",
+   "Matthew Lewis",
+   "Devon Murray"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who played Luna Lovegood in the films?",
+  "a": "Evanna Lynch",
+  "w": [
+   "Bonnie Wright",
+   "Katie Leung",
+   "Jessie Cave"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who played Neville Longbottom in the films?",
+  "a": "Matthew Lewis",
+  "w": [
+   "Tom Felton",
+   "Devon Murray",
+   "Alfred Enoch"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who played Ginny Weasley in the films?",
+  "a": "Bonnie Wright",
+  "w": [
+   "Evanna Lynch",
+   "Emma Watson",
+   "Jessie Cave"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which real-life twins played Fred and George Weasley?",
+  "a": "James and Oliver Phelps",
+  "w": [
+   "Dylan and Cole Sprouse",
+   "Max and Charlie Carver",
+   "Jack and Finn Harries"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who plays Newt Scamander in Fantastic Beasts?",
+  "a": "Eddie Redmayne",
+  "w": [
+   "Jude Law",
+   "Dan Fogler",
+   "Callum Turner"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who took over the role of Grindelwald from Johnny Depp in The Secrets of Dumbledore?",
+  "a": "Mads Mikkelsen",
+  "w": [
+   "Colin Farrell",
+   "Christoph Waltz",
+   "Javier Bardem"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which character does Colin Farrell play in the first Fantastic Beasts film?",
+  "a": "Percival Graves",
+  "w": [
+   "Theseus Scamander",
+   "Gellert Grindelwald",
+   "Jacob Kowalski"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What does No-Maj Jacob Kowalski dream of opening in Fantastic Beasts?",
+  "a": "A bakery",
+  "w": [
+   "A pet shop",
+   "A diner",
+   "A toy store"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which small black creature in Newt's case is obsessed with shiny things?",
+  "a": "A Niffler",
+  "w": [
+   "A Bowtruckle",
+   "A Demiguise",
+   "An Occamy"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of Newt Scamander's bowtruckle?",
+  "a": "Pickett",
+  "w": [
+   "Dougal",
+   "Frank",
+   "Bunty"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the name of the Thunderbird Newt releases in Arizona at the end of the first film?",
+  "a": "Frank",
+  "w": [
+   "Pickett",
+   "Dougal",
+   "Swooper"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which creature in Newt's case can turn invisible and predict the near future?",
+  "a": "A Demiguise",
+  "w": [
+   "An Occamy",
+   "An Erumpent",
+   "A Murtlap"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What does Grindelwald claim is Credence Barebone's true name?",
+  "a": "Aurelius Dumbledore",
+  "w": [
+   "Corvus Lestrange",
+   "Marius Black",
+   "Gideon Prewett"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of Newt Scamander's older brother, a famous Auror?",
+  "a": "Theseus",
+  "w": [
+   "Perseus",
+   "Leander",
+   "Thaddeus"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is Tina Goldstein's job at MACUSA?",
+  "a": "Auror",
+  "w": [
+   "Obliviator",
+   "Healer",
+   "Wandmaker"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What special ability does Queenie Goldstein have?",
+  "a": "She can read minds",
+  "w": [
+   "She can change her appearance at will",
+   "She can speak to snakes",
+   "She can see the future"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In which US state is Ilvermorny School of Witchcraft and Wizardry located?",
+  "a": "Massachusetts",
+  "w": [
+   "New York",
+   "Vermont",
+   "Maine"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the name of the governing body of American wizards?",
+  "a": "MACUSA",
+  "w": [
+   "The Ministry of Magic",
+   "The Wizengamot",
+   "The ICW"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In which city is the first Fantastic Beasts film mainly set?",
+  "a": "New York",
+  "w": [
+   "Paris",
+   "London",
+   "Chicago"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In which city does The Crimes of Grindelwald reach its climax?",
+  "a": "Paris",
+  "w": [
+   "Berlin",
+   "Rome",
+   "Vienna"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In what year is the first Fantastic Beasts film set?",
+  "a": "1926",
+  "w": [
+   "1945",
+   "1912",
+   "1938"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In what year did Dumbledore defeat Grindelwald in their legendary duel?",
+  "a": "1945",
+  "w": [
+   "1926",
+   "1938",
+   "1953"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the prison Grindelwald built and was later locked inside?",
+  "a": "Nurmengard",
+  "w": [
+   "Azkaban",
+   "Durmstrang",
+   "Gormenghast"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Order of the Phoenix member is a Metamorphmagus?",
+  "a": "Nymphadora Tonks",
+  "w": [
+   "Kingsley Shacklebolt",
+   "Mundungus Fletcher",
+   "Hestia Jones"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Whom does Nymphadora Tonks marry?",
+  "a": "Remus Lupin",
+  "w": [
+   "Sirius Black",
+   "Charlie Weasley",
+   "Kingsley Shacklebolt"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the nickname of Tonks and Lupin's son?",
+  "a": "Teddy",
+  "w": [
+   "Remy",
+   "Siri",
+   "Frankie"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of Harry and Ginny's daughter?",
+  "a": "Lily Luna",
+  "w": [
+   "Rose",
+   "Molly",
+   "Victoire"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of Ron and Hermione's daughter?",
+  "a": "Rose",
+  "w": [
+   "Lily",
+   "Roxanne",
+   "Dominique"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of Draco Malfoy's son?",
+  "a": "Scorpius",
+  "w": [
+   "Lucius",
+   "Orion",
+   "Regulus"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In The Cursed Child, which house is Albus Severus Potter sorted into?",
+  "a": "Slytherin",
+  "w": [
+   "Gryffindor",
+   "Ravenclaw",
+   "Hufflepuff"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What job does Harry hold as an adult?",
+  "a": "Auror",
+  "w": [
+   "Hogwarts professor",
+   "Minister for Magic",
+   "Professional Quidditch player"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In The Cursed Child, what position does Hermione hold?",
+  "a": "Minister for Magic",
+  "w": [
+   "Headmistress of Hogwarts",
+   "Head Auror",
+   "Head of the Wizengamot"
+  ],
+  "d": 2
+ },
+ {
+  "q": "How many years later is the Deathly Hallows epilogue set?",
+  "a": "Nineteen",
+  "w": [
+   "Ten",
+   "Twenty",
+   "Fifteen"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which subject does Neville Longbottom later teach at Hogwarts?",
+  "a": "Herbology",
+  "w": [
+   "Defence Against the Dark Arts",
+   "Potions",
+   "Care of Magical Creatures"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Whose face was hidden under Professor Quirrell's turban?",
+  "a": "Lord Voldemort's",
+  "w": [
+   "Peter Pettigrew's",
+   "Gellert Grindelwald's",
+   "Barty Crouch Jr.'s"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who teaches Defence Against the Dark Arts in Harry's second year?",
+  "a": "Gilderoy Lockhart",
+  "w": [
+   "Quirinus Quirrell",
+   "Remus Lupin",
+   "Severus Snape"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who teaches Defence Against the Dark Arts in Harry's fifth year?",
+  "a": "Dolores Umbridge",
+  "w": [
+   "Alastor Moody",
+   "Remus Lupin",
+   "Amycus Carrow"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who teaches Defence Against the Dark Arts in Harry's sixth year?",
+  "a": "Severus Snape",
+  "w": [
+   "Horace Slughorn",
+   "Remus Lupin",
+   "Alastor Moody"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What sentence does Umbridge make Harry carve into his hand with a blood quill?",
+  "a": "I must not tell lies",
+  "w": [
+   "I will obey the Ministry",
+   "I must respect my teachers",
+   "I shall not speak of Voldemort"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What color dominates Dolores Umbridge's wardrobe and office?",
+  "a": "Pink",
+  "w": [
+   "Lavender",
+   "Green",
+   "Yellow"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What does 'D.A.' stand for in Harry's secret defence group?",
+  "a": "Dumbledore's Army",
+  "w": [
+   "Defence Association",
+   "Dark Arts Defenders",
+   "Defence Academy"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Where does Dumbledore's Army secretly practice?",
+  "a": "The Room of Requirement",
+  "w": [
+   "The Shrieking Shack",
+   "The Chamber of Secrets",
+   "The Forbidden Forest"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In the book, which DA member betrays the group to Umbridge?",
+  "a": "Marietta Edgecombe",
+  "w": [
+   "Zacharias Smith",
+   "Romilda Vane",
+   "Pansy Parkinson"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What word erupts in pimples across the traitor's face after she betrays the DA?",
+  "a": "SNEAK",
+  "w": [
+   "LIAR",
+   "TRAITOR",
+   "SPY"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who is Harry's first kiss?",
+  "a": "Cho Chang",
+  "w": [
+   "Ginny Weasley",
+   "Parvati Patil",
+   "Luna Lovegood"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Whom does Ron date for much of his sixth year?",
+  "a": "Lavender Brown",
+  "w": [
+   "Padma Patil",
+   "Romilda Vane",
+   "Katie Bell"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What pet name does Lavender Brown call Ron?",
+  "a": "Won-Won",
+  "w": [
+   "Ronnie-kins",
+   "Ickle Ronniekins",
+   "Ron-Ron"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who planted the love potion that Ron accidentally ate on his birthday?",
+  "a": "Romilda Vane",
+  "w": [
+   "Lavender Brown",
+   "Cho Chang",
+   "Pansy Parkinson"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The poisoned mead that nearly killed Ron was ultimately meant for whom?",
+  "a": "Albus Dumbledore",
+  "w": [
+   "Harry Potter",
+   "Severus Snape",
+   "Minerva McGonagall"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What does Harry shove down Ron's throat to save him from poisoning?",
+  "a": "A bezoar",
+  "w": [
+   "A Mandrake root",
+   "Phoenix tears",
+   "Essence of dittany"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Where does a bezoar come from?",
+  "a": "The stomach of a goat",
+  "w": [
+   "The liver of a dragon",
+   "The horn of a unicorn",
+   "The shell of a tortoise"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What special property do phoenix tears have?",
+  "a": "They heal wounds",
+  "w": [
+   "They grant invisibility",
+   "They restore lost memories",
+   "They make you immortal"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which centaur becomes a Divination teacher at Hogwarts?",
+  "a": "Firenze",
+  "w": [
+   "Bane",
+   "Magorian",
+   "Ronan"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Voldemort intended to split his soul into how many pieces?",
+  "a": "Seven",
+  "w": [
+   "Six",
+   "Five",
+   "Nine"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which of these objects was NOT one of Voldemort's Horcruxes?",
+  "a": "The Sword of Gryffindor",
+  "w": [
+   "Slytherin's locket",
+   "Ravenclaw's diadem",
+   "Hufflepuff's cup"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who destroys Slytherin's locket with the Sword of Gryffindor?",
+  "a": "Ron Weasley",
+  "w": [
+   "Harry Potter",
+   "Hermione Granger",
+   "Neville Longbottom"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who destroys Hufflepuff's cup with a basilisk fang?",
+  "a": "Hermione Granger",
+  "w": [
+   "Ron Weasley",
+   "Harry Potter",
+   "Ginny Weasley"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who kills Voldemort's snake, Nagini?",
+  "a": "Neville Longbottom",
+  "w": [
+   "Ron Weasley",
+   "Harry Potter",
+   "Molly Weasley"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What does Dumbledore use to destroy Marvolo Gaunt's ring?",
+  "a": "The Sword of Gryffindor",
+  "w": [
+   "A basilisk fang",
+   "Fiendfyre",
+   "The Elder Wand's Killing Curse"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Deathly Hallow was set into Marvolo Gaunt's ring?",
+  "a": "The Resurrection Stone",
+  "w": [
+   "The Philosopher's Stone",
+   "A Horcrux crystal",
+   "The Elder Stone"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Where had Voldemort hidden Slytherin's locket?",
+  "a": "In a seaside cave",
+  "w": [
+   "In a Gringotts vault",
+   "In the Room of Requirement",
+   "In the Riddle House"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who was 'R.A.B.', the person who stole the real locket?",
+  "a": "Regulus Black",
+  "w": [
+   "Remus Lupin",
+   "Rabastan Lestrange",
+   "Rufus Scrimgeour"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which house-elf served the Black family at Grimmauld Place?",
+  "a": "Kreacher",
+  "w": [
+   "Winky",
+   "Dobby",
+   "Hokey"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which family did the house-elf Winky serve?",
+  "a": "The Crouch family",
+  "w": [
+   "The Malfoy family",
+   "The Black family",
+   "The Lestrange family"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which elderly witch owned the house-elf Hokey?",
+  "a": "Hepzibah Smith",
+  "w": [
+   "Bathilda Bagshot",
+   "Mafalda Hopkirk",
+   "Merope Gaunt"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What item of clothing frees Dobby from the Malfoys?",
+  "a": "A sock",
+  "w": [
+   "A glove",
+   "A scarf",
+   "A hat"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who kills Dobby at Shell Cottage by throwing a knife?",
+  "a": "Bellatrix Lestrange",
+  "w": [
+   "Lucius Malfoy",
+   "Fenrir Greyback",
+   "Peter Pettigrew"
+  ],
+  "d": 1
+ },
+ {
+  "q": "How does Peter Pettigrew die in the Deathly Hallows book?",
+  "a": "Strangled by his own silver hand",
+  "w": [
+   "Struck by Voldemort's Killing Curse",
+   "Bitten by Nagini",
+   "Crushed in the Gringotts escape"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who kills Sirius Black at the Ministry of Magic?",
+  "a": "Bellatrix Lestrange",
+  "w": [
+   "Lucius Malfoy",
+   "Antonin Dolohov",
+   "Lord Voldemort"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In the Department of Mysteries, Sirius falls through what?",
+  "a": "A veiled stone archway",
+  "w": [
+   "A Vanishing Cabinet",
+   "A mirror",
+   "A Floo fireplace"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who kills Albus Dumbledore?",
+  "a": "Severus Snape",
+  "w": [
+   "Draco Malfoy",
+   "Bellatrix Lestrange",
+   "Fenrir Greyback"
+  ],
+  "d": 1
+ },
+ {
+  "q": "From which part of Hogwarts does Dumbledore fall after being killed?",
+  "a": "The Astronomy Tower",
+  "w": [
+   "The Clock Tower",
+   "Gryffindor Tower",
+   "The North Tower"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What does Voldemort use to kill Snape in the Shrieking Shack?",
+  "a": "His snake, Nagini",
+  "w": [
+   "The Killing Curse",
+   "Fiendfyre",
+   "Bellatrix's dagger"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who kills Bellatrix Lestrange in the Battle of Hogwarts?",
+  "a": "Molly Weasley",
+  "w": [
+   "Neville Longbottom",
+   "Ginny Weasley",
+   "Minerva McGonagall"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In the book, who kills Mad-Eye Moody during the escape from Privet Drive?",
+  "a": "Lord Voldemort",
+  "w": [
+   "Bellatrix Lestrange",
+   "Antonin Dolohov",
+   "Yaxley"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Weasley loses an ear during the Battle of the Seven Potters?",
+  "a": "George",
+  "w": [
+   "Fred",
+   "Bill",
+   "Ron"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who curses off George Weasley's ear?",
+  "a": "Severus Snape",
+  "w": [
+   "Bellatrix Lestrange",
+   "Lord Voldemort",
+   "Fenrir Greyback"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is Harry Potter's birthday?",
+  "a": "July 31",
+  "w": [
+   "August 31",
+   "October 31",
+   "June 30"
+  ],
+  "d": 1
+ },
+ {
+  "q": "On what date were James and Lily Potter killed?",
+  "a": "October 31, 1981",
+  "w": [
+   "July 31, 1980",
+   "December 25, 1981",
+   "October 31, 1980"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In which village were James and Lily Potter living when they died?",
+  "a": "Godric's Hollow",
+  "w": [
+   "Little Whinging",
+   "Hogsmeade",
+   "Ottery St Catchpole"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who betrayed the Potters to Voldemort as their Secret Keeper?",
+  "a": "Peter Pettigrew",
+  "w": [
+   "Sirius Black",
+   "Remus Lupin",
+   "Severus Snape"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who was everyone led to believe was the Potters' Secret Keeper?",
+  "a": "Sirius Black",
+  "w": [
+   "Remus Lupin",
+   "Albus Dumbledore",
+   "Rubeus Hagrid"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What emerges from the skull's mouth in the Dark Mark?",
+  "a": "A snake",
+  "w": [
+   "A raven",
+   "A spider",
+   "A lightning bolt"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which werewolf Death Eater bit Remus Lupin as a child?",
+  "a": "Fenrir Greyback",
+  "w": [
+   "Antonin Dolohov",
+   "Walden Macnair",
+   "Augustus Rookwood"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the main wizarding newspaper?",
+  "a": "The Daily Prophet",
+  "w": [
+   "The Quibbler",
+   "Witch Weekly",
+   "The Evening Owl"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which magazine does Luna Lovegood's father edit?",
+  "a": "The Quibbler",
+  "w": [
+   "The Daily Prophet",
+   "Witch Weekly",
+   "Transfiguration Today"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is Luna Lovegood's father's first name?",
+  "a": "Xenophilius",
+  "w": [
+   "Xavier",
+   "Xerxes",
+   "Xylander"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is Rita Skeeter's secret Animagus form?",
+  "a": "A beetle",
+  "w": [
+   "A fly",
+   "A moth",
+   "A wasp"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of Rita Skeeter's enchanted, fact-twisting pen?",
+  "a": "Quick-Quotes Quill",
+  "w": [
+   "Spell-Check Quill",
+   "Self-Inking Quill",
+   "Truth-Bending Quill"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of Hermione's campaign for house-elf rights?",
+  "a": "S.P.E.W.",
+  "w": [
+   "H.E.L.P.",
+   "E.L.F.",
+   "S.O.C.K."
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the visitors' entrance to the Ministry of Magic disguised as?",
+  "a": "A red telephone box",
+  "w": [
+   "A public toilet",
+   "A newspaper kiosk",
+   "A post box"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who is Minister for Magic for most of the first five books?",
+  "a": "Cornelius Fudge",
+  "w": [
+   "Rufus Scrimgeour",
+   "Pius Thicknesse",
+   "Barty Crouch Sr."
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who replaces Fudge as Minister for Magic in Half-Blood Prince?",
+  "a": "Rufus Scrimgeour",
+  "w": [
+   "Kingsley Shacklebolt",
+   "Pius Thicknesse",
+   "Amelia Bones"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who serves as the puppet Minister for Magic under Voldemort's control?",
+  "a": "Pius Thicknesse",
+  "w": [
+   "Yaxley",
+   "Rufus Scrimgeour",
+   "Bartemius Crouch Sr."
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Order member becomes Minister for Magic after Voldemort's fall?",
+  "a": "Kingsley Shacklebolt",
+  "w": [
+   "Arthur Weasley",
+   "Elphias Doge",
+   "Bill Weasley"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In the early books, which Ministry office does Arthur Weasley work in?",
+  "a": "Misuse of Muggle Artefacts",
+  "w": [
+   "Magical Law Enforcement",
+   "Magical Games and Sports",
+   "International Magical Cooperation"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In the Chamber of Secrets film, Arthur Weasley asks Harry the function of what Muggle item?",
+  "a": "A rubber duck",
+  "w": [
+   "A toaster",
+   "A telephone",
+   "A kettle"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What enchanted car do Harry and Ron fly to Hogwarts?",
+  "a": "A Ford Anglia",
+  "w": [
+   "A Morris Minor",
+   "A Mini Cooper",
+   "A Volkswagen Beetle"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What do Harry and Ron crash the flying car into?",
+  "a": "The Whomping Willow",
+  "w": [
+   "The Black Lake",
+   "Hagrid's hut",
+   "The Astronomy Tower"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the purple triple-decker bus that rescues stranded wizards?",
+  "a": "The Knight Bus",
+  "w": [
+   "The Night Rider",
+   "The Midnight Coach",
+   "The Wizard Wagon"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who is the conductor of the Knight Bus when Harry first rides it?",
+  "a": "Stan Shunpike",
+  "w": [
+   "Mundungus Fletcher",
+   "Dedalus Diggle",
+   "Tom the barman"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the shop Fred and George open in Diagon Alley?",
+  "a": "Weasleys' Wizard Wheezes",
+  "w": [
+   "Zonko's Joke Shop",
+   "Gambol and Japes",
+   "Twin Tricks"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Fred and George's joke shop was funded by Harry's winnings from what?",
+  "a": "The Triwizard Tournament",
+  "w": [
+   "The Quidditch Cup",
+   "A Daily Prophet contest",
+   "A Gringotts lottery"
+  ],
+  "d": 1
+ },
+ {
+  "q": "How many Galleons was the Triwizard Tournament prize?",
+  "a": "1,000",
+  "w": [
+   "500",
+   "10,000",
+   "100"
+  ],
+  "d": 2
+ },
+ {
+  "q": "How many Silver Sickles make one Gold Galleon?",
+  "a": "17",
+  "w": [
+   "29",
+   "12",
+   "20"
+  ],
+  "d": 2
+ },
+ {
+  "q": "How many bronze Knuts make one Silver Sickle?",
+  "a": "29",
+  "w": [
+   "17",
+   "12",
+   "100"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the name of the sweet shop in Hogsmeade?",
+  "a": "Honeydukes",
+  "w": [
+   "Zonko's",
+   "Sugarplum's",
+   "Scrivenshaft's"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Madam Rosmerta runs which Hogsmeade pub?",
+  "a": "The Three Broomsticks",
+  "w": [
+   "The Hog's Head",
+   "The Leaky Cauldron",
+   "Madam Puddifoot's"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the barman at the Leaky Cauldron in the early books?",
+  "a": "Tom",
+  "w": [
+   "Ernie",
+   "Stan",
+   "Bob"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which building near Hogsmeade is called the most haunted in Britain?",
+  "a": "The Shrieking Shack",
+  "w": [
+   "The Hog's Head",
+   "The Riddle House",
+   "Malfoy Manor"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Hogwarts founder could speak Parseltongue?",
+  "a": "Salazar Slytherin",
+  "w": [
+   "Godric Gryffindor",
+   "Rowena Ravenclaw",
+   "Helga Hufflepuff"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What magical race forged the Sword of Gryffindor?",
+  "a": "Goblins",
+  "w": [
+   "Dwarves",
+   "Giants",
+   "House-elves"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Out of what does Harry pull the Sword of Gryffindor in the Chamber of Secrets?",
+  "a": "The Sorting Hat",
+  "w": [
+   "Fawkes's nest",
+   "The basilisk's mouth",
+   "Tom Riddle's diary"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What does the Hogwarts Latin motto translate to?",
+  "a": "Never tickle a sleeping dragon",
+  "w": [
+   "Knowledge is power",
+   "Magic is might",
+   "Fortune favours the bold"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which house values loyalty, patience and hard work above all?",
+  "a": "Hufflepuff",
+  "w": [
+   "Ravenclaw",
+   "Gryffindor",
+   "Slytherin"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who is Head of Hufflepuff House?",
+  "a": "Professor Sprout",
+  "w": [
+   "Professor Flitwick",
+   "Professor Slughorn",
+   "Professor Sinistra"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who is Head of Ravenclaw House?",
+  "a": "Professor Flitwick",
+  "w": [
+   "Professor Sprout",
+   "Professor Vector",
+   "Professor Trelawney"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is Professor McGonagall's Animagus form?",
+  "a": "A tabby cat",
+  "w": [
+   "An owl",
+   "A black cat",
+   "A hare"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who is the Hogwarts school nurse?",
+  "a": "Madam Pomfrey",
+  "w": [
+   "Madam Pince",
+   "Madam Hooch",
+   "Madam Rosmerta"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who is the strict Hogwarts librarian?",
+  "a": "Madam Pince",
+  "w": [
+   "Madam Pomfrey",
+   "Madam Malkin",
+   "Madam Hooch"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who teaches first-years to fly on broomsticks?",
+  "a": "Madam Hooch",
+  "w": [
+   "Madam Pomfrey",
+   "Oliver Wood",
+   "Professor Flitwick"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which ghost teaches History of Magic?",
+  "a": "Professor Binns",
+  "w": [
+   "Professor Kettleburn",
+   "Professor Dippet",
+   "Nearly Headless Nick"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Muggle Studies teacher is murdered by Voldemort early in Deathly Hallows?",
+  "a": "Charity Burbage",
+  "w": [
+   "Bathilda Bagshot",
+   "Aurora Sinistra",
+   "Septima Vector"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What was the name of Professor Trelawney's famous seer great-great-grandmother?",
+  "a": "Cassandra",
+  "w": [
+   "Calliope",
+   "Persephone",
+   "Ariadne"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Besides Harry, which boy could the prophecy about Voldemort's downfall have referred to?",
+  "a": "Neville Longbottom",
+  "w": [
+   "Ron Weasley",
+   "Draco Malfoy",
+   "Seamus Finnigan"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Death Eater led the torture of Neville's parents?",
+  "a": "Bellatrix Lestrange",
+  "w": [
+   "Fenrir Greyback",
+   "Antonin Dolohov",
+   "Lucius Malfoy"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What glass ball, which turns red when you've forgotten something, does Neville receive?",
+  "a": "A Remembrall",
+  "w": [
+   "A Sneakoscope",
+   "A Foe-Glass",
+   "A Spellotape orb"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is Harry's first broomstick?",
+  "a": "Nimbus 2000",
+  "w": [
+   "Firebolt",
+   "Cleansweep Seven",
+   "Comet 260"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which broomstick does Sirius anonymously send Harry?",
+  "a": "A Firebolt",
+  "w": [
+   "A Nimbus 2001",
+   "A Cleansweep Eleven",
+   "A Silver Arrow"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What brooms does Lucius Malfoy buy for the Slytherin team?",
+  "a": "Nimbus 2001s",
+  "w": [
+   "Firebolts",
+   "Nimbus 2000s",
+   "Cleansweep Elevens"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which country wins the Quidditch World Cup final Harry attends?",
+  "a": "Ireland",
+  "w": [
+   "Bulgaria",
+   "England",
+   "Wales"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the Seeker move where you dive and pull up at the last second?",
+  "a": "Wronski Feint",
+  "w": [
+   "Porskoff Ploy",
+   "Sloth Grip Roll",
+   "Plumpton Pass"
+  ],
+  "d": 2
+ },
+ {
+  "q": "How many balls are used in a game of Quidditch?",
+  "a": "Four",
+  "w": [
+   "Three",
+   "Five",
+   "Six"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What position does Ron play on the Gryffindor Quidditch team?",
+  "a": "Keeper",
+  "w": [
+   "Seeker",
+   "Beater",
+   "Chaser"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which professional team does Ginny Weasley later play for?",
+  "a": "Holyhead Harpies",
+  "w": [
+   "Chudley Cannons",
+   "Puddlemere United",
+   "Montrose Magpies"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which perpetually losing Quidditch team does Ron support?",
+  "a": "Chudley Cannons",
+  "w": [
+   "Holyhead Harpies",
+   "Puddlemere United",
+   "Wimbourne Wasps"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which professional team signs Oliver Wood after he leaves Hogwarts?",
+  "a": "Puddlemere United",
+  "w": [
+   "Chudley Cannons",
+   "Kenmare Kestrels",
+   "Tutshill Tornados"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What stone basin lets wizards view stored memories?",
+  "a": "A Pensieve",
+  "w": [
+   "A Remembrall",
+   "A Foe-Glass",
+   "A Sneakoscope"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Hogwarts founder originally owned the Sorting Hat?",
+  "a": "Godric Gryffindor",
+  "w": [
+   "Rowena Ravenclaw",
+   "Salazar Slytherin",
+   "Helga Hufflepuff"
+  ],
+  "d": 2
+ },
+ {
+  "q": "How many staircases does Hogwarts have, according to the first book?",
+  "a": "142",
+  "w": [
+   "99",
+   "365",
+   "108"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What do Hermione's Muggle parents do for a living?",
+  "a": "They are dentists",
+  "w": [
+   "They are doctors",
+   "They are teachers",
+   "They are lawyers"
+  ],
+  "d": 1
+ },
+ {
+  "q": "To which country does Hermione send her parents with altered memories?",
+  "a": "Australia",
+  "w": [
+   "New Zealand",
+   "Canada",
+   "France"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Whose wedding is interrupted by the fall of the Ministry in Deathly Hallows?",
+  "a": "Bill and Fleur's",
+  "w": [
+   "Remus and Tonks's",
+   "Percy and Audrey's",
+   "Charlie and Fleur's"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Whose vault do Harry, Ron and Hermione break into at Gringotts?",
+  "a": "Bellatrix Lestrange's",
+  "w": [
+   "Lucius Malfoy's",
+   "The Potter family's",
+   "Sirius Black's"
+  ],
+  "d": 2
+ },
+ {
+  "q": "How do the trio escape from Gringotts?",
+  "a": "On the back of a dragon",
+  "w": [
+   "By Portkey",
+   "Through a Floo fireplace",
+   "On Buckbeak"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which goblin helps the trio break into Gringotts?",
+  "a": "Griphook",
+  "w": [
+   "Ragnok",
+   "Bogrod",
+   "Gornuk"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who disarmed Dumbledore on the tower, becoming master of the Elder Wand?",
+  "a": "Draco Malfoy",
+  "w": [
+   "Severus Snape",
+   "Harry Potter",
+   "Gellert Grindelwald"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In Deathly Hallows, saying which name triggers a Taboo that alerts Death Eaters?",
+  "a": "Voldemort",
+  "w": [
+   "Dumbledore",
+   "Harry Potter",
+   "Grindelwald"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which historian wrote 'A History of Magic' and lived in Godric's Hollow?",
+  "a": "Bathilda Bagshot",
+  "w": [
+   "Rita Skeeter",
+   "Elphias Doge",
+   "Muriel Prewett"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which tale from Beedle the Bard tells of the Deathly Hallows?",
+  "a": "The Tale of the Three Brothers",
+  "w": [
+   "The Fountain of Fair Fortune",
+   "Babbitty Rabbitty and her Cackling Stump",
+   "The Warlock's Hairy Heart"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What was the surname of the three brothers said to have owned the Deathly Hallows?",
+  "a": "Peverell",
+  "w": [
+   "Gaunt",
+   "Black",
+   "Slytherin"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Peverell brother owned the Cloak of Invisibility and is Harry's ancestor?",
+  "a": "Ignotus",
+  "w": [
+   "Antioch",
+   "Cadmus",
+   "Iolanthe"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What one-word answer does Snape give to Dumbledore about his enduring love for Lily?",
+  "a": "Always",
+  "w": [
+   "Forever",
+   "Eternally",
+   "Evermore"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the street where Snape grew up and still owns a house?",
+  "a": "Spinner's End",
+  "w": [
+   "Privet Drive",
+   "Grimmauld Place",
+   "Magnolia Crescent"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In which English county is Malfoy Manor located?",
+  "a": "Wiltshire",
+  "w": [
+   "Devon",
+   "Yorkshire",
+   "Surrey"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Black sister married the Muggle-born Ted Tonks?",
+  "a": "Andromeda",
+  "w": [
+   "Bellatrix",
+   "Narcissa",
+   "Walburga"
+  ],
+  "d": 2
+ },
+ {
+  "q": "With whom does Snape make an Unbreakable Vow to protect Draco?",
+  "a": "Narcissa Malfoy",
+  "w": [
+   "Lucius Malfoy",
+   "Bellatrix Lestrange",
+   "Albus Dumbledore"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What does Draco spend his sixth year repairing in the Room of Requirement?",
+  "a": "A Vanishing Cabinet",
+  "w": [
+   "A Time-Turner",
+   "The Mirror of Erised",
+   "A Pensieve"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In which Knockturn Alley shop is the twin Vanishing Cabinet kept?",
+  "a": "Borgin and Burkes",
+  "w": [
+   "Ollivanders",
+   "Gringotts",
+   "Twilfitt and Tatting's"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Gryffindor Chaser is cursed by touching an opal necklace?",
+  "a": "Katie Bell",
+  "w": [
+   "Angelina Johnson",
+   "Alicia Spinnet",
+   "Demelza Robins"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What was Slughorn hiding in his altered memory about young Tom Riddle?",
+  "a": "Their conversation about Horcruxes",
+  "w": [
+   "Riddle's plan to open the Chamber",
+   "Riddle's true parentage",
+   "Riddle's theft of the Hallows"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is Slughorn's exclusive circle of favored students nicknamed?",
+  "a": "The Slug Club",
+  "w": [
+   "The Inner Circle",
+   "The Potion Society",
+   "The Silver Serpents"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What was the name of Voldemort's mother?",
+  "a": "Merope Gaunt",
+  "w": [
+   "Kendra Gaunt",
+   "Eileen Gaunt",
+   "Walburga Gaunt"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In which village did Tom Riddle murder his Muggle father and grandparents?",
+  "a": "Little Hangleton",
+  "w": [
+   "Godric's Hollow",
+   "Little Whinging",
+   "Upper Flagley"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Where did young Tom Riddle work after leaving Hogwarts?",
+  "a": "Borgin and Burkes",
+  "w": [
+   "The Ministry of Magic",
+   "Gringotts",
+   "The Leaky Cauldron"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What phrase do the letters of 'Tom Marvolo Riddle' rearrange into?",
+  "a": "I am Lord Voldemort",
+  "w": [
+   "Lord Voldemort is me",
+   "Dark Lord Tom",
+   "I rule the dead"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who slipped Tom Riddle's diary into Ginny Weasley's cauldron?",
+  "a": "Lucius Malfoy",
+  "w": [
+   "Draco Malfoy",
+   "Peter Pettigrew",
+   "Gilderoy Lockhart"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What happens to Gilderoy Lockhart when his memory charm backfires?",
+  "a": "He loses his own memory",
+  "w": [
+   "He turns into a slug",
+   "He is petrified",
+   "He becomes invisible"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which plant is used to brew the draught that revives Petrified students?",
+  "a": "Mandrake",
+  "w": [
+   "Gillyweed",
+   "Devil's Snare",
+   "Bubotuber"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who is the first victim found Petrified in Chamber of Secrets?",
+  "a": "Mrs. Norris",
+  "w": [
+   "Colin Creevey",
+   "Hermione Granger",
+   "Justin Finch-Fletchley"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What does Hermione accidentally turn into after using a cat hair in Polyjuice Potion?",
+  "a": "A cat-like girl",
+  "w": [
+   "A dog-like girl",
+   "A toad-like girl",
+   "An owl-like girl"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Slytherin does Harry transform into using Polyjuice in his second year?",
+  "a": "Gregory Goyle",
+  "w": [
+   "Vincent Crabbe",
+   "Draco Malfoy",
+   "Marcus Flint"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the language of snakes called?",
+  "a": "Parseltongue",
+  "w": [
+   "Serpentine",
+   "Mermish",
+   "Gobbledegook"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which country does the boa constrictor at the zoo long to visit?",
+  "a": "Brazil",
+  "w": [
+   "India",
+   "Egypt",
+   "Peru"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Where does Harry sleep at the Dursleys before getting his Hogwarts letter?",
+  "a": "A cupboard under the stairs",
+  "w": [
+   "The attic",
+   "The garden shed",
+   "The garage"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Hagrid delivers baby Harry to Privet Drive riding whose flying motorbike?",
+  "a": "Sirius Black's",
+  "w": [
+   "Arthur Weasley's",
+   "James Potter's",
+   "Mundungus Fletcher's"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the Squib neighbor who keeps an eye on Harry at Privet Drive?",
+  "a": "Arabella Figg",
+  "w": [
+   "Bathilda Bagshot",
+   "Hepzibah Smith",
+   "Mafalda Hopkirk"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Hogwarts staff member is secretly a Squib?",
+  "a": "Argus Filch",
+  "w": [
+   "Madam Pince",
+   "Rubeus Hagrid",
+   "Madam Hooch"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Whose card does Harry pull from his very first Chocolate Frog?",
+  "a": "Albus Dumbledore's",
+  "w": [
+   "Merlin's",
+   "Nicolas Flamel's",
+   "Morgana's"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who created the Philosopher's Stone?",
+  "a": "Nicolas Flamel",
+  "w": [
+   "Albus Dumbledore",
+   "Merlin",
+   "Paracelsus"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Besides turning metal into gold, what does the Philosopher's Stone produce?",
+  "a": "The Elixir of Life",
+  "w": [
+   "Felix Felicis",
+   "Phoenix tears",
+   "Unicorn blood"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of Nicolas Flamel's wife?",
+  "a": "Perenelle",
+  "w": [
+   "Penelope",
+   "Pernille",
+   "Philomena"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which professor set the giant wizard's chess obstacle protecting the Stone?",
+  "a": "Professor McGonagall",
+  "w": [
+   "Professor Flitwick",
+   "Professor Sprout",
+   "Professor Snape"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What lulls Fluffy the three-headed dog to sleep?",
+  "a": "Music",
+  "w": [
+   "Moonlight",
+   "A sleeping draught",
+   "A lullaby charm"
+  ],
+  "d": 2
+ },
+ {
+  "q": "How many points does Dumbledore award Neville to win Gryffindor the House Cup in year one?",
+  "a": "10",
+  "w": [
+   "50",
+   "20",
+   "5"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who is the eldest of the Weasley children?",
+  "a": "Bill",
+  "w": [
+   "Charlie",
+   "Percy",
+   "Fred"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In which country does Charlie Weasley work with dragons?",
+  "a": "Romania",
+  "w": [
+   "Bulgaria",
+   "Norway",
+   "Hungary"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is Bill Weasley's job at Gringotts?",
+  "a": "Curse-breaker",
+  "w": [
+   "Vault guard",
+   "Goblin liaison",
+   "Treasurer"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Weasley brother sides with the Ministry and becomes estranged from the family?",
+  "a": "Percy",
+  "w": [
+   "Charlie",
+   "Bill",
+   "George"
+  ],
+  "d": 1
+ },
+ {
+  "q": "How many children do Arthur and Molly Weasley have?",
+  "a": "Seven",
+  "w": [
+   "Six",
+   "Five",
+   "Eight"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is Ginny Weasley's full first name?",
+  "a": "Ginevra",
+  "w": [
+   "Virginia",
+   "Genevieve",
+   "Guinevere"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of Fleur Delacour's younger sister?",
+  "a": "Gabrielle",
+  "w": [
+   "Apolline",
+   "Colette",
+   "Madeleine"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Fleur Delacour is part what kind of magical being?",
+  "a": "Veela",
+  "w": [
+   "Siren",
+   "Nymph",
+   "Fairy"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Whom does Viktor Krum take to the Yule Ball?",
+  "a": "Hermione Granger",
+  "w": [
+   "Fleur Delacour",
+   "Cho Chang",
+   "Ginny Weasley"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Whom does Harry take to the Yule Ball?",
+  "a": "Parvati Patil",
+  "w": [
+   "Padma Patil",
+   "Cho Chang",
+   "Ginny Weasley"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Whom does Ron take to the Yule Ball?",
+  "a": "Padma Patil",
+  "w": [
+   "Parvati Patil",
+   "Hermione Granger",
+   "Lavender Brown"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In which room does Harry figure out the golden egg's clue in the book?",
+  "a": "The prefects' bathroom",
+  "w": [
+   "The Room of Requirement",
+   "The Gryffindor common room",
+   "The library"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What form does the third task of the Triwizard Tournament take?",
+  "a": "A hedge maze",
+  "w": [
+   "A duel",
+   "An underwater race",
+   "A dragon chase"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In the graveyard ritual, whose blood does Wormtail take to restore Voldemort?",
+  "a": "Harry's",
+  "w": [
+   "Cedric's",
+   "Wormtail's own",
+   "Frank Bryce's"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What does Wormtail sacrifice in the graveyard ritual?",
+  "a": "His right hand",
+  "w": [
+   "His wand",
+   "His eye",
+   "His Animagus powers"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which creature do Harry and Hermione save along with Sirius using the Time-Turner?",
+  "a": "Buckbeak",
+  "w": [
+   "Fawkes",
+   "Hedwig",
+   "Aragog"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What part of his body did Peter Pettigrew cut off to fake his death?",
+  "a": "A finger",
+  "w": [
+   "An ear",
+   "A toe",
+   "His hand"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What food does Lupin give Harry to recover from a Dementor encounter?",
+  "a": "Chocolate",
+  "w": [
+   "Pumpkin pasties",
+   "Treacle tart",
+   "Butterbeer"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What does a Dementor's Kiss do to its victim?",
+  "a": "Sucks out their soul",
+  "w": [
+   "Turns them to ice",
+   "Erases their memories",
+   "Makes them a Dementor"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who teaches Harry the Patronus Charm?",
+  "a": "Remus Lupin",
+  "w": [
+   "Albus Dumbledore",
+   "Severus Snape",
+   "Sirius Black"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Across the lake, whom does Harry first believe cast the Patronus that saved him?",
+  "a": "His father",
+  "w": [
+   "Dumbledore",
+   "Sirius",
+   "Lupin"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which director made Harry Potter and the Prisoner of Azkaban?",
+  "a": "Alfonso Cuaron",
+  "w": [
+   "Chris Columbus",
+   "Mike Newell",
+   "David Yates"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which director made the first two Harry Potter films?",
+  "a": "Chris Columbus",
+  "w": [
+   "Alfonso Cuaron",
+   "Steven Spielberg",
+   "Mike Newell"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who directed the final four Harry Potter films?",
+  "a": "David Yates",
+  "w": [
+   "Mike Newell",
+   "Chris Columbus",
+   "Alfonso Cuaron"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who directed Harry Potter and the Goblet of Fire?",
+  "a": "Mike Newell",
+  "w": [
+   "David Yates",
+   "Alfonso Cuaron",
+   "Chris Columbus"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who composed the iconic 'Hedwig's Theme'?",
+  "a": "John Williams",
+  "w": [
+   "Hans Zimmer",
+   "Howard Shore",
+   "James Horner"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In what year was the first Harry Potter film released?",
+  "a": "2001",
+  "w": [
+   "1999",
+   "2003",
+   "2000"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In what year was the first Harry Potter book published in the UK?",
+  "a": "1997",
+  "w": [
+   "1995",
+   "1999",
+   "2001"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In what year was Deathly Hallows, the final book, published?",
+  "a": "2007",
+  "w": [
+   "2005",
+   "2009",
+   "2010"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Harry Potter book is the longest?",
+  "a": "Order of the Phoenix",
+  "w": [
+   "Goblet of Fire",
+   "Deathly Hallows",
+   "Half-Blood Prince"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Under which pen name does J.K. Rowling write crime novels?",
+  "a": "Robert Galbraith",
+  "w": [
+   "Richard Bachman",
+   "Robert Graves",
+   "Ruth Rendell"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which publisher first released Harry Potter in the UK?",
+  "a": "Bloomsbury",
+  "w": [
+   "Penguin",
+   "HarperCollins",
+   "Scholastic"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which famous Scottish viaduct does the Hogwarts Express cross in the films?",
+  "a": "Glenfinnan Viaduct",
+  "w": [
+   "Forth Bridge",
+   "Ribblehead Viaduct",
+   "Tay Bridge"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which English castle was used for Harry's first flying lesson in the films?",
+  "a": "Alnwick Castle",
+  "w": [
+   "Windsor Castle",
+   "Warwick Castle",
+   "Edinburgh Castle"
+  ],
+  "d": 3
+ },
+ {
+  "q": "How old is Harry when he learns he is a wizard?",
+  "a": "11",
+  "w": [
+   "10",
+   "12",
+   "13"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who shares a birthday with Harry Potter?",
+  "a": "J.K. Rowling",
+  "w": [
+   "Daniel Radcliffe",
+   "Emma Watson",
+   "Rupert Grint"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which spell does Hermione use to set birds attacking Ron in Half-Blood Prince?",
+  "a": "Oppugno",
+  "w": [
+   "Avis",
+   "Incarcerous",
+   "Expulso"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which spell does Draco use to conjure a snake in the Dueling Club?",
+  "a": "Serpensortia",
+  "w": [
+   "Anguis Vocare",
+   "Morsmordre",
+   "Orchideous"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which spell conjures the Dark Mark into the sky?",
+  "a": "Morsmordre",
+  "w": [
+   "Serpensortia",
+   "Avada Kedavra",
+   "Incendio"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which spell does McGonagall use to bring Hogwarts' statues to life for battle?",
+  "a": "Piertotum Locomotor",
+  "w": [
+   "Protego Maxima",
+   "Mobilicorpus",
+   "Animatus"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What uncontrollable cursed fire destroys the Room of Requirement?",
+  "a": "Fiendfyre",
+  "w": [
+   "Hellfire",
+   "Dragonfire",
+   "Incendio Maxima"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which spell, invented by the Half-Blood Prince, fills a listener's ears with buzzing?",
+  "a": "Muffliato",
+  "w": [
+   "Silencio",
+   "Sonorus",
+   "Quietus"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which spell does Lockhart botch, removing all the bones from Harry's arm?",
+  "a": "Brackium Emendo",
+  "w": [
+   "Episkey",
+   "Ossio Disperse",
+   "Reparifors"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which spell produces a stream of water from a wand?",
+  "a": "Aguamenti",
+  "w": [
+   "Aquamenti Maxima",
+   "Fluvius",
+   "Impervius"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which spell makes a wand point north, helping Harry navigate the maze?",
+  "a": "Point Me",
+  "w": [
+   "Show Me",
+   "Lead Me",
+   "Compass"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which spell does Tonks use to fix Harry's broken nose on the Hogwarts Express?",
+  "a": "Episkey",
+  "w": [
+   "Reparo",
+   "Ferula",
+   "Vulnera Sanentur"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which spell binds a person's body completely rigid?",
+  "a": "Petrificus Totalus",
+  "w": [
+   "Impedimenta",
+   "Stupefy",
+   "Locomotor Mortis"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which spell produces a magical shield?",
+  "a": "Protego",
+  "w": [
+   "Expelliarmus",
+   "Impedimenta",
+   "Repello"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which incantation is the Killing Curse?",
+  "a": "Avada Kedavra",
+  "w": [
+   "Crucio",
+   "Imperio",
+   "Sectumsempra"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Unforgivable Curse gives the caster control over the victim's actions?",
+  "a": "The Imperius Curse",
+  "w": [
+   "The Cruciatus Curse",
+   "The Killing Curse",
+   "The Confundus Charm"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What warns its owner by spinning and whistling when someone untrustworthy is near?",
+  "a": "A Sneakoscope",
+  "w": [
+   "A Remembrall",
+   "A Foe-Glass",
+   "A Deluminator"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is a screaming red letter sent to scold someone called?",
+  "a": "A Howler",
+  "w": [
+   "A Shrieker",
+   "A Yowler",
+   "A Scarlet Note"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What do the Weasley twins invent to eavesdrop on Order meetings?",
+  "a": "Extendable Ears",
+  "w": [
+   "Listening Lenses",
+   "Snooping Strings",
+   "Hearing Horns"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What does Harry use to talk with Sirius that he later finds a shard of in his trunk?",
+  "a": "A two-way mirror",
+  "w": [
+   "A Pensieve",
+   "A Foe-Glass",
+   "A Remembrall"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What did Molly Weasley knit for Harry every Christmas?",
+  "a": "A sweater",
+  "w": [
+   "A scarf",
+   "A pair of socks",
+   "A hat"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What everyday object served as the Portkey to the Quidditch World Cup?",
+  "a": "An old boot",
+  "w": [
+   "A kettle",
+   "A tin can",
+   "A broken umbrella"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What powder do wizards throw into a fireplace to travel?",
+  "a": "Floo powder",
+  "w": [
+   "Portkey powder",
+   "Ashwinder dust",
+   "Fire salts"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which shriveled hand, which gives light only to its holder, does Draco buy at Borgin and Burkes?",
+  "a": "The Hand of Glory",
+  "w": [
+   "The Hand of Merlin",
+   "The Dead Man's Hand",
+   "The Shadow Hand"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who gives Harry his father's Invisibility Cloak for his first Christmas?",
+  "a": "Albus Dumbledore",
+  "w": [
+   "Sirius Black",
+   "Rubeus Hagrid",
+   "Remus Lupin"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What does Harry hear behind the walls that only he can understand in his second year?",
+  "a": "The basilisk",
+  "w": [
+   "Peeves",
+   "Moaning Myrtle",
+   "Dobby"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who is the Seeker for the Slytherin team during Harry's school years?",
+  "a": "Draco Malfoy",
+  "w": [
+   "Marcus Flint",
+   "Blaise Zabini",
+   "Gregory Goyle"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who is the Seeker for Ravenclaw whom Harry has a crush on?",
+  "a": "Cho Chang",
+  "w": [
+   "Luna Lovegood",
+   "Padma Patil",
+   "Marietta Edgecombe"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Gryffindor captain recruits Harry as Seeker in his first year?",
+  "a": "Oliver Wood",
+  "w": [
+   "Angelina Johnson",
+   "Katie Bell",
+   "Cormac McLaggen"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who is Ilvermorny's famous founder, who left Ireland for America?",
+  "a": "Isolt Sayre",
+  "w": [
+   "Gormlaith Gaunt",
+   "Seraphina Picquery",
+   "Mary Lou Barebone"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the name of the Second Salemers' leader who adopts Credence?",
+  "a": "Mary Lou Barebone",
+  "w": [
+   "Modesty Barebone",
+   "Chastity Barebone",
+   "Seraphina Picquery"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the name of the dark parasitic force Credence carries in Fantastic Beasts?",
+  "a": "An Obscurus",
+  "w": [
+   "A Horcrux",
+   "A Dementor",
+   "An Inferius"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which actress plays Leta Lestrange in the Fantastic Beasts films?",
+  "a": "Zoe Kravitz",
+  "w": [
+   "Katherine Waterston",
+   "Alison Sudol",
+   "Claudia Kim"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which creature, able to sense a pure heart, chooses the Supreme Mugwump in The Secrets of Dumbledore?",
+  "a": "A Qilin",
+  "w": [
+   "A Zouwu",
+   "A Thunderbird",
+   "A Phoenix"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Hogwarts house was Newt Scamander in?",
+  "a": "Hufflepuff",
+  "w": [
+   "Ravenclaw",
+   "Gryffindor",
+   "Slytherin"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the title of Newt Scamander's textbook used at Hogwarts?",
+  "a": "Fantastic Beasts and Where to Find Them",
+  "w": [
+   "Monsters and Their Mysteries",
+   "The Monster Book of Monsters",
+   "Magical Creatures of Britain"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which biting textbook must be stroked down its spine to calm it?",
+  "a": "The Monster Book of Monsters",
+  "w": [
+   "Fantastic Beasts and Where to Find Them",
+   "Advanced Potion-Making",
+   "Hogwarts: A History"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In which textbook does Harry find the Half-Blood Prince's notes?",
+  "a": "Advanced Potion-Making",
+  "w": [
+   "Magical Drafts and Potions",
+   "Moste Potente Potions",
+   "One Thousand Magical Herbs and Fungi"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the secret pro-Harry radio show hosted by Lee Jordan in Deathly Hallows?",
+  "a": "Potterwatch",
+  "w": [
+   "Order Radio",
+   "Phoenix Calling",
+   "Wizard Wireless Network"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What was the name of Hagrid's giantess mother?",
+  "a": "Fridwulfa",
+  "w": [
+   "Olympe",
+   "Mhorag",
+   "Gertrude"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What does Dumbledore claim to see when he looks into the Mirror of Erised?",
+  "a": "A pair of thick woolen socks",
+  "w": [
+   "A new broomstick",
+   "A tower of books",
+   "A bowl of lemon drops"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What was the name of the Riddle family's gardener killed at the start of Goblet of Fire?",
+  "a": "Frank Bryce",
+  "w": [
+   "Frank Longbottom",
+   "Bob Ogden",
+   "Tom Bryce"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Death Eater was an Unspeakable spying inside the Department of Mysteries?",
+  "a": "Augustus Rookwood",
+  "w": [
+   "Antonin Dolohov",
+   "Walden Macnair",
+   "Thorfinn Rowle"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Death Eater was the Ministry executioner sent to behead Buckbeak?",
+  "a": "Walden Macnair",
+  "w": [
+   "Antonin Dolohov",
+   "Augustus Rookwood",
+   "Corban Yaxley"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the name of the giant headmistress of Beauxbatons?",
+  "a": "Madame Maxime",
+  "w": [
+   "Madame Malkin",
+   "Madame Rosmerta",
+   "Madame Delacour"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who is the headmaster of Durmstrang during the Triwizard Tournament?",
+  "a": "Igor Karkaroff",
+  "w": [
+   "Gregorovitch",
+   "Ludo Bagman",
+   "Viktor Krum Sr."
+  ],
+  "d": 2
+ },
+ {
+  "q": "Whose identity does Harry take with Polyjuice to infiltrate the Ministry in Deathly Hallows?",
+  "a": "Albert Runcorn",
+  "w": [
+   "Reg Cattermole",
+   "Dirk Cresswell",
+   "Mafalda Hopkirk"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Whom does Hermione impersonate with Polyjuice to break into Gringotts?",
+  "a": "Bellatrix Lestrange",
+  "w": [
+   "Narcissa Malfoy",
+   "Dolores Umbridge",
+   "Alecto Carrow"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What does Umbridge chair at the Ministry in Deathly Hallows?",
+  "a": "The Muggle-Born Registration Commission",
+  "w": [
+   "The Committee for Disposal of Dangerous Creatures",
+   "The Wizengamot",
+   "The Department of Mysteries"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Whose spell accidentally snaps Harry's holly wand at Godric's Hollow?",
+  "a": "Hermione's",
+  "w": [
+   "Voldemort's",
+   "Bathilda Bagshot's",
+   "Ron's"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What does Harry use to repair his broken holly wand at the end of Deathly Hallows?",
+  "a": "The Elder Wand",
+  "w": [
+   "The Resurrection Stone",
+   "Phoenix tears",
+   "The Sword of Gryffindor"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the core of Draco Malfoy's wand?",
+  "a": "Unicorn hair",
+  "w": [
+   "Dragon heartstring",
+   "Phoenix feather",
+   "Veela hair"
+  ],
+  "d": 3
+ },
+ {
+  "q": "From which wandmaker did young Grindelwald steal the Elder Wand?",
+  "a": "Gregorovitch",
+  "w": [
+   "Ollivander",
+   "Arturo Cephalopos",
+   "Jimmy Kiddell"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which of these is one of Albus Dumbledore's middle names?",
+  "a": "Wulfric",
+  "w": [
+   "Ambrose",
+   "Godfrey",
+   "Marcus"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who was headmaster of Hogwarts when Tom Riddle was a student?",
+  "a": "Armando Dippet",
+  "w": [
+   "Phineas Nigellus Black",
+   "Dexter Fortescue",
+   "Albus Dumbledore"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which former headmaster's portrait can travel to a painting at Grimmauld Place?",
+  "a": "Phineas Nigellus Black",
+  "w": [
+   "Armando Dippet",
+   "Dilys Derwent",
+   "Everard"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the name of the Weasleys' elderly, clumsy family owl?",
+  "a": "Errol",
+  "w": [
+   "Hermes",
+   "Pigwidgeon",
+   "Archimedes"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of Percy Weasley's owl?",
+  "a": "Hermes",
+  "w": [
+   "Errol",
+   "Pigwidgeon",
+   "Athena"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the name of the tiny owl Sirius gives Ron?",
+  "a": "Pigwidgeon",
+  "w": [
+   "Errol",
+   "Hermes",
+   "Hedwig"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What vegetables does Luna Lovegood wear as earrings?",
+  "a": "Radishes",
+  "w": [
+   "Carrots",
+   "Beetroots",
+   "Turnips"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which invisible creatures does Luna say float into your ears and make your brain fuzzy?",
+  "a": "Wrackspurts",
+  "w": [
+   "Nargles",
+   "Crumple-Horned Snorkacks",
+   "Blibbering Humdingers"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Where was Ravenclaw's diadem hidden?",
+  "a": "In the Room of Requirement",
+  "w": [
+   "In the Chamber of Secrets",
+   "In the Ravenclaw common room",
+   "In the Forbidden Forest"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Hogsmeade pub is run by Aberforth Dumbledore?",
+  "a": "The Hog's Head",
+  "w": [
+   "The Three Broomsticks",
+   "The Leaky Cauldron",
+   "The Hanged Man"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In which Hogsmeade tea shop do Harry and Cho have their awkward Valentine's date?",
+  "a": "Madam Puddifoot's",
+  "w": [
+   "Honeydukes",
+   "The Three Broomsticks",
+   "Scrivenshaft's"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the wizarding hospital in London?",
+  "a": "St Mungo's",
+  "w": [
+   "St Brutus's",
+   "St Oswald's",
+   "St Godric's"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What attacks Arthur Weasley at the Ministry in Order of the Phoenix?",
+  "a": "Nagini",
+  "w": [
+   "A Dementor",
+   "Bellatrix Lestrange",
+   "An Inferius"
+  ],
+  "d": 2
+ },
+ {
+  "q": "How many goal hoops does each Quidditch team defend?",
+  "a": "Three",
+  "w": [
+   "One",
+   "Two",
+   "Four"
+  ],
+  "d": 2
+ },
+ {
+  "q": "How many points is a goal worth in Quidditch?",
+  "a": "10",
+  "w": [
+   "5",
+   "15",
+   "20"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who replaces Harry as Gryffindor Seeker after Umbridge bans him?",
+  "a": "Ginny Weasley",
+  "w": [
+   "Katie Bell",
+   "Ron Weasley",
+   "Dean Thomas"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who is captain of the Slytherin Quidditch team in Harry's first years?",
+  "a": "Marcus Flint",
+  "w": [
+   "Draco Malfoy",
+   "Adrian Pucey",
+   "Graham Montague"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who commentates Hogwarts Quidditch matches through most of Harry's school years?",
+  "a": "Lee Jordan",
+  "w": [
+   "Seamus Finnigan",
+   "Oliver Wood",
+   "Zacharias Smith"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which dreamy Ravenclaw gives a memorably odd Quidditch commentary in Half-Blood Prince?",
+  "a": "Luna Lovegood",
+  "w": [
+   "Cho Chang",
+   "Padma Patil",
+   "Marietta Edgecombe"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who takes over as Hogwarts headmistress after Dumbledore is ousted in Order of the Phoenix?",
+  "a": "Dolores Umbridge",
+  "w": [
+   "Minerva McGonagall",
+   "Pomona Sprout",
+   "Sybill Trelawney"
+  ],
+  "d": 2
+ },
+ {
+  "q": "How many O.W.L.s did Fred and George each pass?",
+  "a": "Three",
+  "w": [
+   "One",
+   "Five",
+   "Seven"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the first name of Neville's formidable grandmother?",
+  "a": "Augusta",
+  "w": [
+   "Alice",
+   "Agatha",
+   "Eugenia"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In the books, which football club does Dean Thomas support?",
+  "a": "West Ham",
+  "w": [
+   "Chelsea",
+   "Arsenal",
+   "Manchester United"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which private school does Dudley Dursley attend?",
+  "a": "Smeltings",
+  "w": [
+   "Stonewall High",
+   "St Brutus's",
+   "Eton"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What does Vernon Dursley's company, Grunnings, make?",
+  "a": "Drills",
+  "w": [
+   "Lawnmowers",
+   "Televisions",
+   "Cars"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of Aunt Marge's favorite bulldog?",
+  "a": "Ripper",
+  "w": [
+   "Fang",
+   "Butch",
+   "Killer"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What does Harry accidentally do to Aunt Marge in Prisoner of Azkaban?",
+  "a": "Inflates her like a balloon",
+  "w": [
+   "Turns her into a pig",
+   "Makes her hair fall out",
+   "Shrinks her to an inch tall"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which wizarding court tries Harry for underage magic in Order of the Phoenix?",
+  "a": "The Wizengamot",
+  "w": [
+   "The Ministry Tribunal",
+   "The Council of Magical Law",
+   "The Hogwarts Board of Governors"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Whose portrait guards the entrance to Gryffindor Tower?",
+  "a": "The Fat Lady",
+  "w": [
+   "Sir Cadogan",
+   "Violet",
+   "The Grey Lady"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which knight briefly guards Gryffindor Tower after Sirius slashes the Fat Lady?",
+  "a": "Sir Cadogan",
+  "w": [
+   "Sir Nicholas",
+   "Sir Patrick",
+   "Sir Bedivere"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Where is the Slytherin common room?",
+  "a": "In the dungeons beneath the lake",
+  "w": [
+   "At the top of a tower",
+   "Behind a painting of a fruit bowl",
+   "Beside the kitchens"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What must you do to enter the Ravenclaw common room?",
+  "a": "Answer a riddle",
+  "w": [
+   "Give a password",
+   "Tap a barrel in rhythm",
+   "Speak Parseltongue"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What do you tickle in a painting to enter the Hogwarts kitchens?",
+  "a": "A pear",
+  "w": [
+   "An apple",
+   "A banana",
+   "A grape"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On which floor of Hogwarts is the Room of Requirement?",
+  "a": "The seventh floor",
+  "w": [
+   "The third floor",
+   "The fifth floor",
+   "The ground floor"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In the first book, which floor's corridor is out of bounds to students?",
+  "a": "The third floor",
+  "w": [
+   "The fourth floor",
+   "The seventh floor",
+   "The second floor"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What gems fill Gryffindor's house points hourglass?",
+  "a": "Rubies",
+  "w": [
+   "Emeralds",
+   "Sapphires",
+   "Garnets"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which enormous creature lives in Hogwarts' Black Lake?",
+  "a": "A giant squid",
+  "w": [
+   "A kraken",
+   "A sea serpent",
+   "A grindylow king"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Whom does Harry have to rescue from the lake in the second task?",
+  "a": "Ron Weasley",
+  "w": [
+   "Hermione Granger",
+   "Ginny Weasley",
+   "Cho Chang"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Whom does Viktor Krum rescue from the lake in the second task?",
+  "a": "Hermione Granger",
+  "w": [
+   "Cho Chang",
+   "Gabrielle Delacour",
+   "Ron Weasley"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What dangerous creatures does Hagrid breed for class in Harry's fourth year?",
+  "a": "Blast-Ended Skrewts",
+  "w": [
+   "Flobberworms",
+   "Fire crabs",
+   "Nifflers"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which witch substitutes for Hagrid teaching Care of Magical Creatures?",
+  "a": "Professor Grubbly-Plank",
+  "w": [
+   "Professor Sinistra",
+   "Professor Vector",
+   "Professor Burbage"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On which holiday do Harry and Hermione visit Godric's Hollow in Deathly Hallows?",
+  "a": "Christmas Eve",
+  "w": [
+   "Halloween",
+   "New Year's Eve",
+   "Harry's birthday"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In which forest does a silver doe lead Harry to the Sword of Gryffindor?",
+  "a": "The Forest of Dean",
+  "w": [
+   "Sherwood Forest",
+   "The New Forest",
+   "Epping Forest"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Where does Harry find the Sword of Gryffindor after following the silver doe?",
+  "a": "At the bottom of a frozen pool",
+  "w": [
+   "Inside a hollow tree",
+   "Buried beneath snow",
+   "Hanging from a branch"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What false name does Harry give the Snatchers when captured?",
+  "a": "Vernon Dudley",
+  "w": [
+   "Stan Shunpike",
+   "Barny Weasley",
+   "Dean Thomas"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who rescues the prisoners from the cellar of Malfoy Manor?",
+  "a": "Dobby",
+  "w": [
+   "Kreacher",
+   "Winky",
+   "Griphook"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who leads the trio through a secret passage from the Hog's Head into Hogwarts?",
+  "a": "Neville Longbottom",
+  "w": [
+   "Aberforth Dumbledore",
+   "Ginny Weasley",
+   "Seamus Finnigan"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which painting hides the passage between the Hog's Head and the Room of Requirement?",
+  "a": "A portrait of Ariana Dumbledore",
+  "w": [
+   "A portrait of the Fat Lady",
+   "A portrait of Sir Cadogan",
+   "A portrait of Phineas Nigellus"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Slytherin student urges everyone to hand Harry over to Voldemort?",
+  "a": "Pansy Parkinson",
+  "w": [
+   "Millicent Bulstrode",
+   "Daphne Greengrass",
+   "Astoria Greengrass"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In the book, which Slytherin dies in the Fiendfyre he conjured?",
+  "a": "Vincent Crabbe",
+  "w": [
+   "Blaise Zabini",
+   "Theodore Nott",
+   "Marcus Flint"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What familiar place does Harry find himself in after Voldemort's curse in the forest?",
+  "a": "A version of King's Cross station",
+  "w": [
+   "The Great Hall",
+   "Godric's Hollow",
+   "The Burrow"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who carries Harry's apparently dead body out of the Forbidden Forest?",
+  "a": "Hagrid",
+  "w": [
+   "Neville",
+   "Narcissa Malfoy",
+   "Voldemort"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What job did Dolores Umbridge hold under Fudge before coming to Hogwarts?",
+  "a": "Senior Undersecretary to the Minister",
+  "w": [
+   "Head of the Auror Office",
+   "Chief Warlock",
+   "Head of Magical Games and Sports"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Hogwarts subject studies the stars and planets at midnight?",
+  "a": "Astronomy",
+  "w": [
+   "Divination",
+   "Arithmancy",
+   "Ancient Runes"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which elective subject deals with the magical properties of numbers?",
+  "a": "Arithmancy",
+  "w": [
+   "Ancient Runes",
+   "Astronomy",
+   "Muggle Studies"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which teacher's tower classroom is reached by a silver ladder through a trapdoor?",
+  "a": "Professor Trelawney's",
+  "w": [
+   "Professor Flitwick's",
+   "Professor Sinistra's",
+   "Professor Binns's"
+  ],
+  "d": 3
+ }
+]

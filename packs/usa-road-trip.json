@@ -1,0 +1,4692 @@
+[
+ {
+  "q": "What is the capital of Nevada?",
+  "a": "Carson City",
+  "w": [
+   "Las Vegas",
+   "Reno",
+   "Henderson"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which city is the capital of California?",
+  "a": "Sacramento",
+  "w": [
+   "Los Angeles",
+   "San Francisco",
+   "San Diego"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Oregon's state capital is which city?",
+  "a": "Salem",
+  "w": [
+   "Portland",
+   "Eugene",
+   "Bend"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the capital of Washington State?",
+  "a": "Olympia",
+  "w": [
+   "Seattle",
+   "Tacoma",
+   "Spokane"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Boise is the capital of which state?",
+  "a": "Idaho",
+  "w": [
+   "Montana",
+   "Oregon",
+   "Wyoming"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the capital of Montana?",
+  "a": "Helena",
+  "w": [
+   "Billings",
+   "Missoula",
+   "Bozeman"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which city is Wyoming's capital?",
+  "a": "Cheyenne",
+  "w": [
+   "Casper",
+   "Laramie",
+   "Jackson"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the capital of Utah?",
+  "a": "Salt Lake City",
+  "w": [
+   "Provo",
+   "Ogden",
+   "St. George"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Denver is the capital of which state?",
+  "a": "Colorado",
+  "w": [
+   "Wyoming",
+   "Utah",
+   "Kansas"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which city is the capital of Arizona?",
+  "a": "Phoenix",
+  "w": [
+   "Tucson",
+   "Flagstaff",
+   "Mesa"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the capital of New Mexico?",
+  "a": "Santa Fe",
+  "w": [
+   "Albuquerque",
+   "Las Cruces",
+   "Taos"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Austin is the capital of which state?",
+  "a": "Texas",
+  "w": [
+   "Oklahoma",
+   "Arkansas",
+   "New Mexico"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the capital of Kansas?",
+  "a": "Topeka",
+  "w": [
+   "Wichita",
+   "Kansas City",
+   "Lawrence"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which city is Nebraska's capital?",
+  "a": "Lincoln",
+  "w": [
+   "Omaha",
+   "Kearney",
+   "Grand Island"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the capital of South Dakota?",
+  "a": "Pierre",
+  "w": [
+   "Sioux Falls",
+   "Rapid City",
+   "Aberdeen"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Bismarck is the capital of which state?",
+  "a": "North Dakota",
+  "w": [
+   "South Dakota",
+   "Montana",
+   "Minnesota"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the capital of Minnesota?",
+  "a": "St. Paul",
+  "w": [
+   "Minneapolis",
+   "Duluth",
+   "Rochester"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which city is Iowa's capital?",
+  "a": "Des Moines",
+  "w": [
+   "Cedar Rapids",
+   "Davenport",
+   "Iowa City"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the capital of Missouri?",
+  "a": "Jefferson City",
+  "w": [
+   "St. Louis",
+   "Kansas City",
+   "Springfield"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Little Rock is the capital of which state?",
+  "a": "Arkansas",
+  "w": [
+   "Missouri",
+   "Tennessee",
+   "Oklahoma"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the capital of Louisiana?",
+  "a": "Baton Rouge",
+  "w": [
+   "New Orleans",
+   "Shreveport",
+   "Lafayette"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which city is Mississippi's capital?",
+  "a": "Jackson",
+  "w": [
+   "Biloxi",
+   "Gulfport",
+   "Tupelo"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the capital of Alabama?",
+  "a": "Montgomery",
+  "w": [
+   "Birmingham",
+   "Mobile",
+   "Huntsville"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Nashville is the capital of which state?",
+  "a": "Tennessee",
+  "w": [
+   "Kentucky",
+   "Alabama",
+   "Georgia"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the capital of Kentucky?",
+  "a": "Frankfort",
+  "w": [
+   "Louisville",
+   "Lexington",
+   "Bowling Green"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which city is the capital of Illinois?",
+  "a": "Springfield",
+  "w": [
+   "Chicago",
+   "Peoria",
+   "Rockford"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the capital of Wisconsin?",
+  "a": "Madison",
+  "w": [
+   "Milwaukee",
+   "Green Bay",
+   "Kenosha"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Lansing is the capital of which state?",
+  "a": "Michigan",
+  "w": [
+   "Wisconsin",
+   "Ohio",
+   "Indiana"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the capital of Indiana?",
+  "a": "Indianapolis",
+  "w": [
+   "Fort Wayne",
+   "South Bend",
+   "Bloomington"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which city is Ohio's capital?",
+  "a": "Columbus",
+  "w": [
+   "Cleveland",
+   "Cincinnati",
+   "Toledo"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the capital of West Virginia?",
+  "a": "Charleston",
+  "w": [
+   "Morgantown",
+   "Huntington",
+   "Wheeling"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Richmond is the capital of which state?",
+  "a": "Virginia",
+  "w": [
+   "Maryland",
+   "North Carolina",
+   "Delaware"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the capital of North Carolina?",
+  "a": "Raleigh",
+  "w": [
+   "Charlotte",
+   "Durham",
+   "Greensboro"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which city is South Carolina's capital?",
+  "a": "Columbia",
+  "w": [
+   "Charleston",
+   "Greenville",
+   "Myrtle Beach"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the capital of Georgia?",
+  "a": "Atlanta",
+  "w": [
+   "Savannah",
+   "Augusta",
+   "Macon"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Tallahassee is the capital of which state?",
+  "a": "Florida",
+  "w": [
+   "Georgia",
+   "Alabama",
+   "Louisiana"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the capital of Pennsylvania?",
+  "a": "Harrisburg",
+  "w": [
+   "Philadelphia",
+   "Pittsburgh",
+   "Scranton"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which city is New York State's capital?",
+  "a": "Albany",
+  "w": [
+   "New York City",
+   "Buffalo",
+   "Syracuse"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the capital of New Jersey?",
+  "a": "Trenton",
+  "w": [
+   "Newark",
+   "Jersey City",
+   "Princeton"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Dover is the capital of which state?",
+  "a": "Delaware",
+  "w": [
+   "New Hampshire",
+   "Maryland",
+   "Vermont"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the capital of Maryland?",
+  "a": "Annapolis",
+  "w": [
+   "Baltimore",
+   "Frederick",
+   "Rockville"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which city is Connecticut's capital?",
+  "a": "Hartford",
+  "w": [
+   "New Haven",
+   "Bridgeport",
+   "Stamford"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the capital of Rhode Island?",
+  "a": "Providence",
+  "w": [
+   "Newport",
+   "Warwick",
+   "Cranston"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Boston is the capital of which state?",
+  "a": "Massachusetts",
+  "w": [
+   "Connecticut",
+   "Rhode Island",
+   "New Hampshire"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the capital of Vermont?",
+  "a": "Montpelier",
+  "w": [
+   "Burlington",
+   "Rutland",
+   "Brattleboro"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which city is New Hampshire's capital?",
+  "a": "Concord",
+  "w": [
+   "Manchester",
+   "Nashua",
+   "Portsmouth"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the capital of Maine?",
+  "a": "Augusta",
+  "w": [
+   "Portland",
+   "Bangor",
+   "Lewiston"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Juneau is the capital of which state?",
+  "a": "Alaska",
+  "w": [
+   "Washington",
+   "Hawaii",
+   "Montana"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the capital of Hawaii?",
+  "a": "Honolulu",
+  "w": [
+   "Hilo",
+   "Kailua",
+   "Lahaina"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which state capital is named after the fourth US president?",
+  "a": "Madison",
+  "w": [
+   "Jackson",
+   "Lincoln",
+   "Jefferson City"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Nebraska's capital city is named after which president?",
+  "a": "Abraham Lincoln",
+  "w": [
+   "George Washington",
+   "Thomas Jefferson",
+   "Ulysses S. Grant"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which is the highest-elevation state capital in the US?",
+  "a": "Santa Fe",
+  "w": [
+   "Denver",
+   "Cheyenne",
+   "Salt Lake City"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Iolani Palace, the only royal palace on US soil, is in which city?",
+  "a": "Honolulu",
+  "w": [
+   "Hilo",
+   "Lahaina",
+   "Kailua-Kona"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The tallest state capitol building in the US, at 34 stories, is in which city?",
+  "a": "Baton Rouge",
+  "w": [
+   "Lincoln",
+   "Austin",
+   "Denver"
+  ],
+  "d": 3
+ },
+ {
+  "q": "A step on which state capitol is marked as being exactly one mile above sea level?",
+  "a": "Colorado",
+  "w": [
+   "Wyoming",
+   "Utah",
+   "New Mexico"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Carson City and the nearby Carson River honor which frontiersman?",
+  "a": "Kit Carson",
+  "w": [
+   "Daniel Boone",
+   "Jim Bridger",
+   "Davy Crockett"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which state is nicknamed the Golden State?",
+  "a": "California",
+  "w": [
+   "Nevada",
+   "Colorado",
+   "Oregon"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Nevada's official nickname is the ___ State.",
+  "a": "Silver",
+  "w": [
+   "Gold",
+   "Copper",
+   "Battle"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which state is known as the Beehive State?",
+  "a": "Utah",
+  "w": [
+   "Idaho",
+   "Wyoming",
+   "Nevada"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which state calls itself the Grand Canyon State?",
+  "a": "Arizona",
+  "w": [
+   "Utah",
+   "New Mexico",
+   "Colorado"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Colorado's nickname, the Centennial State, refers to it joining the Union in which year?",
+  "a": "1876",
+  "w": [
+   "1776",
+   "1866",
+   "1886"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which state is called the Land of Enchantment?",
+  "a": "New Mexico",
+  "w": [
+   "Arizona",
+   "Hawaii",
+   "Colorado"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Wyoming is nicknamed the Equality State for being first to give what right to women?",
+  "a": "The right to vote",
+  "w": [
+   "The right to own land",
+   "The right to serve on juries",
+   "The right to hold a passport"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which state is nicknamed the Gem State?",
+  "a": "Idaho",
+  "w": [
+   "Montana",
+   "Nevada",
+   "Wyoming"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which state is known as the Treasure State?",
+  "a": "Montana",
+  "w": [
+   "Nevada",
+   "Idaho",
+   "Colorado"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Oregon's nickname honors which animal?",
+  "a": "Beaver",
+  "w": [
+   "Elk",
+   "Salmon",
+   "Bear"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which state is the Evergreen State?",
+  "a": "Washington",
+  "w": [
+   "Oregon",
+   "Vermont",
+   "Maine"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which state is known as the Lone Star State?",
+  "a": "Texas",
+  "w": [
+   "Oklahoma",
+   "Arizona",
+   "Tennessee"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which state is called the Sooner State?",
+  "a": "Oklahoma",
+  "w": [
+   "Kansas",
+   "Nebraska",
+   "Arkansas"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which state is nicknamed the Sunflower State?",
+  "a": "Kansas",
+  "w": [
+   "Nebraska",
+   "Iowa",
+   "Oklahoma"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which state is the Cornhusker State?",
+  "a": "Nebraska",
+  "w": [
+   "Iowa",
+   "Kansas",
+   "Illinois"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which state is nicknamed the Hawkeye State?",
+  "a": "Iowa",
+  "w": [
+   "Indiana",
+   "Nebraska",
+   "Missouri"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which state is known as the Show-Me State?",
+  "a": "Missouri",
+  "w": [
+   "Kansas",
+   "Iowa",
+   "Illinois"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which state officially calls itself the Natural State?",
+  "a": "Arkansas",
+  "w": [
+   "Vermont",
+   "Tennessee",
+   "Oregon"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which state is nicknamed the Pelican State?",
+  "a": "Louisiana",
+  "w": [
+   "Florida",
+   "Mississippi",
+   "Alabama"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which state is known as the Magnolia State?",
+  "a": "Mississippi",
+  "w": [
+   "Louisiana",
+   "Georgia",
+   "Alabama"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which state is called the Volunteer State?",
+  "a": "Tennessee",
+  "w": [
+   "Kentucky",
+   "Virginia",
+   "Alabama"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which state is the Bluegrass State?",
+  "a": "Kentucky",
+  "w": [
+   "Tennessee",
+   "Virginia",
+   "West Virginia"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which state is nicknamed the Prairie State?",
+  "a": "Illinois",
+  "w": [
+   "Indiana",
+   "Ohio",
+   "Minnesota"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which state is the Badger State?",
+  "a": "Wisconsin",
+  "w": [
+   "Michigan",
+   "Minnesota",
+   "Iowa"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which state is known as the Wolverine State?",
+  "a": "Michigan",
+  "w": [
+   "Wisconsin",
+   "Minnesota",
+   "Ohio"
+  ],
+  "d": 1
+ },
+ {
+  "q": "People from which state are called Hoosiers?",
+  "a": "Indiana",
+  "w": [
+   "Ohio",
+   "Illinois",
+   "Kentucky"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which state is the Buckeye State?",
+  "a": "Ohio",
+  "w": [
+   "Indiana",
+   "Michigan",
+   "Pennsylvania"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which state is officially nicknamed simply the Mountain State?",
+  "a": "West Virginia",
+  "w": [
+   "Kentucky",
+   "Tennessee",
+   "Virginia"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which state is called the Old Dominion?",
+  "a": "Virginia",
+  "w": [
+   "Maryland",
+   "Delaware",
+   "North Carolina"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which state is the Tar Heel State?",
+  "a": "North Carolina",
+  "w": [
+   "South Carolina",
+   "Virginia",
+   "Georgia"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which state is nicknamed the Palmetto State?",
+  "a": "South Carolina",
+  "w": [
+   "Florida",
+   "Georgia",
+   "North Carolina"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which state is the Peach State?",
+  "a": "Georgia",
+  "w": [
+   "South Carolina",
+   "Alabama",
+   "California"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which state is the Keystone State?",
+  "a": "Pennsylvania",
+  "w": [
+   "Ohio",
+   "New York",
+   "Maryland"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which state is known as the Empire State?",
+  "a": "New York",
+  "w": [
+   "Pennsylvania",
+   "Massachusetts",
+   "New Jersey"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which state is nicknamed the Garden State?",
+  "a": "New Jersey",
+  "w": [
+   "Delaware",
+   "Connecticut",
+   "Oregon"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which state proudly calls itself the First State?",
+  "a": "Delaware",
+  "w": [
+   "Pennsylvania",
+   "Virginia",
+   "Massachusetts"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which state is nicknamed the Old Line State?",
+  "a": "Maryland",
+  "w": [
+   "Delaware",
+   "Virginia",
+   "Connecticut"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which state is known as the Constitution State?",
+  "a": "Connecticut",
+  "w": [
+   "Pennsylvania",
+   "Delaware",
+   "Massachusetts"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which tiny state is nicknamed the Ocean State?",
+  "a": "Rhode Island",
+  "w": [
+   "Delaware",
+   "Connecticut",
+   "New Jersey"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which state is the Bay State?",
+  "a": "Massachusetts",
+  "w": [
+   "Maryland",
+   "Rhode Island",
+   "Maine"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which state is the Green Mountain State?",
+  "a": "Vermont",
+  "w": [
+   "New Hampshire",
+   "Maine",
+   "West Virginia"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which state is nicknamed the Granite State?",
+  "a": "New Hampshire",
+  "w": [
+   "Vermont",
+   "Maine",
+   "Massachusetts"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which state is the Pine Tree State?",
+  "a": "Maine",
+  "w": [
+   "Oregon",
+   "Vermont",
+   "Michigan"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which state is called the Last Frontier?",
+  "a": "Alaska",
+  "w": [
+   "Montana",
+   "Wyoming",
+   "Hawaii"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which state is the Aloha State?",
+  "a": "Hawaii",
+  "w": [
+   "California",
+   "Alaska",
+   "Florida"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which state is officially the Mount Rushmore State?",
+  "a": "South Dakota",
+  "w": [
+   "North Dakota",
+   "Wyoming",
+   "Montana"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which state is nicknamed the Peace Garden State?",
+  "a": "North Dakota",
+  "w": [
+   "Minnesota",
+   "South Dakota",
+   "Montana"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which state is known as the Land of 10,000 Lakes?",
+  "a": "Minnesota",
+  "w": [
+   "Wisconsin",
+   "Michigan",
+   "Maine"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which state is nicknamed the Yellowhammer State?",
+  "a": "Alabama",
+  "w": [
+   "Mississippi",
+   "Georgia",
+   "Tennessee"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which state is often called Big Sky Country?",
+  "a": "Montana",
+  "w": [
+   "Wyoming",
+   "North Dakota",
+   "Idaho"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Nevada's motto Battle Born refers to statehood during which war?",
+  "a": "The Civil War",
+  "w": [
+   "The Mexican-American War",
+   "The War of 1812",
+   "The Spanish-American War"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Old Faithful geyser is in which national park?",
+  "a": "Yellowstone",
+  "w": [
+   "Grand Teton",
+   "Glacier",
+   "Yosemite"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Established in 1872, what was the world's first national park?",
+  "a": "Yellowstone",
+  "w": [
+   "Yosemite",
+   "Sequoia",
+   "Grand Canyon"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Half Dome and El Capitan are icons of which national park?",
+  "a": "Yosemite",
+  "w": [
+   "Zion",
+   "Kings Canyon",
+   "Sequoia"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Utah park is famous for a giant natural amphitheater full of hoodoos?",
+  "a": "Bryce Canyon",
+  "w": [
+   "Zion",
+   "Arches",
+   "Capitol Reef"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Delicate Arch, pictured on Utah license plates, is in which national park?",
+  "a": "Arches",
+  "w": [
+   "Canyonlands",
+   "Bryce Canyon",
+   "Capitol Reef"
+  ],
+  "d": 1
+ },
+ {
+  "q": "The thrilling chain-assisted hike Angels Landing is in which park?",
+  "a": "Zion",
+  "w": [
+   "Bryce Canyon",
+   "Arches",
+   "Grand Canyon"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Badwater Basin, the lowest point in North America, is in which national park?",
+  "a": "Death Valley",
+  "w": [
+   "Joshua Tree",
+   "Saguaro",
+   "Great Basin"
+  ],
+  "d": 1
+ },
+ {
+  "q": "About how far below sea level is Badwater Basin?",
+  "a": "282 feet",
+  "w": [
+   "182 feet",
+   "382 feet",
+   "482 feet"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Crater Lake National Park is in which state?",
+  "a": "Oregon",
+  "w": [
+   "Washington",
+   "Idaho",
+   "California"
+  ],
+  "d": 1
+ },
+ {
+  "q": "The deepest lake in the US sits inside a collapsed volcano in which park?",
+  "a": "Crater Lake",
+  "w": [
+   "Yellowstone",
+   "Lassen Volcanic",
+   "Glacier"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Crater Lake fills the caldera of which collapsed ancient volcano?",
+  "a": "Mount Mazama",
+  "w": [
+   "Mount Hood",
+   "Mount Shasta",
+   "Mount St. Helens"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Mount Rainier National Park is in which state?",
+  "a": "Washington",
+  "w": [
+   "Oregon",
+   "Idaho",
+   "Montana"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Glacier National Park is in which state?",
+  "a": "Montana",
+  "w": [
+   "Wyoming",
+   "Idaho",
+   "Washington"
+  ],
+  "d": 1
+ },
+ {
+  "q": "The Going-to-the-Sun Road crosses which national park?",
+  "a": "Glacier",
+  "w": [
+   "Rocky Mountain",
+   "Yellowstone",
+   "Grand Teton"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Trail Ridge Road, which tops out above 12,000 feet, crosses which park?",
+  "a": "Rocky Mountain",
+  "w": [
+   "Glacier",
+   "Yellowstone",
+   "Great Sand Dunes"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The tallest sand dunes in North America are in which park?",
+  "a": "Great Sand Dunes",
+  "w": [
+   "White Sands",
+   "Death Valley",
+   "Joshua Tree"
+  ],
+  "d": 2
+ },
+ {
+  "q": "White Sands National Park is in which state?",
+  "a": "New Mexico",
+  "w": [
+   "Arizona",
+   "Utah",
+   "Nevada"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The brilliant dunes of White Sands are made mostly of which mineral?",
+  "a": "Gypsum",
+  "w": [
+   "Quartz",
+   "Calcite",
+   "Halite"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Carlsbad Caverns National Park is in which state?",
+  "a": "New Mexico",
+  "w": [
+   "Texas",
+   "Arizona",
+   "Oklahoma"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The ancestral Puebloan cliff dwellings of Mesa Verde are in which state?",
+  "a": "Colorado",
+  "w": [
+   "Arizona",
+   "New Mexico",
+   "Utah"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Petrified Forest National Park is in which state?",
+  "a": "Arizona",
+  "w": [
+   "New Mexico",
+   "Utah",
+   "Nevada"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Saguaro National Park flanks which Arizona city?",
+  "a": "Tucson",
+  "w": [
+   "Phoenix",
+   "Yuma",
+   "Flagstaff"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Joshua Tree National Park is in which state?",
+  "a": "California",
+  "w": [
+   "Arizona",
+   "Nevada",
+   "Utah"
+  ],
+  "d": 1
+ },
+ {
+  "q": "The General Sherman Tree, the largest tree on Earth by volume, is in which park?",
+  "a": "Sequoia",
+  "w": [
+   "Redwood",
+   "Kings Canyon",
+   "Yosemite"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Hyperion, the tallest known living tree, grows in which park?",
+  "a": "Redwood",
+  "w": [
+   "Sequoia",
+   "Yosemite",
+   "Olympic"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Ancient bristlecone pines and Lehman Caves are highlights of which national park?",
+  "a": "Great Basin",
+  "w": [
+   "Bryce Canyon",
+   "Capitol Reef",
+   "Zion"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Great Basin National Park is in which state?",
+  "a": "Nevada",
+  "w": [
+   "Utah",
+   "Idaho",
+   "Oregon"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Grand Teton National Park is in which state?",
+  "a": "Wyoming",
+  "w": [
+   "Montana",
+   "Idaho",
+   "Colorado"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Besides Wyoming, Yellowstone reaches into Montana and which other state?",
+  "a": "Idaho",
+  "w": [
+   "Colorado",
+   "Utah",
+   "South Dakota"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The rainbow-colored Grand Prismatic Spring is in which park?",
+  "a": "Yellowstone",
+  "w": [
+   "Grand Teton",
+   "Lassen Volcanic",
+   "Glacier"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the world's longest known cave system?",
+  "a": "Mammoth Cave",
+  "w": [
+   "Carlsbad Caverns",
+   "Wind Cave",
+   "Jewel Cave"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Mammoth Cave National Park is in which state?",
+  "a": "Kentucky",
+  "w": [
+   "Tennessee",
+   "Missouri",
+   "West Virginia"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Wind Cave National Park is in which state?",
+  "a": "South Dakota",
+  "w": [
+   "Wyoming",
+   "Montana",
+   "Nebraska"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Badlands National Park is in which state?",
+  "a": "South Dakota",
+  "w": [
+   "North Dakota",
+   "Nebraska",
+   "Wyoming"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Theodore Roosevelt National Park is in which state?",
+  "a": "North Dakota",
+  "w": [
+   "South Dakota",
+   "Montana",
+   "Wyoming"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Everglades National Park is in which state?",
+  "a": "Florida",
+  "w": [
+   "Louisiana",
+   "Georgia",
+   "Mississippi"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Great Smoky Mountains National Park straddles North Carolina and which state?",
+  "a": "Tennessee",
+  "w": [
+   "Virginia",
+   "Kentucky",
+   "Georgia"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Acadia National Park is in which state?",
+  "a": "Maine",
+  "w": [
+   "Vermont",
+   "New Hampshire",
+   "Massachusetts"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Cadillac Mountain, a famous sunrise spot, is in which national park?",
+  "a": "Acadia",
+  "w": [
+   "Shenandoah",
+   "Great Smoky Mountains",
+   "White Sands"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Skyline Drive runs the length of which national park?",
+  "a": "Shenandoah",
+  "w": [
+   "Great Smoky Mountains",
+   "Acadia",
+   "Mammoth Cave"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Hot Springs National Park is in which state?",
+  "a": "Arkansas",
+  "w": [
+   "Arizona",
+   "Colorado",
+   "Nevada"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Gateway Arch National Park is in which city?",
+  "a": "St. Louis",
+  "w": [
+   "Kansas City",
+   "Chicago",
+   "Omaha"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Denali, the tallest peak in North America, is in which state?",
+  "a": "Alaska",
+  "w": [
+   "Washington",
+   "Colorado",
+   "California"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Haleakala National Park is on which Hawaiian island?",
+  "a": "Maui",
+  "w": [
+   "Hawaii (Big Island)",
+   "Oahu",
+   "Kauai"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Hawaii Volcanoes National Park is home to which very active volcano?",
+  "a": "Kilauea",
+  "w": [
+   "Mauna Kea",
+   "Haleakala",
+   "Diamond Head"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Zion National Park is in which state?",
+  "a": "Utah",
+  "w": [
+   "Arizona",
+   "Nevada",
+   "Colorado"
+  ],
+  "d": 1
+ },
+ {
+  "q": "How many national parks are in Utah, the famous Mighty 5?",
+  "a": "5",
+  "w": [
+   "3",
+   "4",
+   "6"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which of these is NOT one of Utah's Mighty 5 national parks?",
+  "a": "Great Basin",
+  "w": [
+   "Arches",
+   "Capitol Reef",
+   "Canyonlands"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The Island in the Sky district belongs to which national park?",
+  "a": "Canyonlands",
+  "w": [
+   "Arches",
+   "Capitol Reef",
+   "Grand Canyon"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The Waterpocket Fold, a 100-mile wrinkle in the earth, is the heart of which park?",
+  "a": "Capitol Reef",
+  "w": [
+   "Canyonlands",
+   "Bryce Canyon",
+   "Arches"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which river carved the Grand Canyon?",
+  "a": "Colorado",
+  "w": [
+   "Green",
+   "Gila",
+   "Rio Grande"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Grand Canyon rim is higher and closes to cars in winter?",
+  "a": "North Rim",
+  "w": [
+   "South Rim",
+   "East Rim",
+   "West Rim"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Black Canyon of the Gunnison National Park is in which state?",
+  "a": "Colorado",
+  "w": [
+   "Utah",
+   "Wyoming",
+   "Montana"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The Hoh Rain Forest is part of which national park?",
+  "a": "Olympic",
+  "w": [
+   "North Cascades",
+   "Mount Rainier",
+   "Redwood"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Lassen Volcanic National Park is in which state?",
+  "a": "California",
+  "w": [
+   "Oregon",
+   "Washington",
+   "Idaho"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the tallest waterfall in Yosemite?",
+  "a": "Yosemite Falls",
+  "w": [
+   "Bridalveil Fall",
+   "Vernal Fall",
+   "Nevada Fall"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Big Bend National Park is named for a curve in which river?",
+  "a": "Rio Grande",
+  "w": [
+   "Pecos",
+   "Colorado",
+   "Red"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Guadalupe Peak, the highest point in Texas, is in which national park?",
+  "a": "Guadalupe Mountains",
+  "w": [
+   "Big Bend",
+   "Carlsbad Caverns",
+   "White Sands"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Congaree National Park, with its old-growth floodplain forest, is in which state?",
+  "a": "South Carolina",
+  "w": [
+   "North Carolina",
+   "Georgia",
+   "Alabama"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Isle Royale National Park is an island in which Great Lake?",
+  "a": "Superior",
+  "w": [
+   "Michigan",
+   "Huron",
+   "Erie"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Voyageurs National Park, a water-based park on the Canadian border, is in which state?",
+  "a": "Minnesota",
+  "w": [
+   "Wisconsin",
+   "Michigan",
+   "Maine"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Cuyahoga Valley National Park is in which state?",
+  "a": "Ohio",
+  "w": [
+   "Pennsylvania",
+   "Indiana",
+   "Michigan"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Fort Jefferson is the centerpiece of which remote Florida park?",
+  "a": "Dry Tortugas",
+  "w": [
+   "Everglades",
+   "Biscayne",
+   "Big Cypress"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In what year was the National Park Service created?",
+  "a": "1916",
+  "w": [
+   "1872",
+   "1906",
+   "1933"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which president signed the law creating Yellowstone National Park?",
+  "a": "Ulysses S. Grant",
+  "w": [
+   "Abraham Lincoln",
+   "Rutherford B. Hayes",
+   "Theodore Roosevelt"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Zion was first protected in 1909 under what Paiute-derived name?",
+  "a": "Mukuntuweap",
+  "w": [
+   "Kolob",
+   "Shivwits",
+   "Kaibab"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Mount St. Helens' famous eruption happened in what year?",
+  "a": "1980",
+  "w": [
+   "1970",
+   "1985",
+   "1991"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Monument Valley straddles the border of Utah and which state?",
+  "a": "Arizona",
+  "w": [
+   "Colorado",
+   "New Mexico",
+   "Nevada"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Antelope Canyon and Horseshoe Bend are near which Arizona town?",
+  "a": "Page",
+  "w": [
+   "Kingman",
+   "Sedona",
+   "Winslow"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Lake Powell was created by which dam?",
+  "a": "Glen Canyon Dam",
+  "w": [
+   "Hoover Dam",
+   "Davis Dam",
+   "Parker Dam"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Lake Mead was created by which dam?",
+  "a": "Hoover Dam",
+  "w": [
+   "Glen Canyon Dam",
+   "Grand Coulee Dam",
+   "Davis Dam"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Hoover Dam sits on the border of Nevada and which state?",
+  "a": "Arizona",
+  "w": [
+   "California",
+   "Utah",
+   "New Mexico"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Before taking its current name, Hoover Dam was officially known by what name?",
+  "a": "Boulder Dam",
+  "w": [
+   "Black Canyon Dam",
+   "Colorado Dam",
+   "Mead Dam"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The bridge carrying US 93 past Hoover Dam honors Mike O'Callaghan and which NFL player turned soldier?",
+  "a": "Pat Tillman",
+  "w": [
+   "Walter Payton",
+   "Rocky Bleier",
+   "Roger Staubach"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which state is NOT part of the Four Corners?",
+  "a": "Nevada",
+  "w": [
+   "Utah",
+   "Arizona",
+   "Colorado"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Craters of the Moon National Monument, a vast lava landscape, is in which state?",
+  "a": "Idaho",
+  "w": [
+   "Oregon",
+   "Nevada",
+   "Wyoming"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which waterfall in Twin Falls, Idaho is nicknamed the Niagara of the West?",
+  "a": "Shoshone Falls",
+  "w": [
+   "Multnomah Falls",
+   "Snoqualmie Falls",
+   "Yellowstone Falls"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Multnomah Falls, one of the tallest in the US, is in which river gorge?",
+  "a": "Columbia River Gorge",
+  "w": [
+   "Snake River Canyon",
+   "Hells Canyon",
+   "Rogue River Gorge"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Bryce Canyon is named after Ebenezer Bryce, who had what occupation?",
+  "a": "Mormon pioneer and rancher",
+  "w": [
+   "Army surveyor",
+   "Railroad engineer",
+   "Gold prospector"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which town is the gateway to Arches National Park?",
+  "a": "Moab",
+  "w": [
+   "Kanab",
+   "Springdale",
+   "Torrey"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Springdale, Utah sits at the entrance to which park?",
+  "a": "Zion",
+  "w": [
+   "Bryce Canyon",
+   "Capitol Reef",
+   "Arches"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which president is NOT carved on Mount Rushmore?",
+  "a": "Franklin D. Roosevelt",
+  "w": [
+   "Theodore Roosevelt",
+   "Thomas Jefferson",
+   "Abraham Lincoln"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who was the lead sculptor of Mount Rushmore?",
+  "a": "Gutzon Borglum",
+  "w": [
+   "Korczak Ziolkowski",
+   "Daniel Chester French",
+   "Augustus Saint-Gaudens"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Carving on Mount Rushmore ended in which year?",
+  "a": "1941",
+  "w": [
+   "1927",
+   "1935",
+   "1950"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The Crazy Horse Memorial is being carved in which state?",
+  "a": "South Dakota",
+  "w": [
+   "Wyoming",
+   "Montana",
+   "Nebraska"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What was proclaimed America's first national monument in 1906?",
+  "a": "Devils Tower",
+  "w": [
+   "Muir Woods",
+   "Statue of Liberty",
+   "Grand Canyon"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Devils Tower in Wyoming played a key role in which Steven Spielberg film?",
+  "a": "Close Encounters of the Third Kind",
+  "w": [
+   "E.T. the Extra-Terrestrial",
+   "Jaws",
+   "Raiders of the Lost Ark"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the official name of the Golden Gate Bridge's paint color?",
+  "a": "International Orange",
+  "w": [
+   "Golden Red",
+   "Bay Bridge Rust",
+   "California Coral"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The Golden Gate Bridge opened in which year?",
+  "a": "1937",
+  "w": [
+   "1927",
+   "1945",
+   "1952"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Seattle's Space Needle was built for a World's Fair in which year?",
+  "a": "1962",
+  "w": [
+   "1958",
+   "1964",
+   "1970"
+  ],
+  "d": 3
+ },
+ {
+  "q": "How tall is St. Louis's Gateway Arch?",
+  "a": "630 feet",
+  "w": [
+   "555 feet",
+   "700 feet",
+   "480 feet"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The famous Welcome to Fabulous Las Vegas sign was designed by whom?",
+  "a": "Betty Willis",
+  "w": [
+   "Bugsy Siegel",
+   "Howard Hughes",
+   "Wayne Newton"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Cadillac Ranch, with cars buried nose-down in a field, is near which city?",
+  "a": "Amarillo, Texas",
+  "w": [
+   "Albuquerque, New Mexico",
+   "Tulsa, Oklahoma",
+   "Lubbock, Texas"
+  ],
+  "d": 2
+ },
+ {
+  "q": "How many Cadillacs are planted at Cadillac Ranch?",
+  "a": "10",
+  "w": [
+   "6",
+   "12",
+   "20"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Carhenge, a replica of Stonehenge made of old cars, is in which state?",
+  "a": "Nebraska",
+  "w": [
+   "Kansas",
+   "South Dakota",
+   "Wyoming"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Wall Drug in South Dakota famously lured travelers with signs offering free what?",
+  "a": "Ice water",
+  "w": [
+   "Coffee",
+   "Donuts",
+   "Road maps"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The Corn Palace, decorated with murals made of corn, is in which South Dakota city?",
+  "a": "Mitchell",
+  "w": [
+   "Sioux Falls",
+   "Pierre",
+   "Rapid City"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Arizona Route 66 town has a park honoring the Eagles song Take It Easy?",
+  "a": "Winslow",
+  "w": [
+   "Holbrook",
+   "Kingman",
+   "Williams"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Meteor Crater, one of the best-preserved impact craters on Earth, is in which state?",
+  "a": "Arizona",
+  "w": [
+   "Nevada",
+   "New Mexico",
+   "Utah"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The Blue Whale of Catoosa, a Route 66 swimming-hole icon, is in which state?",
+  "a": "Oklahoma",
+  "w": [
+   "Missouri",
+   "Texas",
+   "Kansas"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The Hollywood sign originally spelled out what word?",
+  "a": "Hollywoodland",
+  "w": [
+   "Hollywood Hills",
+   "Hollywoodville",
+   "Hollywood Studios"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Alcatraz Island sits in which body of water?",
+  "a": "San Francisco Bay",
+  "w": [
+   "Puget Sound",
+   "Monterey Bay",
+   "San Diego Bay"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Hearst Castle overlooks the Pacific in which California town?",
+  "a": "San Simeon",
+  "w": [
+   "Carmel",
+   "Big Sur",
+   "Santa Barbara"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The sprawling, oddly built Winchester Mystery House is in which city?",
+  "a": "San Jose",
+  "w": [
+   "Sacramento",
+   "Los Angeles",
+   "San Diego"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In 1869 the transcontinental railroad was completed at Promontory Summit in which state?",
+  "a": "Utah",
+  "w": [
+   "Nevada",
+   "Wyoming",
+   "Nebraska"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The Pony Express ran from St. Joseph, Missouri, to which California city?",
+  "a": "Sacramento",
+  "w": [
+   "San Francisco",
+   "Los Angeles",
+   "San Diego"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The Bonneville Salt Flats, famous for land speed records, are in which state?",
+  "a": "Utah",
+  "w": [
+   "Nevada",
+   "California",
+   "Idaho"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Lake Tahoe straddles California and which state?",
+  "a": "Nevada",
+  "w": [
+   "Oregon",
+   "Arizona",
+   "Idaho"
+  ],
+  "d": 1
+ },
+ {
+  "q": "The ill-fated Donner Party gave its name to a mountain pass in which range?",
+  "a": "Sierra Nevada",
+  "w": [
+   "Rocky Mountains",
+   "Cascades",
+   "Wasatch"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The Mackinac Bridge connects the two peninsulas of which state?",
+  "a": "Michigan",
+  "w": [
+   "Wisconsin",
+   "Minnesota",
+   "Ohio"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The Alamo is in which city?",
+  "a": "San Antonio",
+  "w": [
+   "Austin",
+   "Houston",
+   "El Paso"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Elvis Presley's Graceland mansion is in which city?",
+  "a": "Memphis",
+  "w": [
+   "Nashville",
+   "Tupelo",
+   "Jackson"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Biltmore, the largest privately owned house in the US, is near which city?",
+  "a": "Asheville, North Carolina",
+  "w": [
+   "Charleston, South Carolina",
+   "Richmond, Virginia",
+   "Knoxville, Tennessee"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The Mall of America is in which Minnesota city?",
+  "a": "Bloomington",
+  "w": [
+   "Minneapolis",
+   "St. Paul",
+   "Rochester"
+  ],
+  "d": 2
+ },
+ {
+  "q": "US Route 50 across Nevada earned which famous nickname?",
+  "a": "The Loneliest Road in America",
+  "w": [
+   "The Highway to Nowhere",
+   "The Silver Trail",
+   "The Long Lonesome Highway"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Nevada State Route 375 is officially nicknamed what?",
+  "a": "Extraterrestrial Highway",
+  "w": [
+   "Alien Alley",
+   "Cosmic Byway",
+   "UFO Road"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The Extraterrestrial Highway passes near which secretive military site?",
+  "a": "Area 51",
+  "w": [
+   "Nellis Air Force Base",
+   "Edwards Air Force Base",
+   "Hill Air Force Base"
+  ],
+  "d": 1
+ },
+ {
+  "q": "The alien-themed Little A'Le'Inn diner is in which tiny Nevada town?",
+  "a": "Rachel",
+  "w": [
+   "Tonopah",
+   "Beatty",
+   "Ely"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The famously creepy Clown Motel is in which Nevada town?",
+  "a": "Tonopah",
+  "w": [
+   "Winnemucca",
+   "Elko",
+   "Pahrump"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Bodie, one of the best-preserved Gold Rush ghost towns, is in which state?",
+  "a": "California",
+  "w": [
+   "Nevada",
+   "Arizona",
+   "Colorado"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Calico Ghost Town is near which California desert city?",
+  "a": "Barstow",
+  "w": [
+   "Palm Springs",
+   "Bakersfield",
+   "Needles"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The world's tallest thermometer, about 134 feet high, is in which desert town?",
+  "a": "Baker, California",
+  "w": [
+   "Barstow, California",
+   "Beatty, Nevada",
+   "Quartzsite, Arizona"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In which Route 66 town do wild burros wander the main street begging for snacks?",
+  "a": "Oatman, Arizona",
+  "w": [
+   "Seligman, Arizona",
+   "Tucumcari, New Mexico",
+   "Amboy, California"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The original London Bridge was rebuilt in which Arizona city?",
+  "a": "Lake Havasu City",
+  "w": [
+   "Bullhead City",
+   "Yuma",
+   "Prescott"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Biosphere 2, a giant sealed ecology experiment, is near which Arizona city?",
+  "a": "Tucson",
+  "w": [
+   "Phoenix",
+   "Flagstaff",
+   "Yuma"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The famous airplane boneyard at Davis-Monthan Air Force Base is in which city?",
+  "a": "Tucson",
+  "w": [
+   "Phoenix",
+   "Las Vegas",
+   "Albuquerque"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which downtown Las Vegas street is covered by a giant LED canopy?",
+  "a": "Fremont Street",
+  "w": [
+   "Las Vegas Boulevard",
+   "Flamingo Road",
+   "Tropicana Avenue"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Most of the Las Vegas Strip lies in which unincorporated town rather than the city of Las Vegas?",
+  "a": "Paradise",
+  "w": [
+   "Henderson",
+   "Summerlin",
+   "Spring Valley"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Nevada city calls itself The Biggest Little City in the World?",
+  "a": "Reno",
+  "w": [
+   "Elko",
+   "Carson City",
+   "Sparks"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Arizona town is famous for red rock formations and energy vortexes?",
+  "a": "Sedona",
+  "w": [
+   "Prescott",
+   "Jerome",
+   "Page"
+  ],
+  "d": 1
+ },
+ {
+  "q": "The town square of Jackson, Wyoming is famous for arches made of what?",
+  "a": "Elk antlers",
+  "w": [
+   "Bison horns",
+   "Petrified wood",
+   "Deer bones"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Cody, Wyoming is named after which Wild West showman?",
+  "a": "Buffalo Bill",
+  "w": [
+   "Wild Bill Hickok",
+   "Wyatt Earp",
+   "Kit Carson"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Wild Bill Hickok was shot holding the dead man's hand in which town?",
+  "a": "Deadwood",
+  "w": [
+   "Tombstone",
+   "Dodge City",
+   "Abilene"
+  ],
+  "d": 2
+ },
+ {
+  "q": "A huge annual motorcycle rally is held each August in which South Dakota town?",
+  "a": "Sturgis",
+  "w": [
+   "Spearfish",
+   "Custer",
+   "Keystone"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The Gunfight at the O.K. Corral took place in which town?",
+  "a": "Tombstone",
+  "w": [
+   "Dodge City",
+   "Deadwood",
+   "Bisbee"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which New Mexico city is famous for an alleged 1947 UFO crash?",
+  "a": "Roswell",
+  "w": [
+   "Las Cruces",
+   "Alamogordo",
+   "Carlsbad"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which city hosts the world-famous International Balloon Fiesta each October?",
+  "a": "Albuquerque",
+  "w": [
+   "Santa Fe",
+   "Phoenix",
+   "Colorado Springs"
+  ],
+  "d": 1
+ },
+ {
+  "q": "The view from which Colorado summit inspired the poem behind America the Beautiful?",
+  "a": "Pikes Peak",
+  "w": [
+   "Longs Peak",
+   "Mount Evans",
+   "Mount Elbert"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who wrote the poem that became America the Beautiful?",
+  "a": "Katharine Lee Bates",
+  "w": [
+   "Emily Dickinson",
+   "Julia Ward Howe",
+   "Francis Scott Key"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Red Rocks Amphitheatre is near which city?",
+  "a": "Denver",
+  "w": [
+   "Colorado Springs",
+   "Boulder",
+   "Salt Lake City"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Colorado hotel inspired Stephen King's The Shining?",
+  "a": "The Stanley Hotel",
+  "w": [
+   "The Broadmoor",
+   "The Brown Palace",
+   "Hotel Jerome"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Boise State's football stadium is famous for its field of what color?",
+  "a": "Blue",
+  "w": [
+   "Orange",
+   "Red",
+   "Black"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Portland, Oregon is nicknamed the City of what?",
+  "a": "Roses",
+  "w": [
+   "Bridges",
+   "Pines",
+   "Rain"
+  ],
+  "d": 2
+ },
+ {
+  "q": "At Seattle's Pike Place Market, workers famously throw what?",
+  "a": "Fish",
+  "w": [
+   "Apples",
+   "Flowers",
+   "Crabs"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Washington town is designed to look like a Bavarian village?",
+  "a": "Leavenworth",
+  "w": [
+   "Winthrop",
+   "Poulsbo",
+   "Wenatchee"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The Berkeley Pit, a giant flooded copper mine, is in which Montana city?",
+  "a": "Butte",
+  "w": [
+   "Helena",
+   "Billings",
+   "Anaconda"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Custer's Last Stand took place at Little Bighorn in which state?",
+  "a": "Montana",
+  "w": [
+   "Wyoming",
+   "South Dakota",
+   "Nebraska"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The California Gold Rush began with a discovery at which mill in 1848?",
+  "a": "Sutter's Mill",
+  "w": [
+   "Fremont's Mill",
+   "Donner Mill",
+   "Comstock Mill"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Gold Rush miners who arrived in California were nicknamed for which year?",
+  "a": "1849",
+  "w": [
+   "1848",
+   "1850",
+   "1859"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Mormon pioneers led by Brigham Young arrived in the Salt Lake Valley in what year?",
+  "a": "1847",
+  "w": [
+   "1830",
+   "1857",
+   "1869"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Disneyland opened in Anaheim in which year?",
+  "a": "1955",
+  "w": [
+   "1950",
+   "1962",
+   "1971"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The graceful Bixby Creek Bridge is a landmark on which stretch of coast?",
+  "a": "Big Sur",
+  "w": [
+   "Malibu",
+   "Mendocino",
+   "Laguna Beach"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The famous 17-Mile Drive winds through which California community?",
+  "a": "Pebble Beach",
+  "w": [
+   "Malibu",
+   "Santa Cruz",
+   "La Jolla"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the largest Native American reservation in the US by area?",
+  "a": "Navajo Nation",
+  "w": [
+   "Hopi Reservation",
+   "Wind River Reservation",
+   "Pine Ridge Reservation"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In WWII, Navajo Marines used their language for what purpose?",
+  "a": "Unbreakable radio codes",
+  "w": [
+   "Mapping enemy islands",
+   "Translating propaganda",
+   "Training pilots"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Las Vegas was founded in 1905 with a land auction tied to what?",
+  "a": "A railroad",
+  "w": [
+   "A silver strike",
+   "A dam project",
+   "An Army fort"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Arizona metro area is nicknamed the Valley of the Sun?",
+  "a": "Phoenix",
+  "w": [
+   "Tucson",
+   "Yuma",
+   "Flagstaff"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Historic Route 66 began in which city?",
+  "a": "Chicago",
+  "w": [
+   "St. Louis",
+   "Detroit",
+   "Indianapolis"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Route 66 ended at the Pacific in which California city?",
+  "a": "Santa Monica",
+  "w": [
+   "San Diego",
+   "San Francisco",
+   "Long Beach"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which novel gave Route 66 its nickname, the Mother Road?",
+  "a": "The Grapes of Wrath",
+  "w": [
+   "On the Road",
+   "East of Eden",
+   "Travels with Charley"
+  ],
+  "d": 2
+ },
+ {
+  "q": "How many states did the original Route 66 pass through?",
+  "a": "8",
+  "w": [
+   "6",
+   "7",
+   "10"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which state has the shortest stretch of Route 66, only about 13 miles?",
+  "a": "Kansas",
+  "w": [
+   "Texas",
+   "Missouri",
+   "Illinois"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Route 66 was commissioned as a US highway in which year?",
+  "a": "1926",
+  "w": [
+   "1916",
+   "1936",
+   "1946"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Route 66 was officially removed from the US highway system in which year?",
+  "a": "1985",
+  "w": [
+   "1965",
+   "1975",
+   "1995"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Arizona town was the last Route 66 community bypassed by an interstate, in 1984?",
+  "a": "Williams",
+  "w": [
+   "Flagstaff",
+   "Kingman",
+   "Holbrook"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Pixar film's town of Radiator Springs celebrates Route 66?",
+  "a": "Cars",
+  "w": [
+   "Up",
+   "Toy Story 2",
+   "WALL-E"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which president signed the 1956 act that created the Interstate Highway System?",
+  "a": "Dwight D. Eisenhower",
+  "w": [
+   "Harry S. Truman",
+   "Franklin D. Roosevelt",
+   "John F. Kennedy"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Odd-numbered interstates generally run in which direction?",
+  "a": "North-south",
+  "w": [
+   "East-west",
+   "Diagonally",
+   "In loops around cities"
+  ],
+  "d": 2
+ },
+ {
+  "q": "A three-digit interstate starting with an even digit, like I-215, is usually what?",
+  "a": "A loop or bypass",
+  "w": [
+   "A spur into a city",
+   "A toll road",
+   "A truck-only route"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the southernmost coast-to-coast interstate?",
+  "a": "I-10",
+  "w": [
+   "I-8",
+   "I-20",
+   "I-40"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the longest interstate highway in the US?",
+  "a": "I-90",
+  "w": [
+   "I-80",
+   "I-40",
+   "I-10"
+  ],
+  "d": 2
+ },
+ {
+  "q": "I-80 starts in San Francisco and ends near New York City in which state?",
+  "a": "New Jersey",
+  "w": [
+   "New York",
+   "Connecticut",
+   "Pennsylvania"
+  ],
+  "d": 3
+ },
+ {
+  "q": "I-90 begins at its western end in which city?",
+  "a": "Seattle",
+  "w": [
+   "Portland",
+   "Spokane",
+   "Boise"
+  ],
+  "d": 2
+ },
+ {
+  "q": "I-10 runs from Santa Monica to which Florida city?",
+  "a": "Jacksonville",
+  "w": [
+   "Miami",
+   "Tampa",
+   "Pensacola"
+  ],
+  "d": 2
+ },
+ {
+  "q": "I-15 runs from San Diego to the Canadian border in which state?",
+  "a": "Montana",
+  "w": [
+   "Idaho",
+   "Washington",
+   "North Dakota"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which interstate directly links Las Vegas and Salt Lake City?",
+  "a": "I-15",
+  "w": [
+   "I-80",
+   "I-70",
+   "I-25"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which interstate runs along the West Coast from Mexico to Canada?",
+  "a": "I-5",
+  "w": [
+   "I-15",
+   "I-405",
+   "I-10"
+  ],
+  "d": 1
+ },
+ {
+  "q": "I-70 has its western end where it meets I-15 at which spot in Utah?",
+  "a": "Cove Fort",
+  "w": [
+   "Green River",
+   "Salina",
+   "Richfield"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The highest point on the entire Interstate system is at which Colorado tunnel?",
+  "a": "Eisenhower Tunnel",
+  "w": [
+   "Moffat Tunnel",
+   "Hanging Lake Tunnel",
+   "Glenwood Tunnel"
+  ],
+  "d": 3
+ },
+ {
+  "q": "California's Pacific Coast Highway is mostly which state route?",
+  "a": "Route 1",
+  "w": [
+   "Route 101",
+   "Route 66",
+   "Route 99"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Interstates in Hawaii are labeled with what letter prefix?",
+  "a": "H",
+  "w": [
+   "I",
+   "HI",
+   "A"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The Lincoln Highway, America's first coast-to-coast road for cars, ran from New York City to where?",
+  "a": "San Francisco",
+  "w": [
+   "Los Angeles",
+   "Seattle",
+   "Sacramento"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The Blue Ridge Parkway links Shenandoah with which national park?",
+  "a": "Great Smoky Mountains",
+  "w": [
+   "Mammoth Cave",
+   "Acadia",
+   "Hot Springs"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Colorado's Million Dollar Highway runs between Silverton and which town?",
+  "a": "Ouray",
+  "w": [
+   "Durango",
+   "Telluride",
+   "Aspen"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The Tail of the Dragon, with 318 curves in 11 miles, sits on the border of Tennessee and which state?",
+  "a": "North Carolina",
+  "w": [
+   "Virginia",
+   "Georgia",
+   "Kentucky"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The Overseas Highway leads to which Florida city?",
+  "a": "Key West",
+  "w": [
+   "Miami",
+   "Naples",
+   "Fort Myers"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The Chesapeake Bay Bridge-Tunnel is in which state?",
+  "a": "Virginia",
+  "w": [
+   "Maryland",
+   "Delaware",
+   "North Carolina"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Route 66's quirky Snow Cap Drive-In is in which Arizona town?",
+  "a": "Seligman",
+  "w": [
+   "Kingman",
+   "Winslow",
+   "Holbrook"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Lou Mitchell's, a classic Route 66 breakfast stop, is near the road's start in which city?",
+  "a": "Chicago",
+  "w": [
+   "St. Louis",
+   "Tulsa",
+   "Springfield"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Pop's, a Route 66 stop with a giant glowing soda bottle, is in which state?",
+  "a": "Oklahoma",
+  "w": [
+   "Texas",
+   "Missouri",
+   "New Mexico"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Ted Drewes, a beloved Route 66 frozen custard stand, is in which city?",
+  "a": "St. Louis",
+  "w": [
+   "Joplin",
+   "Tulsa",
+   "Amarillo"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The Gemini Giant, a fiberglass astronaut on Route 66, stands in which state?",
+  "a": "Illinois",
+  "w": [
+   "Missouri",
+   "Oklahoma",
+   "Arizona"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The Cozy Dog Drive-In, which claims the corn dog on a stick, is in which city?",
+  "a": "Springfield, Illinois",
+  "w": [
+   "Springfield, Missouri",
+   "Joplin, Missouri",
+   "Tulsa, Oklahoma"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The MidPoint Cafe marks the halfway point of Route 66 in which state?",
+  "a": "Texas",
+  "w": [
+   "Oklahoma",
+   "New Mexico",
+   "Missouri"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Roy's Motel and Cafe, with its iconic sign, is in which Mojave Desert ghost town?",
+  "a": "Amboy",
+  "w": [
+   "Ludlow",
+   "Essex",
+   "Goffs"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Abraham Lincoln was born in which state?",
+  "a": "Kentucky",
+  "w": [
+   "Illinois",
+   "Indiana",
+   "Ohio"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which state is called the Land of Lincoln?",
+  "a": "Illinois",
+  "w": [
+   "Kentucky",
+   "Indiana",
+   "Nebraska"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which state has been the birthplace of the most US presidents?",
+  "a": "Virginia",
+  "w": [
+   "Ohio",
+   "New York",
+   "Massachusetts"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Barack Obama was born in which state?",
+  "a": "Hawaii",
+  "w": [
+   "Illinois",
+   "Kansas",
+   "California"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Eisenhower's presidential library and boyhood home are in Abilene, in which state?",
+  "a": "Kansas",
+  "w": [
+   "Texas",
+   "Nebraska",
+   "Oklahoma"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Harry Truman's hometown of Independence is in which state?",
+  "a": "Missouri",
+  "w": [
+   "Kansas",
+   "Illinois",
+   "Iowa"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Ronald Reagan was born in which state?",
+  "a": "Illinois",
+  "w": [
+   "California",
+   "Iowa",
+   "Ohio"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Richard Nixon was born in Yorba Linda in which state?",
+  "a": "California",
+  "w": [
+   "Ohio",
+   "New York",
+   "Texas"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Herbert Hoover, the first president born west of the Mississippi, was born in which state?",
+  "a": "Iowa",
+  "w": [
+   "California",
+   "Nebraska",
+   "Missouri"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Lyndon B. Johnson's ranch is in which state?",
+  "a": "Texas",
+  "w": [
+   "Oklahoma",
+   "New Mexico",
+   "Arkansas"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Jimmy Carter was from Plains, in which state?",
+  "a": "Georgia",
+  "w": [
+   "Alabama",
+   "South Carolina",
+   "Tennessee"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Bill Clinton was born in Hope, in which state?",
+  "a": "Arkansas",
+  "w": [
+   "Tennessee",
+   "Mississippi",
+   "Louisiana"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Andrew Jackson's home, The Hermitage, is near which city?",
+  "a": "Nashville",
+  "w": [
+   "Memphis",
+   "Knoxville",
+   "Charlotte"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Thomas Jefferson's Monticello is near which Virginia city?",
+  "a": "Charlottesville",
+  "w": [
+   "Richmond",
+   "Williamsburg",
+   "Alexandria"
+  ],
+  "d": 2
+ },
+ {
+  "q": "George Washington's estate, Mount Vernon, is in which state?",
+  "a": "Virginia",
+  "w": [
+   "Maryland",
+   "Pennsylvania",
+   "Delaware"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Ulysses S. Grant was born in which state?",
+  "a": "Ohio",
+  "w": [
+   "Illinois",
+   "Kentucky",
+   "Pennsylvania"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Gerald Ford was born in Omaha, in which state?",
+  "a": "Nebraska",
+  "w": [
+   "Michigan",
+   "Iowa",
+   "Kansas"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Calvin Coolidge was born in which New England state?",
+  "a": "Vermont",
+  "w": [
+   "Massachusetts",
+   "New Hampshire",
+   "Maine"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who is the only president from New Hampshire?",
+  "a": "Franklin Pierce",
+  "w": [
+   "John Adams",
+   "Calvin Coolidge",
+   "Chester A. Arthur"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Lincoln's tomb is in which city?",
+  "a": "Springfield, Illinois",
+  "w": [
+   "Louisville, Kentucky",
+   "Washington, D.C.",
+   "Chicago, Illinois"
+  ],
+  "d": 2
+ },
+ {
+  "q": "William Howard Taft was born in which state?",
+  "a": "Ohio",
+  "w": [
+   "Pennsylvania",
+   "New York",
+   "Indiana"
+  ],
+  "d": 2
+ },
+ {
+  "q": "George W. Bush was born in which state?",
+  "a": "Connecticut",
+  "w": [
+   "Texas",
+   "Maine",
+   "Massachusetts"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Joe Biden was born in Scranton, in which state?",
+  "a": "Pennsylvania",
+  "w": [
+   "Delaware",
+   "Maryland",
+   "New Jersey"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Donald Trump was born in which state?",
+  "a": "New York",
+  "w": [
+   "New Jersey",
+   "Florida",
+   "Pennsylvania"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which president was a cattle rancher in the North Dakota badlands in the 1880s?",
+  "a": "Theodore Roosevelt",
+  "w": [
+   "Ulysses S. Grant",
+   "Benjamin Harrison",
+   "Grover Cleveland"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which state was the first to ratify the US Constitution?",
+  "a": "Delaware",
+  "w": [
+   "Pennsylvania",
+   "New Jersey",
+   "Virginia"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which became the 49th state, in 1959?",
+  "a": "Alaska",
+  "w": [
+   "Hawaii",
+   "Arizona",
+   "New Mexico"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which state became the 50th state, in 1959?",
+  "a": "Hawaii",
+  "w": [
+   "Alaska",
+   "Arizona",
+   "Utah"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Utah became the 45th state in which year?",
+  "a": "1896",
+  "w": [
+   "1876",
+   "1889",
+   "1912"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The first place in the US to grant women the vote, in 1869, was which territory?",
+  "a": "Wyoming",
+  "w": [
+   "Utah",
+   "Colorado",
+   "Idaho"
+  ],
+  "d": 2
+ },
+ {
+  "q": "After the original 13, which was the first state to join the Union, in 1791?",
+  "a": "Vermont",
+  "w": [
+   "Kentucky",
+   "Tennessee",
+   "Maine"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which state was an independent republic from 1836 to 1845?",
+  "a": "Texas",
+  "w": [
+   "California",
+   "Vermont",
+   "Hawaii"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which state was created when it split from Virginia during the Civil War?",
+  "a": "West Virginia",
+  "w": [
+   "Kentucky",
+   "Tennessee",
+   "Maryland"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Maine was part of which state until 1820?",
+  "a": "Massachusetts",
+  "w": [
+   "New Hampshire",
+   "Vermont",
+   "Connecticut"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which was the last of the contiguous 48 states to join the Union?",
+  "a": "Arizona",
+  "w": [
+   "New Mexico",
+   "Oklahoma",
+   "Utah"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Arizona became a state on which holiday in 1912?",
+  "a": "Valentine's Day",
+  "w": [
+   "Independence Day",
+   "Christmas Day",
+   "New Year's Day"
+  ],
+  "d": 3
+ },
+ {
+  "q": "From which country did the US buy the Louisiana Territory?",
+  "a": "France",
+  "w": [
+   "Spain",
+   "Britain",
+   "Mexico"
+  ],
+  "d": 1
+ },
+ {
+  "q": "From which country did the US buy Alaska in 1867?",
+  "a": "Russia",
+  "w": [
+   "Britain",
+   "Canada",
+   "Denmark"
+  ],
+  "d": 1
+ },
+ {
+  "q": "The 1853 Gadsden Purchase bought land for southern Arizona and New Mexico from which country?",
+  "a": "Mexico",
+  "w": [
+   "Spain",
+   "France",
+   "Britain"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The Oregon Trail traditionally ended in which Oregon town?",
+  "a": "Oregon City",
+  "w": [
+   "Portland",
+   "Astoria",
+   "Salem"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which state is the largest by area?",
+  "a": "Alaska",
+  "w": [
+   "Texas",
+   "California",
+   "Montana"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which state is the smallest by area?",
+  "a": "Rhode Island",
+  "w": [
+   "Delaware",
+   "Connecticut",
+   "New Jersey"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which is the largest state in the contiguous US?",
+  "a": "Texas",
+  "w": [
+   "California",
+   "Montana",
+   "New Mexico"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the highest peak in the contiguous United States?",
+  "a": "Mount Whitney",
+  "w": [
+   "Mount Rainier",
+   "Mount Elbert",
+   "Mount Shasta"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Mount Whitney and Badwater Basin, the highest and lowest points in the lower 48, share which county?",
+  "a": "Inyo County",
+  "w": [
+   "Kern County",
+   "San Bernardino County",
+   "Mono County"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The Mississippi River begins at which lake in Minnesota?",
+  "a": "Lake Itasca",
+  "w": [
+   "Lake Superior",
+   "Leech Lake",
+   "Red Lake"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The Columbia River forms much of the border between Washington and which state?",
+  "a": "Oregon",
+  "w": [
+   "Idaho",
+   "Montana",
+   "British Columbia"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Hells Canyon, often called North America's deepest river gorge, is carved by which river?",
+  "a": "Snake",
+  "w": [
+   "Salmon",
+   "Columbia",
+   "Clearwater"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which river forms the border between Texas and Mexico?",
+  "a": "Rio Grande",
+  "w": [
+   "Pecos",
+   "Colorado",
+   "Red"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Rivers west of the Continental Divide ultimately drain toward which ocean?",
+  "a": "Pacific",
+  "w": [
+   "Atlantic",
+   "Arctic",
+   "Indian"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Great Lake lies entirely within the United States?",
+  "a": "Lake Michigan",
+  "w": [
+   "Lake Superior",
+   "Lake Huron",
+   "Lake Erie"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which is the largest of the Great Lakes?",
+  "a": "Superior",
+  "w": [
+   "Michigan",
+   "Huron",
+   "Ontario"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Niagara Falls lies on the river connecting Lake Ontario with which lake?",
+  "a": "Erie",
+  "w": [
+   "Huron",
+   "Superior",
+   "Michigan"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the highest peak in the Rocky Mountains?",
+  "a": "Mount Elbert",
+  "w": [
+   "Pikes Peak",
+   "Longs Peak",
+   "Grand Teton"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the highest mountain in Oregon?",
+  "a": "Mount Hood",
+  "w": [
+   "Mount Jefferson",
+   "Three Sisters",
+   "Mount McLoughlin"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Mount Shasta is in which state?",
+  "a": "California",
+  "w": [
+   "Oregon",
+   "Washington",
+   "Nevada"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Sierra Nevada is Spanish for what?",
+  "a": "Snowy range",
+  "w": [
+   "Silver mountains",
+   "Tall peaks",
+   "Rocky ridge"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The Appalachian Trail runs from Georgia to which state?",
+  "a": "Maine",
+  "w": [
+   "Vermont",
+   "New Hampshire",
+   "New York"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is special about rivers in the Great Basin?",
+  "a": "They never reach the ocean",
+  "w": [
+   "They flow north",
+   "They freeze solid every winter",
+   "They run underground"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Death Valley's official record high temperature is how many degrees Fahrenheit?",
+  "a": "134",
+  "w": [
+   "124",
+   "129",
+   "140"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the largest saltwater lake in the Western Hemisphere?",
+  "a": "Great Salt Lake",
+  "w": [
+   "Salton Sea",
+   "Mono Lake",
+   "Pyramid Lake"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Grand Coulee Dam, one of the largest US dams, is on which river?",
+  "a": "Columbia",
+  "w": [
+   "Snake",
+   "Colorado",
+   "Missouri"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which state does NOT border Mexico?",
+  "a": "Nevada",
+  "w": [
+   "California",
+   "Arizona",
+   "New Mexico"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which is the only state that borders exactly one other state?",
+  "a": "Maine",
+  "w": [
+   "Florida",
+   "Washington",
+   "Rhode Island"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Missouri ties with which state for bordering the most other states, eight each?",
+  "a": "Tennessee",
+  "w": [
+   "Kentucky",
+   "Colorado",
+   "Pennsylvania"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The Lake of the Ozarks is a popular reservoir in which state?",
+  "a": "Missouri",
+  "w": [
+   "Arkansas",
+   "Oklahoma",
+   "Kansas"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The jagged Sawtooth Range is in which state?",
+  "a": "Idaho",
+  "w": [
+   "Montana",
+   "Wyoming",
+   "Oregon"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Utah's Uinta Mountains are unusual because they run in which direction?",
+  "a": "East-west",
+  "w": [
+   "North-south",
+   "In a ring",
+   "Diagonally northeast"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The Ruby Mountains, nicknamed the Alps of Nevada, rise near which city?",
+  "a": "Elko",
+  "w": [
+   "Reno",
+   "Ely",
+   "Winnemucca"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The Great Salt Lake is a remnant of which giant prehistoric lake?",
+  "a": "Lake Bonneville",
+  "w": [
+   "Lake Lahontan",
+   "Lake Missoula",
+   "Lake Agassiz"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which US reservoir has the largest capacity when full?",
+  "a": "Lake Mead",
+  "w": [
+   "Lake Powell",
+   "Lake Oahe",
+   "Lake Sakakawea"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Salt Lake City sits at the foot of which mountain range?",
+  "a": "Wasatch",
+  "w": [
+   "Uinta",
+   "Bighorn",
+   "Sawtooth"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The Missouri River joins the Mississippi just north of which city?",
+  "a": "St. Louis",
+  "w": [
+   "Memphis",
+   "Kansas City",
+   "Minneapolis"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The Ohio River meets the Mississippi at Cairo, in which state?",
+  "a": "Illinois",
+  "w": [
+   "Kentucky",
+   "Missouri",
+   "Tennessee"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the largest estuary in the United States?",
+  "a": "Chesapeake Bay",
+  "w": [
+   "San Francisco Bay",
+   "Puget Sound",
+   "Mobile Bay"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The saguaro cactus grows naturally only in which desert?",
+  "a": "Sonoran",
+  "w": [
+   "Mojave",
+   "Chihuahuan",
+   "Great Basin"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The colorful Painted Desert is in which state?",
+  "a": "Arizona",
+  "w": [
+   "Utah",
+   "Nevada",
+   "California"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The Burning Man festival is held in which Nevada desert?",
+  "a": "Black Rock Desert",
+  "w": [
+   "Mojave Desert",
+   "Smoke Creek Desert",
+   "Forty Mile Desert"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Las Vegas sits in which desert?",
+  "a": "Mojave",
+  "w": [
+   "Sonoran",
+   "Great Basin",
+   "Chihuahuan"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the highest point in Nevada?",
+  "a": "Boundary Peak",
+  "w": [
+   "Wheeler Peak",
+   "Mount Charleston",
+   "Ruby Dome"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the highest point in Utah?",
+  "a": "Kings Peak",
+  "w": [
+   "Mount Timpanogos",
+   "Mount Nebo",
+   "Lone Peak"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the highest point in Idaho?",
+  "a": "Borah Peak",
+  "w": [
+   "Mount Heyburn",
+   "Scotchman Peak",
+   "Grand Teton"
+  ],
+  "d": 3
+ },
+ {
+  "q": "New Hampshire's Mount Washington is notorious for what?",
+  "a": "Extreme winds",
+  "w": [
+   "Volcanic steam",
+   "Year-round blooming flowers",
+   "Lightning-caused fires"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The name Nevada comes from a Spanish word meaning what?",
+  "a": "Snow-covered",
+  "w": [
+   "Silver",
+   "Desert",
+   "Mountainous"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The name Colorado comes from a Spanish word meaning what?",
+  "a": "Colored red",
+  "w": [
+   "High mountain",
+   "Cold river",
+   "Golden"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The state name Montana comes from a Spanish word meaning what?",
+  "a": "Mountain",
+  "w": [
+   "Big sky",
+   "Gold",
+   "Valley"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Yellowstone Lake is the largest freshwater lake in North America above what elevation?",
+  "a": "7,000 feet",
+  "w": [
+   "5,000 feet",
+   "9,000 feet",
+   "10,000 feet"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In-N-Out Burger was founded in which state?",
+  "a": "California",
+  "w": [
+   "Nevada",
+   "Arizona",
+   "Texas"
+  ],
+  "d": 1
+ },
+ {
+  "q": "At In-N-Out, what is the secret-menu name for mustard-grilled patties with extra spread and grilled onions?",
+  "a": "Animal Style",
+  "w": [
+   "Protein Style",
+   "Flying Dutchman",
+   "Double-Double"
+  ],
+  "d": 1
+ },
+ {
+  "q": "The McDonald brothers opened their original restaurant in which California city?",
+  "a": "San Bernardino",
+  "w": [
+   "Anaheim",
+   "Downey",
+   "Riverside"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Ray Kroc opened his first McDonald's franchise in which Illinois town?",
+  "a": "Des Plaines",
+  "w": [
+   "Joliet",
+   "Peoria",
+   "Aurora"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Colonel Sanders first served his fried chicken at a roadside stop in which Kentucky town?",
+  "a": "Corbin",
+  "w": [
+   "Lexington",
+   "Bowling Green",
+   "Paducah"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The first Starbucks opened in 1971 at which Seattle landmark?",
+  "a": "Pike Place Market",
+  "w": [
+   "The Space Needle",
+   "Pioneer Square",
+   "Seattle Center"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Taco Bell was founded in 1962 in which California city?",
+  "a": "Downey",
+  "w": [
+   "San Diego",
+   "Fresno",
+   "Pasadena"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Wendy's was founded in 1969 in which city?",
+  "a": "Columbus, Ohio",
+  "w": [
+   "Dayton, Ohio",
+   "Indianapolis, Indiana",
+   "Louisville, Kentucky"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Wendy's is named after whom?",
+  "a": "Founder Dave Thomas's daughter",
+  "w": [
+   "Founder's wife",
+   "A Peter Pan character",
+   "The first employee"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Burger King was founded in which state?",
+  "a": "Florida",
+  "w": [
+   "California",
+   "Georgia",
+   "Texas"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The first Waffle House opened in 1955 in which state?",
+  "a": "Georgia",
+  "w": [
+   "Tennessee",
+   "Alabama",
+   "South Carolina"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Dunkin' Donuts opened its first shop in Quincy, in which state?",
+  "a": "Massachusetts",
+  "w": [
+   "New York",
+   "Rhode Island",
+   "Connecticut"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Krispy Kreme began selling doughnuts in 1937 in Winston-Salem, in which state?",
+  "a": "North Carolina",
+  "w": [
+   "Virginia",
+   "Georgia",
+   "Tennessee"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Pizza Hut was founded in 1958 in which city?",
+  "a": "Wichita, Kansas",
+  "w": [
+   "Omaha, Nebraska",
+   "Tulsa, Oklahoma",
+   "Des Moines, Iowa"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Domino's Pizza was founded in Ypsilanti, in which state?",
+  "a": "Michigan",
+  "w": [
+   "Ohio",
+   "Indiana",
+   "Illinois"
+  ],
+  "d": 3
+ },
+ {
+  "q": "White Castle, often called the first fast-food burger chain, started in 1921 in which city?",
+  "a": "Wichita",
+  "w": [
+   "Chicago",
+   "Columbus",
+   "St. Louis"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The first Dairy Queen store opened in 1940 in which Illinois city?",
+  "a": "Joliet",
+  "w": [
+   "Springfield",
+   "Peoria",
+   "Rockford"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Georgia-born chicken chain is famously closed on Sundays?",
+  "a": "Chick-fil-A",
+  "w": [
+   "Bojangles",
+   "Popeyes",
+   "Zaxby's"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Sonic Drive-In got its start in Shawnee, in which state?",
+  "a": "Oklahoma",
+  "w": [
+   "Texas",
+   "Arkansas",
+   "Kansas"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Whataburger, with its orange-and-white A-frame roofs, was founded in which Texas city?",
+  "a": "Corpus Christi",
+  "w": [
+   "Houston",
+   "San Antonio",
+   "Dallas"
+  ],
+  "d": 2
+ },
+ {
+  "q": "ButterBurgers and frozen custard are the signatures of which Wisconsin-born chain?",
+  "a": "Culver's",
+  "w": [
+   "Freddy's",
+   "Steak 'n Shake",
+   "Kopp's"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Cracker Barrel Old Country Store began in Lebanon, in which state?",
+  "a": "Tennessee",
+  "w": [
+   "Kentucky",
+   "Georgia",
+   "Ohio"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Denny's began in 1953 in Lakewood, California, under what name?",
+  "a": "Danny's Donuts",
+  "w": [
+   "Denny's Diner",
+   "Danny's Coffee Shop",
+   "The Pancake Hut"
+  ],
+  "d": 3
+ },
+ {
+  "q": "IHOP was founded in 1958 in which state?",
+  "a": "California",
+  "w": [
+   "Illinois",
+   "Ohio",
+   "New York"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Subway was founded in 1965 in which state?",
+  "a": "Connecticut",
+  "w": [
+   "New York",
+   "New Jersey",
+   "Massachusetts"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Arby's, founded in Ohio, got its name from what?",
+  "a": "The initials of the Raffel Brothers",
+  "w": [
+   "Roast beef sandwiches",
+   "A founder's dog",
+   "Arbor Day"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Panda Express opened its first restaurant in a mall in which California city?",
+  "a": "Glendale",
+  "w": [
+   "San Francisco",
+   "Irvine",
+   "Oakland"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Chipotle opened its first restaurant in 1993 in which city?",
+  "a": "Denver",
+  "w": [
+   "Austin",
+   "Phoenix",
+   "San Diego"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Jack in the Box was founded in which city?",
+  "a": "San Diego",
+  "w": [
+   "Los Angeles",
+   "Phoenix",
+   "Las Vegas"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Dutch Bros Coffee started in Grants Pass, in which state?",
+  "a": "Oregon",
+  "w": [
+   "Washington",
+   "Idaho",
+   "California"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Texas gas-station chain with a beaver mascot is famous for spotless restrooms?",
+  "a": "Buc-ee's",
+  "w": [
+   "Love's",
+   "QuikTrip",
+   "Wawa"
+  ],
+  "d": 1
+ },
+ {
+  "q": "A&W Root Beer got its start in 1919 in Lodi, in which state?",
+  "a": "California",
+  "w": [
+   "Wisconsin",
+   "Missouri",
+   "Ohio"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Mel's Drive-In in San Francisco was featured in which 1973 George Lucas film?",
+  "a": "American Graffiti",
+  "w": [
+   "THX 1138",
+   "Star Wars",
+   "Grease"
+  ],
+  "d": 3
+ },
+ {
+  "q": "At Amarillo's Big Texan Steak Ranch, the famous steak challenge is how many ounces?",
+  "a": "72",
+  "w": [
+   "48",
+   "64",
+   "96"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Coca-Cola was invented in which city?",
+  "a": "Atlanta",
+  "w": [
+   "Nashville",
+   "New Orleans",
+   "Charlotte"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Dr Pepper was created in which Texas city?",
+  "a": "Waco",
+  "w": [
+   "Dallas",
+   "Houston",
+   "Austin"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Pepsi was invented in New Bern, in which state?",
+  "a": "North Carolina",
+  "w": [
+   "Georgia",
+   "Virginia",
+   "South Carolina"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Utah-based burger chain is credited with popularizing fry sauce?",
+  "a": "Arctic Circle",
+  "w": [
+   "Wendy's",
+   "Sonic",
+   "Carl's Jr."
+  ],
+  "d": 3
+ },
+ {
+  "q": "Pat's King of Steaks claims to have invented which sandwich?",
+  "a": "Philly cheesesteak",
+  "w": [
+   "Reuben",
+   "Po' boy",
+   "Italian beef"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Buffalo wings were popularized in 1964 at which Buffalo, New York restaurant?",
+  "a": "Anchor Bar",
+  "w": [
+   "Duff's",
+   "Teressa's",
+   "Wing Shack"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Deep-dish pizza is most associated with which city?",
+  "a": "Chicago",
+  "w": [
+   "New York",
+   "Detroit",
+   "St. Louis"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Hatch, a town famous for its green chiles, is in which state?",
+  "a": "New Mexico",
+  "w": [
+   "Arizona",
+   "Texas",
+   "Colorado"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Tillamook, famous for its cheese, is in which state?",
+  "a": "Oregon",
+  "w": [
+   "Wisconsin",
+   "Vermont",
+   "Washington"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which animal appears on California's state flag?",
+  "a": "Grizzly bear",
+  "w": [
+   "Mountain lion",
+   "Bald eagle",
+   "Elk"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which state has the only non-rectangular state flag?",
+  "a": "Ohio",
+  "w": [
+   "Texas",
+   "Alaska",
+   "Nevada"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which state flag has a different design on each side?",
+  "a": "Oregon",
+  "w": [
+   "Washington",
+   "Utah",
+   "Idaho"
+  ],
+  "d": 3
+ },
+ {
+  "q": "New Mexico's flag features what ancient symbol?",
+  "a": "The Zia sun",
+  "w": [
+   "A thunderbird",
+   "A kokopelli",
+   "A pueblo cross"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which animal is pictured on Wyoming's state flag?",
+  "a": "Bison",
+  "w": [
+   "Horse",
+   "Elk",
+   "Pronghorn"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Alaska's flag, showing the Big Dipper and North Star, was designed by whom?",
+  "a": "A 13-year-old boy",
+  "w": [
+   "The territorial governor",
+   "A Navy officer",
+   "An Inuit artist"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which state's flag features the portrait of a US president?",
+  "a": "Washington",
+  "w": [
+   "Virginia",
+   "Illinois",
+   "South Dakota"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which state's flag includes the British Union Jack?",
+  "a": "Hawaii",
+  "w": [
+   "Massachusetts",
+   "Virginia",
+   "Georgia"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Utah's state bird honors a famous episode with crickets. What is it?",
+  "a": "California gull",
+  "w": [
+   "Mountain bluebird",
+   "Western meadowlark",
+   "American robin"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which state does not observe daylight saving time, except on the Navajo Nation?",
+  "a": "Arizona",
+  "w": [
+   "Nevada",
+   "New Mexico",
+   "Utah"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which of these states is split between the Mountain and Pacific time zones?",
+  "a": "Idaho",
+  "w": [
+   "Utah",
+   "Montana",
+   "Wyoming"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which famous trail did pioneers follow by covered wagon to the Willamette Valley?",
+  "a": "Oregon Trail",
+  "w": [
+   "Santa Fe Trail",
+   "Chisholm Trail",
+   "Old Spanish Trail"
+  ],
+  "d": 1
+ },
+ {
+  "q": "The Chisholm Trail was mainly used to drive what north from Texas?",
+  "a": "Cattle",
+  "w": [
+   "Sheep",
+   "Horses",
+   "Covered wagons"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which explorers led the Corps of Discovery to the Pacific in 1804 to 1806?",
+  "a": "Lewis and Clark",
+  "w": [
+   "Pike and Long",
+   "Fremont and Carson",
+   "Powell and Wheeler"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who led the first known expedition down the Colorado River through the Grand Canyon in 1869?",
+  "a": "John Wesley Powell",
+  "w": [
+   "John C. Fremont",
+   "Zebulon Pike",
+   "Jedediah Smith"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The Comstock Lode, a huge silver strike, made which Nevada town boom?",
+  "a": "Virginia City",
+  "w": [
+   "Tonopah",
+   "Goldfield",
+   "Austin"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Arizona town is a former copper-mining ghost town perched on Cleopatra Hill?",
+  "a": "Jerome",
+  "w": [
+   "Bisbee",
+   "Oatman",
+   "Tombstone"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The Hoover Dam was built during which decade?",
+  "a": "1930s",
+  "w": [
+   "1910s",
+   "1920s",
+   "1940s"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which city is home to the Rock and Roll Hall of Fame?",
+  "a": "Cleveland",
+  "w": [
+   "Memphis",
+   "Nashville",
+   "Detroit"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The Country Music Hall of Fame is in which city?",
+  "a": "Nashville",
+  "w": [
+   "Memphis",
+   "Austin",
+   "Branson"
+  ],
+  "d": 1
+ },
+ {
+  "q": "The Space Needle, Pike Place, and the Museum of Pop Culture are all in which city?",
+  "a": "Seattle",
+  "w": [
+   "Portland",
+   "Vancouver",
+   "Tacoma"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Missouri town in the Ozarks is famous for its music theaters?",
+  "a": "Branson",
+  "w": [
+   "Joplin",
+   "Springfield",
+   "Rolla"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Kennedy Space Center is on which Florida cape?",
+  "a": "Cape Canaveral",
+  "w": [
+   "Cape Coral",
+   "Cape Sable",
+   "Cape San Blas"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Mount Rushmore and Crazy Horse are both in which mountain range?",
+  "a": "Black Hills",
+  "w": [
+   "Bighorn Mountains",
+   "Badlands",
+   "Laramie Mountains"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The Hollywood Walk of Fame is on Hollywood Boulevard and which other street?",
+  "a": "Vine Street",
+  "w": [
+   "Sunset Boulevard",
+   "Melrose Avenue",
+   "Rodeo Drive"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The Liberty Bell is displayed in which city?",
+  "a": "Philadelphia",
+  "w": [
+   "Boston",
+   "Washington, D.C.",
+   "New York"
+  ],
+  "d": 1
+ },
+ {
+  "q": "The Statue of Liberty was a gift from which country?",
+  "a": "France",
+  "w": [
+   "Britain",
+   "Spain",
+   "Italy"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which famous scenic drive hugs the Oregon coast?",
+  "a": "US Route 101",
+  "w": [
+   "Interstate 5",
+   "US Route 20",
+   "Route 1"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Glacier National Park borders which Canadian park to form an International Peace Park?",
+  "a": "Waterton Lakes",
+  "w": [
+   "Banff",
+   "Jasper",
+   "Yoho"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The Grand Canyon Skywalk, a glass bridge over the rim, is on which tribe's land?",
+  "a": "Hualapai",
+  "w": [
+   "Havasupai",
+   "Navajo",
+   "Hopi"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The turquoise waterfalls of Havasu Falls are reached via which village at the bottom of a canyon?",
+  "a": "Supai",
+  "w": [
+   "Tuba City",
+   "Peach Springs",
+   "Kayenta"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Wyoming peak is the tallest in the Teton Range?",
+  "a": "Grand Teton",
+  "w": [
+   "Mount Moran",
+   "Middle Teton",
+   "Teewinot"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which national park is home to the Old Faithful Inn, a giant log hotel?",
+  "a": "Yellowstone",
+  "w": [
+   "Glacier",
+   "Yosemite",
+   "Mount Rainier"
+  ],
+  "d": 1
+ },
+ {
+  "q": "The Grand Canyon Railway carries visitors to the South Rim from which town?",
+  "a": "Williams",
+  "w": [
+   "Flagstaff",
+   "Kingman",
+   "Page"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Las Vegas's famous Strip is a stretch of which road?",
+  "a": "Las Vegas Boulevard",
+  "w": [
+   "Fremont Street",
+   "Paradise Road",
+   "Boulder Highway"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Las Vegas hotel is known for its choreographed fountain show?",
+  "a": "Bellagio",
+  "w": [
+   "Caesars Palace",
+   "The Mirage",
+   "The Venetian"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which city hosts the Kentucky Derby?",
+  "a": "Louisville",
+  "w": [
+   "Lexington",
+   "Frankfort",
+   "Bowling Green"
+  ],
+  "d": 1
+ }
+]

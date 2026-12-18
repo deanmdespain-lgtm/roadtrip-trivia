@@ -1,0 +1,3252 @@
+[
+ {
+  "q": "What was Walt Disney's first full-length animated feature film?",
+  "a": "Snow White and the Seven Dwarfs",
+  "w": [
+   "Pinocchio",
+   "Fantasia",
+   "Bambi"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In what year was Snow White and the Seven Dwarfs first released?",
+  "a": "1937",
+  "w": [
+   "1928",
+   "1942",
+   "1950"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which dwarf in Snow White does not speak?",
+  "a": "Dopey",
+  "w": [
+   "Bashful",
+   "Sleepy",
+   "Doc"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What happens to Pinocchio's nose when he lies?",
+  "a": "It grows longer",
+  "w": [
+   "It turns red",
+   "It falls off",
+   "It shrinks"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What kind of insect is Jiminy Cricket?",
+  "a": "A cricket",
+  "w": [
+   "A grasshopper",
+   "A beetle",
+   "A firefly"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of Geppetto's cat in Pinocchio?",
+  "a": "Figaro",
+  "w": [
+   "Cleo",
+   "Lucifer",
+   "Dinah"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of Geppetto's goldfish in Pinocchio?",
+  "a": "Cleo",
+  "w": [
+   "Flounder",
+   "Nemo",
+   "Figaro"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What giant sea creature swallows Geppetto in Disney's Pinocchio?",
+  "a": "Monstro the whale",
+  "w": [
+   "Ursula's eel",
+   "A giant squid",
+   "A great white shark"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the baby elephant with enormous ears in a 1941 Disney film?",
+  "a": "Dumbo",
+  "w": [
+   "Jumbo",
+   "Babar",
+   "Horton"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What animal is Dumbo's best friend Timothy?",
+  "a": "A mouse",
+  "w": [
+   "A crow",
+   "A rabbit",
+   "A monkey"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What species of animal is Bambi?",
+  "a": "A deer",
+  "w": [
+   "An elk",
+   "A moose",
+   "A rabbit"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of Bambi's rabbit friend?",
+  "a": "Thumper",
+  "w": [
+   "Flower",
+   "Bugs",
+   "Oswald"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What kind of animal is Flower in Bambi?",
+  "a": "A skunk",
+  "w": [
+   "A raccoon",
+   "A chipmunk",
+   "A porcupine"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which 1940 Disney film set animation to classical music conducted by Leopold Stokowski?",
+  "a": "Fantasia",
+  "w": [
+   "Make Mine Music",
+   "Melody Time",
+   "Song of the South"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In Fantasia, which character plays the Sorcerer's Apprentice?",
+  "a": "Mickey Mouse",
+  "w": [
+   "Donald Duck",
+   "Goofy",
+   "Pluto"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What does Cinderella's Fairy Godmother turn into a carriage?",
+  "a": "A pumpkin",
+  "w": [
+   "A watermelon",
+   "A teacup",
+   "A shoe"
+  ],
+  "d": 1
+ },
+ {
+  "q": "At what time does Cinderella's magic wear off?",
+  "a": "Midnight",
+  "w": [
+   "Sunrise",
+   "Ten o'clock",
+   "One o'clock"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What are the names of Cinderella's two stepsisters?",
+  "a": "Anastasia and Drizella",
+  "w": [
+   "Anastasia and Griselda",
+   "Lucinda and Drizella",
+   "Esmerelda and Prudence"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the wicked stepmother's cat in Cinderella?",
+  "a": "Lucifer",
+  "w": [
+   "Figaro",
+   "Si",
+   "Diablo"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What are the names of the two mice who help Cinderella most?",
+  "a": "Jaq and Gus",
+  "w": [
+   "Chip and Dale",
+   "Bernard and Bianca",
+   "Mert and Bert"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who does Alice follow down the rabbit hole in Disney's Alice in Wonderland?",
+  "a": "The White Rabbit",
+  "w": [
+   "The Cheshire Cat",
+   "The March Hare",
+   "The Mad Hatter"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In Alice in Wonderland, the Mad Hatter and March Hare celebrate what?",
+  "a": "An unbirthday",
+  "w": [
+   "A coronation",
+   "A wedding",
+   "New Year's Day"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the fairy who accompanies Peter Pan?",
+  "a": "Tinker Bell",
+  "w": [
+   "Silvermist",
+   "Fawn",
+   "Periwinkle"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What animal swallowed Captain Hook's hand in Peter Pan?",
+  "a": "A crocodile",
+  "w": [
+   "A shark",
+   "An alligator",
+   "A whale"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What sound announces the crocodile's arrival in Peter Pan?",
+  "a": "A ticking clock",
+  "w": [
+   "A ringing bell",
+   "A drumbeat",
+   "A whistle"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What kind of dog is Nana, the Darling family's nursemaid in Peter Pan?",
+  "a": "A Saint Bernard",
+  "w": [
+   "A Collie",
+   "A Great Dane",
+   "A Bernese Mountain Dog"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In Lady and the Tramp, what dish do the two dogs share in the famous romantic scene?",
+  "a": "Spaghetti and meatballs",
+  "w": [
+   "Lasagna",
+   "Pizza",
+   "Ravioli"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What breed of dog is Lady in Lady and the Tramp?",
+  "a": "American Cocker Spaniel",
+  "w": [
+   "Cavalier King Charles Spaniel",
+   "Beagle",
+   "Basset Hound"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What are the names of the troublemaking Siamese cats in Lady and the Tramp?",
+  "a": "Si and Am",
+  "w": [
+   "Ping and Pong",
+   "Sing and Song",
+   "Mai and Tai"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the evil fairy in Sleeping Beauty (1959)?",
+  "a": "Maleficent",
+  "w": [
+   "Morgana",
+   "Ursula",
+   "Grimhilde"
+  ],
+  "d": 1
+ },
+ {
+  "q": "On what object does Aurora prick her finger in Sleeping Beauty?",
+  "a": "The spindle of a spinning wheel",
+  "w": [
+   "A rose thorn",
+   "A sewing needle",
+   "A broken mirror"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What name does Aurora go by while hidden in the forest cottage?",
+  "a": "Briar Rose",
+  "w": [
+   "Little Rose",
+   "Dawn",
+   "Rosalind"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What are the names of the three good fairies in Sleeping Beauty?",
+  "a": "Flora, Fauna, and Merryweather",
+  "w": [
+   "Flora, Faith, and Merryweather",
+   "Fawn, Flora, and Silvermist",
+   "Iris, Fauna, and Clover"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What color does Merryweather keep changing Aurora's dress to?",
+  "a": "Blue",
+  "w": [
+   "Green",
+   "Yellow",
+   "Purple"
+  ],
+  "d": 2
+ },
+ {
+  "q": "How many Dalmatian puppies are in the title of the 1961 Disney film?",
+  "a": "101",
+  "w": [
+   "99",
+   "100",
+   "150"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What villain wants to make a coat out of Dalmatian puppies?",
+  "a": "Cruella de Vil",
+  "w": [
+   "Madame Medusa",
+   "Lady Tremaine",
+   "Madam Mim"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What are the names of Pongo's human and Perdita's human in 101 Dalmatians?",
+  "a": "Roger and Anita",
+  "w": [
+   "George and Mary",
+   "Jim and Darling",
+   "Roger and Nanny"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In The Jungle Book, what kind of animal is Baloo?",
+  "a": "A bear",
+  "w": [
+   "A panther",
+   "A tiger",
+   "An orangutan"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What kind of animal is Bagheera in The Jungle Book?",
+  "a": "A black panther",
+  "w": [
+   "A leopard",
+   "A jaguar",
+   "A tiger"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the tiger in The Jungle Book?",
+  "a": "Shere Khan",
+  "w": [
+   "Rajah",
+   "Kaa",
+   "Akela"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What kind of animal is Kaa in The Jungle Book?",
+  "a": "A python",
+  "w": [
+   "A cobra",
+   "A crocodile",
+   "A lizard"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who is the orangutan king of the apes in Disney's 1967 The Jungle Book?",
+  "a": "King Louie",
+  "w": [
+   "King Julien",
+   "King Hubert",
+   "King Kong"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The Jungle Book (1967) was the last animated film personally produced by whom?",
+  "a": "Walt Disney",
+  "w": [
+   "Roy O. Disney",
+   "Ub Iwerks",
+   "Ward Kimball"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In The Sword in the Stone, what is Arthur's nickname?",
+  "a": "Wart",
+  "w": [
+   "Sprout",
+   "Shorty",
+   "Squire"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which wizard tutors young Arthur in The Sword in the Stone?",
+  "a": "Merlin",
+  "w": [
+   "Gandalf",
+   "Yen Sid",
+   "Madam Mim"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In The Aristocats, what is the name of Duchess's alley cat love interest?",
+  "a": "Thomas O'Malley",
+  "w": [
+   "Scat Cat",
+   "Tramp",
+   "Toulouse"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What are the names of Duchess's three kittens in The Aristocats?",
+  "a": "Toulouse, Berlioz, and Marie",
+  "w": [
+   "Toulouse, Mozart, and Marie",
+   "Debussy, Berlioz, and Colette",
+   "Monet, Berlioz, and Marie"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In which city does The Aristocats take place?",
+  "a": "Paris",
+  "w": [
+   "Rome",
+   "London",
+   "Vienna"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In Disney's 1973 Robin Hood, what kind of animal is Robin Hood?",
+  "a": "A fox",
+  "w": [
+   "A wolf",
+   "A raccoon",
+   "A badger"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In Disney's Robin Hood, Prince John is portrayed as what animal?",
+  "a": "A lion",
+  "w": [
+   "A snake",
+   "A wolf",
+   "A vulture"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What kind of animal is Sir Hiss in Disney's Robin Hood?",
+  "a": "A snake",
+  "w": [
+   "A lizard",
+   "A crocodile",
+   "A weasel"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What does Winnie the Pooh love to eat more than anything?",
+  "a": "Honey",
+  "w": [
+   "Peanut butter",
+   "Berries",
+   "Cookies"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What kind of animal is Eeyore?",
+  "a": "A donkey",
+  "w": [
+   "A horse",
+   "A mule",
+   "A goat"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the boy who owns Winnie the Pooh and friends?",
+  "a": "Christopher Robin",
+  "w": [
+   "Christopher Wren",
+   "Robin Milne",
+   "Charlie Robinson"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What does Tigger say is the most wonderful thing about Tiggers?",
+  "a": "That he's the only one",
+  "w": [
+   "That they can fly",
+   "That they never sleep",
+   "That they love honey"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In The Rescuers, what organization do mice Bernard and Bianca belong to?",
+  "a": "The Rescue Aid Society",
+  "w": [
+   "The Mouse Guard",
+   "The Society of Small Heroes",
+   "The International Mouse Alliance"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the girl the mice rescue in The Rescuers (1977)?",
+  "a": "Penny",
+  "w": [
+   "Wendy",
+   "Jenny",
+   "Lily"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In The Fox and the Hound, what is the fox's name?",
+  "a": "Tod",
+  "w": [
+   "Copper",
+   "Vixey",
+   "Chief"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In The Fox and the Hound, what is the young hound's name?",
+  "a": "Copper",
+  "w": [
+   "Tod",
+   "Chief",
+   "Pluto"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which 1985 Disney film was the first Disney animated feature to receive a PG rating?",
+  "a": "The Black Cauldron",
+  "w": [
+   "The Great Mouse Detective",
+   "Oliver & Company",
+   "The Fox and the Hound"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In The Great Mouse Detective, what is the name of the mouse detective?",
+  "a": "Basil",
+  "w": [
+   "Dawson",
+   "Ratigan",
+   "Fidget"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who is the villain of The Great Mouse Detective?",
+  "a": "Professor Ratigan",
+  "w": [
+   "Professor Moriarty",
+   "Fidget",
+   "Madame Medusa"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Oliver & Company is a loose adaptation of which Charles Dickens novel?",
+  "a": "Oliver Twist",
+  "w": [
+   "Great Expectations",
+   "David Copperfield",
+   "A Christmas Carol"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In Oliver & Company, what kind of animal is Oliver?",
+  "a": "A kitten",
+  "w": [
+   "A puppy",
+   "A mouse",
+   "A rabbit"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What does Ariel trade to Ursula in exchange for legs?",
+  "a": "Her voice",
+  "w": [
+   "Her hair",
+   "Her tail",
+   "Her memories"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What kind of animal is Sebastian in The Little Mermaid?",
+  "a": "A crab",
+  "w": [
+   "A lobster",
+   "A shrimp",
+   "A seahorse"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the seagull in The Little Mermaid?",
+  "a": "Scuttle",
+  "w": [
+   "Sculley",
+   "Skipper",
+   "Gull-iver"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What does Scuttle call a dinglehopper in The Little Mermaid?",
+  "a": "A fork",
+  "w": [
+   "A comb",
+   "A pipe",
+   "A spoon"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of Ariel's father?",
+  "a": "King Triton",
+  "w": [
+   "King Neptune",
+   "King Poseidon",
+   "King Atlantis"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What are the names of Ursula's two eels?",
+  "a": "Flotsam and Jetsam",
+  "w": [
+   "Fluke and Splash",
+   "Ebb and Flow",
+   "Salt and Pepper"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of Prince Eric's sheepdog in The Little Mermaid?",
+  "a": "Max",
+  "w": [
+   "Buster",
+   "Bruno",
+   "Rover"
+  ],
+  "d": 2
+ },
+ {
+  "q": "How many days does Ariel have to earn true love's kiss after becoming human?",
+  "a": "Three",
+  "w": [
+   "Two",
+   "Seven",
+   "One"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In The Little Mermaid, what is the name of Prince Eric's chef who tries to cook Sebastian?",
+  "a": "Chef Louis",
+  "w": [
+   "Chef Gusteau",
+   "Chef Pierre",
+   "Chef Remy"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What does the Beast's enchanted rose do as time runs out?",
+  "a": "Loses its petals",
+  "w": [
+   "Changes color",
+   "Shrinks",
+   "Stops glowing"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What household object is Lumiere in Beauty and the Beast?",
+  "a": "A candelabra",
+  "w": [
+   "A clock",
+   "A teapot",
+   "A feather duster"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What household object is Cogsworth in Beauty and the Beast?",
+  "a": "A clock",
+  "w": [
+   "A candelabra",
+   "A wardrobe",
+   "A music box"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Mrs. Potts is a teapot; what is her son Chip?",
+  "a": "A teacup",
+  "w": [
+   "A saucer",
+   "A sugar bowl",
+   "A spoon"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of Belle's father?",
+  "a": "Maurice",
+  "w": [
+   "Gaston",
+   "Philippe",
+   "Jacques"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of Gaston's sidekick in Beauty and the Beast?",
+  "a": "LeFou",
+  "w": [
+   "LeBlanc",
+   "LeGrand",
+   "Le Petit"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of Belle's horse in the 1991 Beauty and the Beast?",
+  "a": "Philippe",
+  "w": [
+   "Maximus",
+   "Samson",
+   "Khan"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Beauty and the Beast (1991) was the first animated film nominated for which Oscar?",
+  "a": "Best Picture",
+  "w": [
+   "Best Director",
+   "Best Actress",
+   "Best Cinematography"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In Aladdin, what kind of animal is Abu?",
+  "a": "A monkey",
+  "w": [
+   "A parrot",
+   "A tiger",
+   "A camel"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of Jafar's parrot in Aladdin?",
+  "a": "Iago",
+  "w": [
+   "Rajah",
+   "Zazu",
+   "Polly"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of Princess Jasmine's pet tiger?",
+  "a": "Rajah",
+  "w": [
+   "Shere Khan",
+   "Sultan",
+   "Raja Khan"
+  ],
+  "d": 1
+ },
+ {
+  "q": "How many wishes does the Genie grant his master in Aladdin?",
+  "a": "Three",
+  "w": [
+   "One",
+   "Five",
+   "Unlimited"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who provided the voice of the Genie in the 1992 animated Aladdin?",
+  "a": "Robin Williams",
+  "w": [
+   "Will Smith",
+   "Eddie Murphy",
+   "Jim Carrey"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What name does Aladdin use when posing as royalty?",
+  "a": "Prince Ali Ababwa",
+  "w": [
+   "Prince Achmed",
+   "Prince Abu Ali",
+   "Prince Hakim"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In which fictional kingdom does Aladdin take place?",
+  "a": "Agrabah",
+  "w": [
+   "Arendelle",
+   "Corona",
+   "Zootopia"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What does Aladdin ultimately use his third wish for?",
+  "a": "To free the Genie",
+  "w": [
+   "To become a prince",
+   "To defeat Jafar",
+   "To marry Jasmine"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the cave that holds the Genie's lamp in Aladdin?",
+  "a": "The Cave of Wonders",
+  "w": [
+   "The Cave of Secrets",
+   "The Golden Cavern",
+   "The Desert Tomb"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the name of Simba's father in The Lion King?",
+  "a": "Mufasa",
+  "w": [
+   "Scar",
+   "Rafiki",
+   "Kovu"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What kind of animal is Pumbaa?",
+  "a": "A warthog",
+  "w": [
+   "A wild boar",
+   "A hippo",
+   "A pig"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What kind of animal is Timon?",
+  "a": "A meerkat",
+  "w": [
+   "A mongoose",
+   "A prairie dog",
+   "A lemur"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What kind of bird is Zazu in The Lion King?",
+  "a": "A hornbill",
+  "w": [
+   "A toucan",
+   "A parrot",
+   "A flamingo"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who voiced Mufasa in both the 1994 and 2019 versions of The Lion King?",
+  "a": "James Earl Jones",
+  "w": [
+   "Morgan Freeman",
+   "Samuel L. Jackson",
+   "Laurence Fishburne"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of Simba's childhood friend and future queen?",
+  "a": "Nala",
+  "w": [
+   "Kiara",
+   "Sarabi",
+   "Zira"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of Simba's mother?",
+  "a": "Sarabi",
+  "w": [
+   "Sarafina",
+   "Nala",
+   "Shenzi"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which animals serve as Scar's henchmen in The Lion King?",
+  "a": "Hyenas",
+  "w": [
+   "Jackals",
+   "Vultures",
+   "Wild dogs"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Shakespeare play is The Lion King often said to be loosely inspired by?",
+  "a": "Hamlet",
+  "w": [
+   "Macbeth",
+   "King Lear",
+   "Othello"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What are the names of the three main hyenas in The Lion King (1994)?",
+  "a": "Shenzi, Banzai, and Ed",
+  "w": [
+   "Shenzi, Banzai, and Ned",
+   "Shenzi, Kito, and Ed",
+   "Zira, Banzai, and Ed"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In Pocahontas, what kind of animal is Meeko?",
+  "a": "A raccoon",
+  "w": [
+   "A hummingbird",
+   "A dog",
+   "A squirrel"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the English settler Pocahontas falls in love with?",
+  "a": "John Smith",
+  "w": [
+   "John Rolfe",
+   "John Ratcliffe",
+   "Thomas Smith"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who is the talking tree that advises Pocahontas?",
+  "a": "Grandmother Willow",
+  "w": [
+   "Mother Oak",
+   "Old Man Willow",
+   "Grandfather Elm"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In The Hunchback of Notre Dame, what is the name of the bell ringer?",
+  "a": "Quasimodo",
+  "w": [
+   "Frollo",
+   "Phoebus",
+   "Clopin"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the villainous judge in The Hunchback of Notre Dame?",
+  "a": "Claude Frollo",
+  "w": [
+   "Jean Javert",
+   "Clopin",
+   "Archdeacon Guillaume"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What are the names of Quasimodo's three gargoyle friends?",
+  "a": "Victor, Hugo, and Laverne",
+  "w": [
+   "Victor, Hugo, and Lucille",
+   "Pierre, Hugo, and Laverne",
+   "Victor, Marius, and Laverne"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who is Hercules's father in Disney's Hercules?",
+  "a": "Zeus",
+  "w": [
+   "Poseidon",
+   "Hades",
+   "Apollo"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of Hercules's winged horse?",
+  "a": "Pegasus",
+  "w": [
+   "Spirit",
+   "Maximus",
+   "Khan"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What color is the flaming hair of Hades in Disney's Hercules when he is calm?",
+  "a": "Blue",
+  "w": [
+   "Red",
+   "Green",
+   "Purple"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the satyr who trains Hercules?",
+  "a": "Philoctetes",
+  "w": [
+   "Pan",
+   "Silenus",
+   "Bacchus"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What are the names of Hades's two bumbling minions in Hercules?",
+  "a": "Pain and Panic",
+  "w": [
+   "Fear and Loathing",
+   "Doom and Gloom",
+   "Rage and Ruin"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In Mulan, what kind of creature is Mushu?",
+  "a": "A dragon",
+  "w": [
+   "A lizard",
+   "A snake",
+   "A phoenix"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What alias does Mulan use when she joins the army?",
+  "a": "Ping",
+  "w": [
+   "Ling",
+   "Po",
+   "Yao"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of Mulan's lucky cricket?",
+  "a": "Cri-Kee",
+  "w": [
+   "Jiminy",
+   "Chirp",
+   "Lucky Lee"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who voiced Mushu in the 1998 animated Mulan?",
+  "a": "Eddie Murphy",
+  "w": [
+   "Chris Rock",
+   "Robin Williams",
+   "Jackie Chan"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the Hun leader who invades China in Mulan?",
+  "a": "Shan Yu",
+  "w": [
+   "Chi Fu",
+   "Shang",
+   "Genghis"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the name of Mulan's horse?",
+  "a": "Khan",
+  "w": [
+   "Maximus",
+   "Samson",
+   "Altivo"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In Tarzan (1999), what animals raise Tarzan?",
+  "a": "Gorillas",
+  "w": [
+   "Chimpanzees",
+   "Wolves",
+   "Orangutans"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who performed the songs in Disney's Tarzan (1999)?",
+  "a": "Phil Collins",
+  "w": [
+   "Elton John",
+   "Sting",
+   "Peter Gabriel"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of Tarzan's gorilla mother?",
+  "a": "Kala",
+  "w": [
+   "Terk",
+   "Nala",
+   "Kerchak"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In The Emperor's New Groove, Emperor Kuzco is turned into what animal?",
+  "a": "A llama",
+  "w": [
+   "A goat",
+   "An alpaca",
+   "A camel"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who is Yzma's dim-witted henchman in The Emperor's New Groove?",
+  "a": "Kronk",
+  "w": [
+   "Pacha",
+   "Gaston",
+   "Kuzco"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In Lilo & Stitch, what is Stitch's official experiment number?",
+  "a": "626",
+  "w": [
+   "221",
+   "525",
+   "101"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In which U.S. state does Lilo & Stitch take place?",
+  "a": "Hawaii",
+  "w": [
+   "California",
+   "Florida",
+   "Alaska"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What Hawaiian word, often said to mean family, is central to Lilo & Stitch?",
+  "a": "Ohana",
+  "w": [
+   "Aloha",
+   "Mahalo",
+   "Kahuna"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of Lilo's older sister?",
+  "a": "Nani",
+  "w": [
+   "Moana",
+   "Leilani",
+   "Kailani"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What 2002 Disney film reimagined Treasure Island in outer space?",
+  "a": "Treasure Planet",
+  "w": [
+   "Atlantis: The Lost Empire",
+   "Titan A.E.",
+   "Home on the Range"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In Brother Bear, the main character Kenai is transformed into what animal?",
+  "a": "A bear",
+  "w": [
+   "A moose",
+   "A wolf",
+   "An eagle"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In The Princess and the Frog, what city is the story set in?",
+  "a": "New Orleans",
+  "w": [
+   "Atlanta",
+   "Memphis",
+   "Savannah"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is Tiana's dream in The Princess and the Frog?",
+  "a": "To open her own restaurant",
+  "w": [
+   "To marry a prince",
+   "To become a singer",
+   "To travel the world"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What instrument does Louis the alligator play in The Princess and the Frog?",
+  "a": "Trumpet",
+  "w": [
+   "Saxophone",
+   "Trombone",
+   "Clarinet"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the firefly in The Princess and the Frog?",
+  "a": "Ray",
+  "w": [
+   "Louis",
+   "Evangeline",
+   "Naveen"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who is the voodoo villain in The Princess and the Frog?",
+  "a": "Dr. Facilier",
+  "w": [
+   "Mama Odie",
+   "Dr. Hoodoo",
+   "Baron Samedi"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In Tangled, what is the real name of the thief who calls himself Flynn Rider?",
+  "a": "Eugene Fitzherbert",
+  "w": [
+   "Eugene Flynn",
+   "Frederick Rider",
+   "Edward Fitzwilliam"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What kind of animal is Pascal in Tangled?",
+  "a": "A chameleon",
+  "w": [
+   "A frog",
+   "A gecko",
+   "An iguana"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the palace horse that chases Flynn in Tangled?",
+  "a": "Maximus",
+  "w": [
+   "Philippe",
+   "Samson",
+   "Achilles"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What do the floating lights in Tangled celebrate?",
+  "a": "The lost princess's birthday",
+  "w": [
+   "The king's coronation",
+   "The summer solstice",
+   "The end of a war"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who voiced Rapunzel in Tangled?",
+  "a": "Mandy Moore",
+  "w": [
+   "Kristen Bell",
+   "Idina Menzel",
+   "Hilary Duff"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In Frozen, which sister has icy powers?",
+  "a": "Elsa",
+  "w": [
+   "Anna",
+   "Both sisters",
+   "Neither sister"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the snowman in Frozen?",
+  "a": "Olaf",
+  "w": [
+   "Sven",
+   "Marshmallow",
+   "Kristoff"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What kind of animal is Sven in Frozen?",
+  "a": "A reindeer",
+  "w": [
+   "A horse",
+   "A moose",
+   "An elk"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who voiced Elsa in Frozen?",
+  "a": "Idina Menzel",
+  "w": [
+   "Kristen Bell",
+   "Kristen Chenoweth",
+   "Amy Adams"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the kingdom in Frozen?",
+  "a": "Arendelle",
+  "w": [
+   "Corona",
+   "Agrabah",
+   "Atlantica"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which prince turns out to be the villain in Frozen?",
+  "a": "Hans",
+  "w": [
+   "Eric",
+   "Naveen",
+   "Kristoff"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What does Kristoff harvest and sell for a living in Frozen?",
+  "a": "Ice",
+  "w": [
+   "Firewood",
+   "Fish",
+   "Furs"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the giant snow monster Elsa creates in Frozen?",
+  "a": "Marshmallow",
+  "w": [
+   "Snowgies",
+   "Bruni",
+   "Gale"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In Frozen II, what is the name of the fire spirit salamander?",
+  "a": "Bruni",
+  "w": [
+   "Gale",
+   "Pascal",
+   "Nokk"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In Wreck-It Ralph, what is the name of the racing game Vanellope lives in?",
+  "a": "Sugar Rush",
+  "w": [
+   "Candy Kart",
+   "Sweet Speed",
+   "Hero's Duty"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What game is Wreck-It Ralph the villain of?",
+  "a": "Fix-It Felix Jr.",
+  "w": [
+   "Sugar Rush",
+   "Hero's Duty",
+   "Pac-Man"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In Zootopia, what kind of animal is Judy Hopps?",
+  "a": "A rabbit",
+  "w": [
+   "A fox",
+   "A sheep",
+   "A hare"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What kind of animal is Nick Wilde in Zootopia?",
+  "a": "A fox",
+  "w": [
+   "A wolf",
+   "A coyote",
+   "A raccoon"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In Zootopia, what kind of animal works at the DMV, famously slowly?",
+  "a": "A sloth",
+  "w": [
+   "A tortoise",
+   "A snail",
+   "A koala"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who is revealed as the true villain of Zootopia?",
+  "a": "Assistant Mayor Bellwether",
+  "w": [
+   "Mayor Lionheart",
+   "Chief Bogo",
+   "Mr. Big"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In Moana, who voices the demigod Maui?",
+  "a": "Dwayne Johnson",
+  "w": [
+   "Jason Momoa",
+   "Vin Diesel",
+   "Chris Pratt"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What kind of animal is Heihei in Moana?",
+  "a": "A rooster",
+  "w": [
+   "A pig",
+   "A parrot",
+   "A turtle"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What kind of animal is Pua in Moana?",
+  "a": "A pig",
+  "w": [
+   "A dog",
+   "A chicken",
+   "A turtle"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is Maui's magical weapon in Moana?",
+  "a": "A giant fish hook",
+  "w": [
+   "A spear",
+   "A war club",
+   "An oar"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the giant crab in Moana who loves shiny things?",
+  "a": "Tamatoa",
+  "w": [
+   "Te Ka",
+   "Kakamora",
+   "Tala"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the name of the family in Encanto?",
+  "a": "The Madrigals",
+  "w": [
+   "The Riveras",
+   "The Garcias",
+   "The Herreras"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In Encanto, which family member is not supposed to be talked about?",
+  "a": "Bruno",
+  "w": [
+   "Camilo",
+   "Agustín",
+   "Félix"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In Encanto, what is Luisa's gift?",
+  "a": "Super strength",
+  "w": [
+   "Shapeshifting",
+   "Controlling weather",
+   "Super hearing"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In Encanto, what is Isabela's gift?",
+  "a": "Making flowers grow",
+  "w": [
+   "Controlling weather",
+   "Healing with food",
+   "Talking to animals"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In Big Hero 6, what is the name of the inflatable healthcare robot?",
+  "a": "Baymax",
+  "w": [
+   "Wall-E",
+   "Fred",
+   "Tadashi"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In what fictional city does Big Hero 6 take place?",
+  "a": "San Fransokyo",
+  "w": [
+   "Neo Tokyo",
+   "Metroville",
+   "Tokyopolis"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In Raya and the Last Dragon, what is the name of the last dragon?",
+  "a": "Sisu",
+  "w": [
+   "Namaari",
+   "Tuk Tuk",
+   "Mushu"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What was Pixar's first feature-length film?",
+  "a": "Toy Story",
+  "w": [
+   "A Bug's Life",
+   "Monsters, Inc.",
+   "Finding Nemo"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In what year was the original Toy Story released?",
+  "a": "1995",
+  "w": [
+   "1991",
+   "1998",
+   "2001"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who voiced Woody in the Toy Story films?",
+  "a": "Tom Hanks",
+  "w": [
+   "Tim Allen",
+   "Billy Crystal",
+   "Robin Williams"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who voiced Buzz Lightyear in the Toy Story films?",
+  "a": "Tim Allen",
+  "w": [
+   "Tom Hanks",
+   "John Goodman",
+   "Patrick Warburton"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is Buzz Lightyear's famous catchphrase?",
+  "a": "To infinity and beyond",
+  "w": [
+   "Reach for the sky",
+   "Up, up and away",
+   "Live long and prosper"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the boy who owns Woody and Buzz in the first Toy Story films?",
+  "a": "Andy",
+  "w": [
+   "Sid",
+   "Bonnie",
+   "Al"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the toy-torturing neighbor kid in Toy Story?",
+  "a": "Sid",
+  "w": [
+   "Andy",
+   "Al",
+   "Lenny"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the pizza restaurant in Toy Story?",
+  "a": "Pizza Planet",
+  "w": [
+   "Pizza Galaxy",
+   "Space Pizza",
+   "Rocket Pizza"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What do the three-eyed aliens in Toy Story revere as their master?",
+  "a": "The Claw",
+  "w": [
+   "The Rocket",
+   "The Moon",
+   "The Pizza"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of Woody's horse?",
+  "a": "Bullseye",
+  "w": [
+   "Buttercup",
+   "Spirit",
+   "Trixie"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the cowgirl introduced in Toy Story 2?",
+  "a": "Jessie",
+  "w": [
+   "Bo Peep",
+   "Annie",
+   "Bonnie"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What toy store owner steals Woody in Toy Story 2?",
+  "a": "Al McWhiggin",
+  "w": [
+   "Stinky Pete",
+   "Sid Phillips",
+   "Big Baby"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the TV show Woody was originally merchandised from?",
+  "a": "Woody's Roundup",
+  "w": [
+   "Woody's Ranch",
+   "Cowboy Woody Hour",
+   "Sheriff Woody Show"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who is the main villain of Toy Story 3?",
+  "a": "Lotso",
+  "w": [
+   "Stinky Pete",
+   "Zurg",
+   "Big Baby"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What scent does Lotso the bear famously smell like?",
+  "a": "Strawberries",
+  "w": [
+   "Vanilla",
+   "Bubblegum",
+   "Chocolate"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the name of the spork toy Bonnie makes in Toy Story 4?",
+  "a": "Forky",
+  "w": [
+   "Sporky",
+   "Spoony",
+   "Utensil Ulysses"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who voiced Duke Caboom in Toy Story 4?",
+  "a": "Keanu Reeves",
+  "w": [
+   "Ryan Reynolds",
+   "Jim Carrey",
+   "Will Ferrell"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is Buzz Lightyear's archenemy called?",
+  "a": "Emperor Zurg",
+  "w": [
+   "Lord Zarg",
+   "General Zorg",
+   "King Zurgon"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What kind of toy is Hamm in Toy Story?",
+  "a": "A piggy bank",
+  "w": [
+   "A stuffed pig",
+   "A wind-up pig",
+   "A plastic farm animal"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who voiced Mr. Potato Head in the Toy Story films?",
+  "a": "Don Rickles",
+  "w": [
+   "Wallace Shawn",
+   "John Ratzenberger",
+   "Jim Varney"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which actor has had a voice role in every Pixar feature from Toy Story through Onward?",
+  "a": "John Ratzenberger",
+  "w": [
+   "Tom Hanks",
+   "John Goodman",
+   "Wallace Shawn"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In A Bug's Life, what kind of insect is Flik?",
+  "a": "An ant",
+  "w": [
+   "A grasshopper",
+   "A ladybug",
+   "A beetle"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What insects bully the ant colony in A Bug's Life?",
+  "a": "Grasshoppers",
+  "w": [
+   "Wasps",
+   "Beetles",
+   "Locusts"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the grasshopper gang leader in A Bug's Life?",
+  "a": "Hopper",
+  "w": [
+   "Molt",
+   "Thumper",
+   "Slim"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the name of the big blue furry monster in Monsters, Inc.?",
+  "a": "Sulley",
+  "w": [
+   "Mike",
+   "Randall",
+   "Waternoose"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What do monsters collect from children to power Monstropolis in Monsters, Inc.?",
+  "a": "Screams",
+  "w": [
+   "Tears",
+   "Dreams",
+   "Laughs"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What do the monsters call the little girl who enters their world in Monsters, Inc.?",
+  "a": "Boo",
+  "w": [
+   "Kitty",
+   "Mary",
+   "Dot"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who voiced Mike Wazowski?",
+  "a": "Billy Crystal",
+  "w": [
+   "John Goodman",
+   "Steve Buscemi",
+   "Robin Williams"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of Mike Wazowski's girlfriend in Monsters, Inc.?",
+  "a": "Celia",
+  "w": [
+   "Roz",
+   "Abby",
+   "Ruby"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which monster in Monsters, Inc. can turn invisible by camouflaging himself?",
+  "a": "Randall",
+  "w": [
+   "Waternoose",
+   "Fungus",
+   "George"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What university do Mike and Sulley attend in Monsters University?",
+  "a": "Monsters University",
+  "w": [
+   "Fear Tech",
+   "Scare State",
+   "Monstropolis College"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What kind of fish is Nemo?",
+  "a": "A clownfish",
+  "w": [
+   "A tang",
+   "A goldfish",
+   "An angelfish"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What kind of fish is Dory?",
+  "a": "A blue tang",
+  "w": [
+   "A clownfish",
+   "A pufferfish",
+   "An angelfish"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is Dory's main memory problem?",
+  "a": "Short-term memory loss",
+  "w": [
+   "She can't remember faces",
+   "She forgets how to swim",
+   "She can't read"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which city is Nemo taken to in Finding Nemo?",
+  "a": "Sydney",
+  "w": [
+   "Melbourne",
+   "Brisbane",
+   "Perth"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the address Dory memorizes in Finding Nemo?",
+  "a": "P. Sherman, 42 Wallaby Way, Sydney",
+  "w": [
+   "P. Sherman, 24 Wallaby Way, Sydney",
+   "P. Sherwood, 42 Kangaroo Way, Sydney",
+   "P. Sherman, 42 Koala Lane, Sydney"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What kind of animal is Crush in Finding Nemo?",
+  "a": "A sea turtle",
+  "w": [
+   "A shark",
+   "A whale",
+   "A dolphin"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the shark who says fish are friends, not food?",
+  "a": "Bruce",
+  "w": [
+   "Anchor",
+   "Chum",
+   "Jaws"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the dentist's niece in Finding Nemo?",
+  "a": "Darla",
+  "w": [
+   "Bonnie",
+   "Molly",
+   "Penny"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of Nemo's mother, seen at the start of Finding Nemo?",
+  "a": "Coral",
+  "w": [
+   "Pearl",
+   "Shelly",
+   "Marina"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What kind of animal is Hank in Finding Dory?",
+  "a": "An octopus",
+  "w": [
+   "A squid",
+   "A crab",
+   "A stingray"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the family's last name in The Incredibles?",
+  "a": "Parr",
+  "w": [
+   "Parker",
+   "Powers",
+   "Best"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is Mr. Incredible's main superpower?",
+  "a": "Super strength",
+  "w": [
+   "Flight",
+   "Invisibility",
+   "Super speed"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is Elastigirl's power?",
+  "a": "She can stretch her body",
+  "w": [
+   "She can turn invisible",
+   "She can fly",
+   "She can read minds"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Incredibles child has super speed?",
+  "a": "Dash",
+  "w": [
+   "Violet",
+   "Jack-Jack",
+   "Syndrome"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the costume designer in The Incredibles?",
+  "a": "Edna Mode",
+  "w": [
+   "Evelyn Deavor",
+   "Mirage",
+   "Mildred Mode"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What does Edna Mode insist superhero suits should never have?",
+  "a": "Capes",
+  "w": [
+   "Masks",
+   "Pockets",
+   "Gloves"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of Mr. Incredible's best friend who has ice powers?",
+  "a": "Frozone",
+  "w": [
+   "Iceman",
+   "Chill",
+   "Snowblind"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What was Syndrome's superhero fan name as a boy?",
+  "a": "IncrediBoy",
+  "w": [
+   "Buddy Blast",
+   "Kid Incredible",
+   "Rocket Boy"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who directed The Incredibles?",
+  "a": "Brad Bird",
+  "w": [
+   "John Lasseter",
+   "Pete Docter",
+   "Andrew Stanton"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the race number of Lightning McQueen?",
+  "a": "95",
+  "w": [
+   "43",
+   "86",
+   "51"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the small desert town in Cars?",
+  "a": "Radiator Springs",
+  "w": [
+   "Carburetor Canyon",
+   "Piston Peak",
+   "Tailpipe Junction"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What kind of vehicle is Mater in Cars?",
+  "a": "A tow truck",
+  "w": [
+   "A fire truck",
+   "A pickup truck",
+   "A school bus"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who voiced Doc Hudson in Cars?",
+  "a": "Paul Newman",
+  "w": [
+   "Robert Redford",
+   "Clint Eastwood",
+   "Gene Hackman"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What major racing trophy is Lightning McQueen chasing in Cars?",
+  "a": "The Piston Cup",
+  "w": [
+   "The Golden Gear",
+   "The Dinoco Cup",
+   "The Lugnut Trophy"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In Ratatouille, what is the name of the rat who wants to be a chef?",
+  "a": "Remy",
+  "w": [
+   "Emile",
+   "Django",
+   "Linguini"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the famous motto of chef Gusteau in Ratatouille?",
+  "a": "Anyone can cook",
+  "w": [
+   "Cook with love",
+   "Follow your nose",
+   "Taste everything"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In which city is Ratatouille set?",
+  "a": "Paris",
+  "w": [
+   "Lyon",
+   "Marseille",
+   "Rome"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the stern food critic in Ratatouille?",
+  "a": "Anton Ego",
+  "w": [
+   "Skinner",
+   "Gusteau",
+   "Colette"
+  ],
+  "d": 2
+ },
+ {
+  "q": "How does Remy control Linguini's cooking in Ratatouille?",
+  "a": "By pulling his hair",
+  "w": [
+   "By whispering in his ear",
+   "By using a remote",
+   "By tapping his shoulder"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What does WALL-E do as his job on Earth?",
+  "a": "Compacts trash",
+  "w": [
+   "Plants trees",
+   "Fixes ships",
+   "Delivers mail"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the sleek robot WALL-E falls in love with?",
+  "a": "EVE",
+  "w": [
+   "AUTO",
+   "MO",
+   "VAL"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What green object does EVE bring back to the Axiom in WALL-E?",
+  "a": "A plant",
+  "w": [
+   "An emerald",
+   "A frog",
+   "A leaf-shaped key"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In Up, what does Carl attach to his house to make it fly?",
+  "a": "Balloons",
+  "w": [
+   "A propeller",
+   "Rockets",
+   "Kites"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the young Wilderness Explorer in Up?",
+  "a": "Russell",
+  "w": [
+   "Kevin",
+   "Dug",
+   "Charles"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the talking dog in Up?",
+  "a": "Dug",
+  "w": [
+   "Doug",
+   "Alpha",
+   "Beta"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the giant colorful bird in Up?",
+  "a": "Kevin",
+  "w": [
+   "Russell",
+   "Kiki",
+   "Paradise"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Where do Carl and Ellie dream of traveling in Up?",
+  "a": "Paradise Falls",
+  "w": [
+   "Angel Falls",
+   "Victoria Falls",
+   "Iguazu Falls"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of Carl's explorer hero turned villain in Up?",
+  "a": "Charles Muntz",
+  "w": [
+   "Charles Lindbergh",
+   "Carl Fredricksen",
+   "Alpha Muntz"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In Brave, what does Princess Merida's mother turn into?",
+  "a": "A bear",
+  "w": [
+   "A wolf",
+   "A horse",
+   "A raven"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In which country is Brave set?",
+  "a": "Scotland",
+  "w": [
+   "Ireland",
+   "Wales",
+   "Norway"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What weapon is Merida famously skilled with?",
+  "a": "A bow and arrows",
+  "w": [
+   "A sword",
+   "A spear",
+   "A crossbow"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In Inside Out, which emotion is voiced by Amy Poehler?",
+  "a": "Joy",
+  "w": [
+   "Anger",
+   "Fear",
+   "Disgust"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the girl whose mind is the setting of Inside Out?",
+  "a": "Riley",
+  "w": [
+   "Lily",
+   "Ruby",
+   "Rachel"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who is Riley's imaginary friend in Inside Out?",
+  "a": "Bing Bong",
+  "w": [
+   "Bingo",
+   "Pink Elephant",
+   "Bong Bing"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which emotion is introduced as a new character in Inside Out 2?",
+  "a": "Anxiety",
+  "w": [
+   "Guilt",
+   "Hope",
+   "Pride"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What color is the character Disgust in Inside Out?",
+  "a": "Green",
+  "w": [
+   "Purple",
+   "Red",
+   "Blue"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In Coco, what instrument does Miguel want to play?",
+  "a": "Guitar",
+  "w": [
+   "Trumpet",
+   "Violin",
+   "Accordion"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What holiday is central to the story of Coco?",
+  "a": "Día de los Muertos",
+  "w": [
+   "Cinco de Mayo",
+   "Christmas",
+   "Las Posadas"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of Miguel's dog in Coco?",
+  "a": "Dante",
+  "w": [
+   "Pepita",
+   "Diego",
+   "Chico"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who is revealed as the villain in Coco?",
+  "a": "Ernesto de la Cruz",
+  "w": [
+   "Héctor",
+   "Abuelita",
+   "Chicharrón"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In Soul, what is Joe Gardner's career passion?",
+  "a": "Jazz piano",
+  "w": [
+   "Classical violin",
+   "Teaching science",
+   "Stand-up comedy"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In Luca, what are Luca and Alberto secretly?",
+  "a": "Sea monsters",
+  "w": [
+   "Mermaids",
+   "Ghosts",
+   "Dolphins"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In Luca, what vehicle do the boys dream of owning?",
+  "a": "A Vespa scooter",
+  "w": [
+   "A sailboat",
+   "A bicycle",
+   "A race car"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In Turning Red, what does Mei turn into when she gets emotional?",
+  "a": "A giant red panda",
+  "w": [
+   "A fox",
+   "A red dragon",
+   "A bear"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In which city is Turning Red set?",
+  "a": "Toronto",
+  "w": [
+   "Vancouver",
+   "San Francisco",
+   "Seattle"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In Elemental, what element is the main character Ember?",
+  "a": "Fire",
+  "w": [
+   "Water",
+   "Air",
+   "Earth"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In Onward, the brothers try to bring back their father for how long?",
+  "a": "One day",
+  "w": [
+   "One hour",
+   "One week",
+   "One year"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the name of Mickey Mouse's girlfriend?",
+  "a": "Minnie Mouse",
+  "w": [
+   "Daisy Duck",
+   "Clarabelle Cow",
+   "Molly Mouse"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of Donald Duck's girlfriend?",
+  "a": "Daisy Duck",
+  "w": [
+   "Minnie Mouse",
+   "Clarabelle Cow",
+   "Della Duck"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What kind of animal is Pluto?",
+  "a": "A dog",
+  "w": [
+   "A cat",
+   "A cow",
+   "A horse"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What are the names of Donald Duck's three nephews?",
+  "a": "Huey, Dewey, and Louie",
+  "w": [
+   "Huey, Dewey, and Larry",
+   "Hughie, Danny, and Louie",
+   "Moe, Larry, and Curly"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of Donald Duck's wealthy Scottish uncle?",
+  "a": "Scrooge McDuck",
+  "w": [
+   "Ludwig Von Drake",
+   "Gladstone Gander",
+   "Angus McDuck"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What are the names of Disney's two mischievous chipmunks?",
+  "a": "Chip and Dale",
+  "w": [
+   "Alvin and Simon",
+   "Jaq and Gus",
+   "Chip and Dash"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What 1928 cartoon is credited with Mickey Mouse's first released appearance with synchronized sound?",
+  "a": "Steamboat Willie",
+  "w": [
+   "Plane Crazy",
+   "The Gallopin' Gaucho",
+   "Fantasia"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What was the name of the lucky rabbit Walt Disney created before Mickey Mouse?",
+  "a": "Oswald",
+  "w": [
+   "Peter",
+   "Thumper",
+   "Roger"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which animator co-created Mickey Mouse with Walt Disney?",
+  "a": "Ub Iwerks",
+  "w": [
+   "Ward Kimball",
+   "Milt Kahl",
+   "Chuck Jones"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who originally provided the voice of Mickey Mouse?",
+  "a": "Walt Disney",
+  "w": [
+   "Ub Iwerks",
+   "Clarence Nash",
+   "Mel Blanc"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What was the name of Walt Disney's brother and business partner?",
+  "a": "Roy",
+  "w": [
+   "Ray",
+   "Elias",
+   "Herbert"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In which U.S. state was Walt Disney born?",
+  "a": "Illinois",
+  "w": [
+   "Missouri",
+   "California",
+   "Kansas"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In which Missouri town did Walt Disney spend part of his childhood on a farm?",
+  "a": "Marceline",
+  "w": [
+   "Hannibal",
+   "Branson",
+   "Joplin"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Mickey Mouse was almost named what, before Walt's wife suggested Mickey?",
+  "a": "Mortimer",
+  "w": [
+   "Marvin",
+   "Milton",
+   "Morris"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In which U.S. state is Disneyland located?",
+  "a": "California",
+  "w": [
+   "Florida",
+   "Nevada",
+   "Texas"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In what year did Disneyland open?",
+  "a": "1955",
+  "w": [
+   "1949",
+   "1962",
+   "1971"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In what year did Walt Disney World's Magic Kingdom open?",
+  "a": "1971",
+  "w": [
+   "1965",
+   "1955",
+   "1982"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Near which Florida city is Walt Disney World located?",
+  "a": "Orlando",
+  "w": [
+   "Miami",
+   "Tampa",
+   "Jacksonville"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Walt Disney World park features the giant geodesic sphere Spaceship Earth?",
+  "a": "EPCOT",
+  "w": [
+   "Magic Kingdom",
+   "Hollywood Studios",
+   "Animal Kingdom"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the iconic giant tree at the center of Disney's Animal Kingdom?",
+  "a": "The Tree of Life",
+  "w": [
+   "The Great Banyan",
+   "The Swiss Family Treehouse",
+   "Pride Rock Tree"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What castle stands at the center of the Magic Kingdom in Florida?",
+  "a": "Cinderella Castle",
+  "w": [
+   "Sleeping Beauty Castle",
+   "Belle's Castle",
+   "Arendelle Castle"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What castle stands at the center of Disneyland in California?",
+  "a": "Sleeping Beauty Castle",
+  "w": [
+   "Cinderella Castle",
+   "Snow White's Castle",
+   "Rapunzel's Tower"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In which Asian city did the first Disney park outside the United States open in 1983?",
+  "a": "Tokyo",
+  "w": [
+   "Hong Kong",
+   "Shanghai",
+   "Singapore"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Disneyland Paris is located in which country?",
+  "a": "France",
+  "w": [
+   "Belgium",
+   "Switzerland",
+   "Germany"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Disney ride sends guests through a boat tour featuring dolls from around the world?",
+  "a": "It's a Small World",
+  "w": [
+   "Pirates of the Caribbean",
+   "Jungle Cruise",
+   "Splash Mountain"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Disney park attraction later inspired a blockbuster film franchise starring Johnny Depp?",
+  "a": "Pirates of the Caribbean",
+  "w": [
+   "The Haunted Mansion",
+   "Jungle Cruise",
+   "Tower of Terror"
+  ],
+  "d": 2
+ },
+ {
+  "q": "How many ghosts are said to haunt Disney's Haunted Mansion?",
+  "a": "999",
+  "w": [
+   "666",
+   "100",
+   "1,001"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Disney attraction features a fictional plunging elevator in a haunted Hollywood hotel?",
+  "a": "The Twilight Zone Tower of Terror",
+  "w": [
+   "Space Mountain",
+   "Expedition Everest",
+   "The Haunted Mansion"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Disney attraction is a roller coaster in the dark themed to outer space?",
+  "a": "Space Mountain",
+  "w": [
+   "Big Thunder Mountain",
+   "Matterhorn Bobsleds",
+   "Test Track"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Disneyland attraction is a bobsled coaster modeled after a Swiss peak?",
+  "a": "Matterhorn Bobsleds",
+  "w": [
+   "Expedition Everest",
+   "Big Thunder Mountain",
+   "Splash Mountain"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In the 2019 live-action Aladdin, who played the Genie?",
+  "a": "Will Smith",
+  "w": [
+   "Dwayne Johnson",
+   "Eddie Murphy",
+   "Jamie Foxx"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who played Belle in the 2017 live-action Beauty and the Beast?",
+  "a": "Emma Watson",
+  "w": [
+   "Emma Stone",
+   "Lily James",
+   "Keira Knightley"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who played Maleficent in the 2014 film Maleficent?",
+  "a": "Angelina Jolie",
+  "w": [
+   "Charlize Theron",
+   "Cate Blanchett",
+   "Nicole Kidman"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who played Cruella de Vil in the 2021 film Cruella?",
+  "a": "Emma Stone",
+  "w": [
+   "Glenn Close",
+   "Emma Thompson",
+   "Margot Robbie"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who played Cruella de Vil in the 1996 live-action 101 Dalmatians?",
+  "a": "Glenn Close",
+  "w": [
+   "Meryl Streep",
+   "Emma Thompson",
+   "Helen Mirren"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who played Cinderella in Disney's 2015 live-action Cinderella?",
+  "a": "Lily James",
+  "w": [
+   "Emma Watson",
+   "Anne Hathaway",
+   "Keira Knightley"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who played Ariel in the 2023 live-action The Little Mermaid?",
+  "a": "Halle Bailey",
+  "w": [
+   "Zendaya",
+   "Chloe Bailey",
+   "Brie Larson"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who played Mary Poppins in Mary Poppins Returns (2018)?",
+  "a": "Emily Blunt",
+  "w": [
+   "Julie Andrews",
+   "Anne Hathaway",
+   "Amy Adams"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who played Mary Poppins in the 1964 film?",
+  "a": "Julie Andrews",
+  "w": [
+   "Audrey Hepburn",
+   "Judy Garland",
+   "Debbie Reynolds"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In Mary Poppins (1964), what is Bert's job in the famous rooftop number?",
+  "a": "Chimney sweep",
+  "w": [
+   "Lamplighter",
+   "Painter",
+   "Banker"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What object does Mary Poppins use to float through the air?",
+  "a": "An umbrella",
+  "w": [
+   "A kite",
+   "A broom",
+   "A carpet"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which 1964 Disney film won Julie Andrews the Oscar for Best Actress?",
+  "a": "Mary Poppins",
+  "w": [
+   "The Sound of Music",
+   "Bedknobs and Broomsticks",
+   "Pollyanna"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In The Lion King, which two characters sing about having no worries?",
+  "a": "Timon and Pumbaa",
+  "w": [
+   "Simba and Nala",
+   "Zazu and Rafiki",
+   "Scar and the hyenas"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In Aladdin, which character sings about being a friend like no other?",
+  "a": "The Genie",
+  "w": [
+   "Aladdin",
+   "Jasmine",
+   "Iago"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In Beauty and the Beast, which character sings the song welcoming Belle to dinner?",
+  "a": "Lumiere",
+  "w": [
+   "Cogsworth",
+   "Mrs. Potts",
+   "Chip"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In Beauty and the Beast, who sings the title song as the couple dances?",
+  "a": "Mrs. Potts",
+  "w": [
+   "Belle",
+   "Lumiere",
+   "The Beast"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In The Little Mermaid, which character sings about life being better under the sea?",
+  "a": "Sebastian",
+  "w": [
+   "Ariel",
+   "Flounder",
+   "King Triton"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Frozen character sings about longing to experience summer?",
+  "a": "Olaf",
+  "w": [
+   "Anna",
+   "Kristoff",
+   "Sven"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In Moana, which character sings the song You're Welcome?",
+  "a": "Maui",
+  "w": [
+   "Moana",
+   "Tamatoa",
+   "Gramma Tala"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In Moana, which character sings the song Shiny?",
+  "a": "Tamatoa",
+  "w": [
+   "Maui",
+   "Moana",
+   "Heihei"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who composed the songs for Encanto?",
+  "a": "Lin-Manuel Miranda",
+  "w": [
+   "Alan Menken",
+   "Robert Lopez",
+   "Randy Newman"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who wrote and sang You've Got a Friend in Me for Toy Story?",
+  "a": "Randy Newman",
+  "w": [
+   "Phil Collins",
+   "Elton John",
+   "Billy Joel"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who wrote the songs for The Lion King (1994) with lyricist Tim Rice?",
+  "a": "Elton John",
+  "w": [
+   "Phil Collins",
+   "Alan Menken",
+   "Hans Zimmer"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which composer wrote the music for The Little Mermaid, Beauty and the Beast, and Aladdin?",
+  "a": "Alan Menken",
+  "w": [
+   "Hans Zimmer",
+   "Randy Newman",
+   "John Williams"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which husband-and-wife team wrote the songs for Frozen?",
+  "a": "Kristen Anderson-Lopez and Robert Lopez",
+  "w": [
+   "Benj Pasek and Justin Paul",
+   "Carole King and Gerry Goffin",
+   "Marilyn and Alan Bergman"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who voiced Anna in Frozen?",
+  "a": "Kristen Bell",
+  "w": [
+   "Idina Menzel",
+   "Mandy Moore",
+   "Anna Kendrick"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who voiced Jafar's parrot Iago in Aladdin (1992)?",
+  "a": "Gilbert Gottfried",
+  "w": [
+   "Danny DeVito",
+   "Joe Pesci",
+   "Jon Lovitz"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who voiced Scar in the 1994 Lion King?",
+  "a": "Jeremy Irons",
+  "w": [
+   "Alan Rickman",
+   "Ian McKellen",
+   "Tim Curry"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who voiced Dory in Finding Nemo?",
+  "a": "Ellen DeGeneres",
+  "w": [
+   "Rosie O'Donnell",
+   "Megan Mullally",
+   "Lisa Kudrow"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who voiced Marlin in Finding Nemo?",
+  "a": "Albert Brooks",
+  "w": [
+   "Billy Crystal",
+   "Steve Martin",
+   "Ray Romano"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who voiced Sulley in Monsters, Inc.?",
+  "a": "John Goodman",
+  "w": [
+   "Billy Crystal",
+   "James Earl Jones",
+   "John Candy"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who voiced Lightning McQueen in Cars?",
+  "a": "Owen Wilson",
+  "w": [
+   "Larry the Cable Guy",
+   "Ben Stiller",
+   "Luke Wilson"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who voiced Mater in Cars?",
+  "a": "Larry the Cable Guy",
+  "w": [
+   "Owen Wilson",
+   "Jeff Foxworthy",
+   "Bill Engvall"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which company did Disney acquire in 2006 that produced Toy Story?",
+  "a": "Pixar",
+  "w": [
+   "DreamWorks",
+   "Blue Sky Studios",
+   "Lucasfilm"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who was Pixar's major early investor and CEO who was also Apple's co-founder?",
+  "a": "Steve Jobs",
+  "w": [
+   "Steve Wozniak",
+   "Bill Gates",
+   "Larry Ellison"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who directed the original Toy Story?",
+  "a": "John Lasseter",
+  "w": [
+   "Ed Catmull",
+   "Pete Docter",
+   "Brad Bird"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the name of the little desk lamp in Pixar's logo?",
+  "a": "Luxo Jr.",
+  "w": [
+   "Lumi",
+   "Pixie",
+   "Lampy"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Pixar film was the first animated film since Beauty and the Beast to earn a Best Picture nomination?",
+  "a": "Up",
+  "w": [
+   "Toy Story 3",
+   "WALL-E",
+   "Finding Nemo"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the yellow delivery truck that appears in many Pixar films as an Easter egg?",
+  "a": "The Pizza Planet truck",
+  "w": [
+   "The Dinoco truck",
+   "The Mail truck",
+   "The Gusteau truck"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What are the hidden numbers often seen in Pixar films as a reference to a CalArts classroom?",
+  "a": "A113",
+  "w": [
+   "B52",
+   "C3PO",
+   "R2D2"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In Enchanted (2007), who plays the cartoon princess who comes to New York?",
+  "a": "Amy Adams",
+  "w": [
+   "Kristin Chenoweth",
+   "Anne Hathaway",
+   "Kristen Bell"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What 1988 film mixed live action and animation and featured Jessica Rabbit?",
+  "a": "Who Framed Roger Rabbit",
+  "w": [
+   "Space Jam",
+   "Cool World",
+   "Mary Poppins"
+  ],
+  "d": 2
+ }
+]

@@ -1,0 +1,3252 @@
+[
+ {
+  "q": "What is the capital of Nevada?",
+  "a": "Carson City",
+  "w": [
+   "Reno",
+   "Las Vegas",
+   "Henderson"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Nevada's most common nickname references which metal?",
+  "a": "Silver",
+  "w": [
+   "Gold",
+   "Copper",
+   "Lead"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Nevada became a state during which war?",
+  "a": "The Civil War",
+  "w": [
+   "The Mexican-American War",
+   "The Spanish-American War",
+   "The War of 1812"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In what year did Nevada become a state?",
+  "a": "1864",
+  "w": [
+   "1850",
+   "1876",
+   "1890"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What two-word phrase appears on Nevada's state flag?",
+  "a": "Battle Born",
+  "w": [
+   "Silver Forever",
+   "Westward Ho",
+   "Desert Strong"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Hoover Dam holds back the water of which lake?",
+  "a": "Lake Mead",
+  "w": [
+   "Lake Powell",
+   "Lake Havasu",
+   "Lake Tahoe"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Hoover Dam was built on which river?",
+  "a": "Colorado River",
+  "w": [
+   "Snake River",
+   "Green River",
+   "Virgin River"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which president dedicated Hoover Dam in 1935?",
+  "a": "Franklin D. Roosevelt",
+  "w": [
+   "Herbert Hoover",
+   "Calvin Coolidge",
+   "Harry Truman"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Hoover Dam straddles the border between Nevada and which state?",
+  "a": "Arizona",
+  "w": [
+   "California",
+   "Utah",
+   "New Mexico"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Nevada town was built in the 1930s to house Hoover Dam workers?",
+  "a": "Boulder City",
+  "w": [
+   "Henderson",
+   "Searchlight",
+   "Mesquite"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Before Congress restored the name Hoover Dam in 1947, it was widely known as what?",
+  "a": "Boulder Dam",
+  "w": [
+   "Mead Dam",
+   "Colorado Dam",
+   "Silver Dam"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What type of dam is Hoover Dam?",
+  "a": "Arch-gravity",
+  "w": [
+   "Earth-fill",
+   "Buttress",
+   "Rockfill"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The 2010 bridge beside Hoover Dam honors Gov. Mike O'Callaghan and which NFL player turned soldier?",
+  "a": "Pat Tillman",
+  "w": [
+   "Bob Kalsu",
+   "Rocky Bleier",
+   "Don Steinbrunner"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What does 'Las Vegas' mean in Spanish?",
+  "a": "The Meadows",
+  "w": [
+   "The Valleys",
+   "The Springs",
+   "The Sands"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In what year was Las Vegas founded as a railroad town?",
+  "a": "1905",
+  "w": [
+   "1931",
+   "1864",
+   "1946"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Las Vegas was founded on a railroad linking Los Angeles with which city?",
+  "a": "Salt Lake City",
+  "w": [
+   "Phoenix",
+   "Denver",
+   "Reno"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In 1855, which group built the first non-Native settlement, a fort, in Las Vegas?",
+  "a": "Mormon missionaries",
+  "w": [
+   "Spanish priests",
+   "The U.S. Army",
+   "Gold miners"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In what year did Nevada legalize casino gambling?",
+  "a": "1931",
+  "w": [
+   "1905",
+   "1946",
+   "1955"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which mobster opened the Flamingo hotel on the Las Vegas Strip in 1946?",
+  "a": "Bugsy Siegel",
+  "w": [
+   "Al Capone",
+   "John Dillinger",
+   "Baby Face Nelson"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Opened in 1941, what was the very first resort on what became the Las Vegas Strip?",
+  "a": "El Rancho Vegas",
+  "w": [
+   "The Flamingo",
+   "The Sahara",
+   "The Sands"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Most of the Las Vegas Strip is not in Las Vegas city limits, but in which unincorporated town?",
+  "a": "Paradise",
+  "w": [
+   "Henderson",
+   "North Las Vegas",
+   "Boulder City"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the official name of the street known as the Las Vegas Strip?",
+  "a": "Las Vegas Boulevard",
+  "w": [
+   "Fremont Street",
+   "Flamingo Road",
+   "Sahara Avenue"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Las Vegas resort features a half-scale replica of the Eiffel Tower?",
+  "a": "Paris Las Vegas",
+  "w": [
+   "The Venetian",
+   "Bellagio",
+   "Caesars Palace"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Las Vegas resort is famous for its dancing fountains set to music?",
+  "a": "Bellagio",
+  "w": [
+   "Wynn",
+   "The Mirage",
+   "Aria"
+  ],
+  "d": 1
+ },
+ {
+  "q": "At which Las Vegas resort can you ride a gondola along indoor canals?",
+  "a": "The Venetian",
+  "w": [
+   "Bellagio",
+   "Paris Las Vegas",
+   "Luxor"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Las Vegas resort is shaped like a giant pyramid?",
+  "a": "Luxor",
+  "w": [
+   "Excalibur",
+   "Mandalay Bay",
+   "MGM Grand"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Las Vegas resort is themed on ancient Rome?",
+  "a": "Caesars Palace",
+  "w": [
+   "The Venetian",
+   "Excalibur",
+   "Bellagio"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Las Vegas resort has a roller coaster that winds around a mini Manhattan skyline?",
+  "a": "New York-New York",
+  "w": [
+   "The STRAT",
+   "Circus Circus",
+   "Sahara"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Steve Wynn resort, opened in 1989 with an erupting volcano, kicked off the megaresort era?",
+  "a": "The Mirage",
+  "w": [
+   "Treasure Island",
+   "Bellagio",
+   "Wynn Las Vegas"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The Las Vegas observation tower now called The STRAT was originally named what?",
+  "a": "Stratosphere",
+  "w": [
+   "Skyview",
+   "Apex",
+   "Pinnacle"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Opened in 1906, which downtown Las Vegas hotel is the city's oldest still operating?",
+  "a": "Golden Gate",
+  "w": [
+   "Golden Nugget",
+   "El Cortez",
+   "Binion's"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The World Series of Poker began in 1970 at which downtown Las Vegas casino?",
+  "a": "Binion's Horseshoe",
+  "w": [
+   "Golden Nugget",
+   "Stardust",
+   "Sahara"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which downtown Las Vegas street is covered by a giant LED canopy?",
+  "a": "Fremont Street",
+  "w": [
+   "Main Street",
+   "Charleston Boulevard",
+   "Boulder Highway"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the nickname of the waving neon cowboy sign in downtown Las Vegas?",
+  "a": "Vegas Vic",
+  "w": [
+   "Vegas Vern",
+   "Neon Ned",
+   "Lucky Larry"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The Mob Museum in downtown Las Vegas is housed in a former what?",
+  "a": "Federal courthouse and post office",
+  "w": [
+   "Casino",
+   "Train depot",
+   "Bank"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Elvis and Priscilla Presley were married in 1967 at which Las Vegas hotel?",
+  "a": "The Aladdin",
+  "w": [
+   "The Sahara",
+   "The Flamingo",
+   "The Riviera"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The Rat Pack famously performed in the 1960s at which casino's Copa Room?",
+  "a": "The Sands",
+  "w": [
+   "The Desert Inn",
+   "The Stardust",
+   "The Sahara"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which reclusive billionaire bought the Desert Inn in 1967 rather than leave his penthouse?",
+  "a": "Howard Hughes",
+  "w": [
+   "J. Paul Getty",
+   "Kirk Kerkorian",
+   "Steve Wynn"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which magic duo was famous for its white tigers at The Mirage?",
+  "a": "Siegfried & Roy",
+  "w": [
+   "Penn & Teller",
+   "Criss & Angel",
+   "Burton & King"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the title of Cirque du Soleil's water-based show at the Bellagio?",
+  "a": "O",
+  "w": [
+   "KA",
+   "Mystere",
+   "LOVE"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The Colosseum at Caesars Palace was built in 2003 for which singer's residency?",
+  "a": "Celine Dion",
+  "w": [
+   "Elton John",
+   "Britney Spears",
+   "Cher"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which entertainer is widely known as 'Mr. Las Vegas'?",
+  "a": "Wayne Newton",
+  "w": [
+   "Frank Sinatra",
+   "Dean Martin",
+   "Liberace"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which band opened the Sphere in Las Vegas with a residency in 2023?",
+  "a": "U2",
+  "w": [
+   "Coldplay",
+   "The Eagles",
+   "The Rolling Stones"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What NHL team plays in Las Vegas?",
+  "a": "Vegas Golden Knights",
+  "w": [
+   "Vegas Vipers",
+   "Las Vegas Aviators",
+   "Las Vegas Lights"
+  ],
+  "d": 1
+ },
+ {
+  "q": "The Golden Knights reached the Stanley Cup Final in their first season. Who beat them?",
+  "a": "Washington Capitals",
+  "w": [
+   "Pittsburgh Penguins",
+   "Tampa Bay Lightning",
+   "St. Louis Blues"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In what year did the Vegas Golden Knights win their first Stanley Cup?",
+  "a": "2023",
+  "w": [
+   "2018",
+   "2021",
+   "2024"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The Raiders moved to Las Vegas in 2020 from which city?",
+  "a": "Oakland",
+  "w": [
+   "Los Angeles",
+   "San Diego",
+   "St. Louis"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Las Vegas pro team plays in the WNBA?",
+  "a": "Las Vegas Aces",
+  "w": [
+   "Las Vegas Vipers",
+   "Las Vegas Lights",
+   "Las Vegas Aviators"
+  ],
+  "d": 1
+ },
+ {
+  "q": "UNLV's basketball team is known as the Runnin' what?",
+  "a": "Rebels",
+  "w": [
+   "Utes",
+   "Wolves",
+   "Miners"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which coach led UNLV to the 1990 NCAA basketball championship?",
+  "a": "Jerry Tarkanian",
+  "w": [
+   "Rick Pitino",
+   "Bob Knight",
+   "Lute Olson"
+  ],
+  "d": 2
+ },
+ {
+  "q": "UNLV won the 1990 NCAA title game by 30 points over which team?",
+  "a": "Duke",
+  "w": [
+   "Kansas",
+   "Georgetown",
+   "North Carolina"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The University of Nevada, Reno's teams are known as the what?",
+  "a": "Wolf Pack",
+  "w": [
+   "Rebels",
+   "Miners",
+   "Broncos"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which major rodeo championship is held every December in Las Vegas?",
+  "a": "National Finals Rodeo",
+  "w": [
+   "Calgary Stampede",
+   "Cheyenne Frontier Days",
+   "Pendleton Round-Up"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which tennis great with eight Grand Slam singles titles grew up in Las Vegas?",
+  "a": "Andre Agassi",
+  "w": [
+   "Pete Sampras",
+   "Jim Courier",
+   "Michael Chang"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Las Vegas native was the 2015 National League MVP with Washington?",
+  "a": "Bryce Harper",
+  "w": [
+   "Paul Goldschmidt",
+   "Mike Trout",
+   "Christian Yelich"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Hall of Fame pitcher Greg Maddux went to high school in which city?",
+  "a": "Las Vegas",
+  "w": [
+   "Phoenix",
+   "Reno",
+   "Salt Lake City"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which rock band behind 'Mr. Brightside' formed in Las Vegas?",
+  "a": "The Killers",
+  "w": [
+   "The Strokes",
+   "Kings of Leon",
+   "Fall Out Boy"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Las Vegas's main airport was renamed in 2021 for which Nevada senator?",
+  "a": "Harry Reid",
+  "w": [
+   "Pat McCarran",
+   "Paul Laxalt",
+   "Richard Bryan"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In the 1950s, Las Vegas tourists could watch mushroom clouds from tests at which site?",
+  "a": "Nevada Test Site",
+  "w": [
+   "White Sands",
+   "Los Alamos",
+   "Hanford"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Area 51 sits beside which dry lake bed?",
+  "a": "Groom Lake",
+  "w": [
+   "Pyramid Lake",
+   "Walker Lake",
+   "Mono Lake"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Nevada road is officially nicknamed the 'Extraterrestrial Highway'?",
+  "a": "State Route 375",
+  "w": [
+   "U.S. Route 50",
+   "Interstate 15",
+   "U.S. Route 93"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Nevada highway was dubbed 'The Loneliest Road in America'?",
+  "a": "U.S. Route 50",
+  "w": [
+   "Interstate 80",
+   "U.S. Route 95",
+   "U.S. Route 6"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The Joshua tree, common in the desert around Las Vegas, is actually a type of what?",
+  "a": "Yucca",
+  "w": [
+   "Cactus",
+   "Palm",
+   "Pine"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What are the stacked, neon-painted boulders south of Las Vegas called?",
+  "a": "Seven Magic Mountains",
+  "w": [
+   "Stone Rainbow",
+   "Desert Totems",
+   "Neon Cairns"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the tallest peak in the Spring Mountains near Las Vegas?",
+  "a": "Mount Charleston",
+  "w": [
+   "Boundary Peak",
+   "Wheeler Peak",
+   "Frenchman Mountain"
+  ],
+  "d": 2
+ },
+ {
+  "q": "About 90% of Las Vegas's water comes from where?",
+  "a": "Lake Mead",
+  "w": [
+   "Underground aquifers",
+   "Lake Tahoe",
+   "The Truckee River"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which red-sandstone park is Nevada's oldest state park?",
+  "a": "Valley of Fire",
+  "w": [
+   "Cathedral Gorge",
+   "Berlin-Ichthyosaur",
+   "Spring Valley"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is Nevada's state fossil?",
+  "a": "Ichthyosaur",
+  "w": [
+   "Allosaurus",
+   "Triceratops",
+   "Mammoth"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is Nevada's state animal?",
+  "a": "Desert bighorn sheep",
+  "w": [
+   "Coyote",
+   "Jackrabbit",
+   "Pronghorn"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is Nevada's state flower?",
+  "a": "Sagebrush",
+  "w": [
+   "Sego lily",
+   "Syringa",
+   "Indian paintbrush"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the title of Nevada's official state song?",
+  "a": "Home Means Nevada",
+  "w": [
+   "Nevada Forever",
+   "Battle Born",
+   "Silver Sands"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What does the Spanish word 'Nevada' mean?",
+  "a": "Snow-covered",
+  "w": [
+   "Dry land",
+   "Silver mountain",
+   "High desert"
+  ],
+  "d": 2
+ },
+ {
+  "q": "By average precipitation, which is the driest U.S. state?",
+  "a": "Nevada",
+  "w": [
+   "Arizona",
+   "Utah",
+   "New Mexico"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which is Nevada's most populous county?",
+  "a": "Clark County",
+  "w": [
+   "Washoe County",
+   "Carson City",
+   "Elko County"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is Nevada's second-largest city by population?",
+  "a": "Henderson",
+  "w": [
+   "Reno",
+   "Sparks",
+   "Carson City"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which city calls itself 'The Biggest Little City in the World'?",
+  "a": "Reno",
+  "w": [
+   "Carson City",
+   "Elko",
+   "Boise"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Lake Tahoe is shared by Nevada and which state?",
+  "a": "California",
+  "w": [
+   "Oregon",
+   "Utah",
+   "Idaho"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Lake Tahoe is the second-deepest lake in the U.S. Which is the deepest?",
+  "a": "Crater Lake",
+  "w": [
+   "Lake Superior",
+   "Lake Chelan",
+   "Lake Pend Oreille"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The Truckee River flows out of Lake Tahoe and ends in which lake?",
+  "a": "Pyramid Lake",
+  "w": [
+   "Walker Lake",
+   "Lake Mead",
+   "Honey Lake"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Nevada lake, named for a rock formation, is home to the Lahontan cutthroat trout?",
+  "a": "Pyramid Lake",
+  "w": [
+   "Walker Lake",
+   "Washoe Lake",
+   "Lake Mohave"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which river crosses northern Nevada and disappears into a desert 'sink'?",
+  "a": "Humboldt River",
+  "w": [
+   "Virgin River",
+   "Owyhee River",
+   "Bear River"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What was the name of the huge Ice Age lake that covered much of western Nevada?",
+  "a": "Lake Lahontan",
+  "w": [
+   "Lake Bonneville",
+   "Lake Missoula",
+   "Lake Agassiz"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What makes the rivers of the Great Basin unusual?",
+  "a": "None of them reach the ocean",
+  "w": [
+   "They all flow north",
+   "They run underground all year",
+   "They freeze solid every winter"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the highest point in Nevada?",
+  "a": "Boundary Peak",
+  "w": [
+   "Wheeler Peak",
+   "Mount Charleston",
+   "Mount Rose"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which national park lies entirely within Nevada?",
+  "a": "Great Basin",
+  "w": [
+   "Capitol Reef",
+   "Bryce Canyon",
+   "Pinnacles"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Great Basin National Park is famous for some of the oldest living trees on Earth. What kind?",
+  "a": "Bristlecone pines",
+  "w": [
+   "Giant sequoias",
+   "Joshua trees",
+   "Quaking aspens"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which cave system is the centerpiece of tours at Great Basin National Park?",
+  "a": "Lehman Caves",
+  "w": [
+   "Timpanogos Cave",
+   "Carlsbad Caverns",
+   "Lewis and Clark Caverns"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The 1859 Comstock Lode silver strike made which Nevada town a boomtown?",
+  "a": "Virginia City",
+  "w": [
+   "Tonopah",
+   "Goldfield",
+   "Elko"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which author first used his famous pen name while writing for a Virginia City newspaper?",
+  "a": "Mark Twain",
+  "w": [
+   "Bret Harte",
+   "Jack London",
+   "Ambrose Bierce"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Nevada's capital, Carson City, is named after which frontiersman?",
+  "a": "Kit Carson",
+  "w": [
+   "Jim Bridger",
+   "Jedediah Smith",
+   "John C. Fremont"
+  ],
+  "d": 1
+ },
+ {
+  "q": "The Burning Man festival is held in which Nevada desert?",
+  "a": "Black Rock Desert",
+  "w": [
+   "Mojave Desert",
+   "Sonoran Desert",
+   "Great Salt Lake Desert"
+  ],
+  "d": 1
+ },
+ {
+  "q": "The National Cowboy Poetry Gathering is held each winter in which Nevada town?",
+  "a": "Elko",
+  "w": [
+   "Winnemucca",
+   "Ely",
+   "Fallon"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The Navy's TOPGUN fighter school is based at a naval air station in which Nevada town?",
+  "a": "Fallon",
+  "w": [
+   "Elko",
+   "Tonopah",
+   "Hawthorne"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Rhyolite, a Nevada ghost town near Beatty, is famous for a house built from what?",
+  "a": "Glass bottles",
+  "w": [
+   "Railroad ties",
+   "Tin cans",
+   "Adobe bricks"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Today, Nevada leads the U.S. in mining which metal?",
+  "a": "Gold",
+  "w": [
+   "Silver",
+   "Copper",
+   "Lithium"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the capital of Utah?",
+  "a": "Salt Lake City",
+  "w": [
+   "Provo",
+   "Ogden",
+   "St. George"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In what year did Utah become a state?",
+  "a": "1896",
+  "w": [
+   "1847",
+   "1869",
+   "1912"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Utah was admitted as which number state?",
+  "a": "45th",
+  "w": [
+   "38th",
+   "43rd",
+   "46th"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is Utah's official nickname?",
+  "a": "The Beehive State",
+  "w": [
+   "The Pioneer State",
+   "The Canyon State",
+   "The Gem State"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Utah is named after which Native American tribe?",
+  "a": "Ute",
+  "w": [
+   "Paiute",
+   "Shoshone",
+   "Navajo"
+  ],
+  "d": 1
+ },
+ {
+  "q": "The pioneers' proposed 'State of Deseret' used a Book of Mormon word meaning what?",
+  "a": "Honeybee",
+  "w": [
+   "Promised land",
+   "Desert",
+   "Zion"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is Utah's state bird?",
+  "a": "California gull",
+  "w": [
+   "Mountain bluebird",
+   "Western meadowlark",
+   "Golden eagle"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Utah's state bird honors gulls said to have saved pioneer crops in 1848 from what?",
+  "a": "A swarm of crickets",
+  "w": [
+   "A plague of rabbits",
+   "A hailstorm",
+   "A flood"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is Utah's state flower, whose bulbs pioneers ate in lean times?",
+  "a": "Sego lily",
+  "w": [
+   "Syringa",
+   "Bitterroot",
+   "Columbine"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is Utah's state fossil?",
+  "a": "Allosaurus",
+  "w": [
+   "Tyrannosaurus rex",
+   "Stegosaurus",
+   "Triceratops"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is Utah's official state cooking pot?",
+  "a": "Dutch oven",
+  "w": [
+   "Cast-iron skillet",
+   "Crock-Pot",
+   "Wok"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which jiggly food did Utah name its official state snack in 2001?",
+  "a": "Jell-O",
+  "w": [
+   "Funeral potatoes",
+   "Fry sauce",
+   "Scones"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Utah's beloved 'fry sauce' is mainly a mix of ketchup and what?",
+  "a": "Mayonnaise",
+  "w": [
+   "Mustard",
+   "Ranch dressing",
+   "Barbecue sauce"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Brigham Young led the first Mormon pioneers into the Salt Lake Valley in what year?",
+  "a": "1847",
+  "w": [
+   "1830",
+   "1857",
+   "1869"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Utah's Pioneer Day, honoring the pioneers' arrival, is celebrated on what date?",
+  "a": "July 24",
+  "w": [
+   "July 4",
+   "June 1",
+   "August 24"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What did Brigham Young reportedly say upon first viewing the Salt Lake Valley?",
+  "a": "This is the right place",
+  "w": [
+   "Here we shall build",
+   "Behold the promised land",
+   "Our journey ends here"
+  ],
+  "d": 1
+ },
+ {
+  "q": "The Mormon pioneers began their exodus west from which Illinois city?",
+  "a": "Nauvoo",
+  "w": [
+   "Kirtland",
+   "Springfield",
+   "Carthage"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Where did Mormon pioneers establish 'Winter Quarters' in 1846-47?",
+  "a": "Near Omaha, Nebraska",
+  "w": [
+   "Independence, Missouri",
+   "Fort Laramie, Wyoming",
+   "Council Grove, Kansas"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which ill-fated 1856 handcart companies were trapped by early snow in Wyoming?",
+  "a": "Willie and Martin companies",
+  "w": [
+   "Donner and Reed companies",
+   "Smith and Rigdon companies",
+   "Young and Kimball companies"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the name of Brigham Young's historic Salt Lake City home, topped by a beehive?",
+  "a": "Beehive House",
+  "w": [
+   "Lion House",
+   "Deseret House",
+   "Hive Hall"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Roughly how long did it take to build the Salt Lake Temple?",
+  "a": "40 years",
+  "w": [
+   "10 years",
+   "25 years",
+   "60 years"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Salt Lake City's street-numbering grid is measured from which landmark?",
+  "a": "Temple Square",
+  "w": [
+   "The State Capitol",
+   "Trolley Square",
+   "The Union Pacific depot"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In 1861, the first transcontinental telegraph line was completed in which city?",
+  "a": "Salt Lake City",
+  "w": [
+   "Omaha",
+   "Sacramento",
+   "Denver"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The transcontinental railroad was completed with a golden spike at which Utah site?",
+  "a": "Promontory Summit",
+  "w": [
+   "Ogden",
+   "Provo",
+   "Echo Canyon"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In what year was the transcontinental railroad completed in Utah?",
+  "a": "1869",
+  "w": [
+   "1859",
+   "1876",
+   "1886"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which railroad built eastward from California to meet the Union Pacific in Utah?",
+  "a": "Central Pacific",
+  "w": [
+   "Southern Pacific",
+   "Northern Pacific",
+   "Western Pacific"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The Great Salt Lake is a remnant of which huge prehistoric lake?",
+  "a": "Lake Bonneville",
+  "w": [
+   "Lake Lahontan",
+   "Lake Missoula",
+   "Lake Agassiz"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Why is the Great Salt Lake so salty?",
+  "a": "It has no outlet to the sea",
+  "w": [
+   "It is fed by ocean water underground",
+   "It sits on a salt volcano",
+   "Pioneers salted it for preservation"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which tiny creatures thrive in the Great Salt Lake and are harvested commercially?",
+  "a": "Brine shrimp",
+  "w": [
+   "Krill",
+   "Crayfish",
+   "Freshwater mussels"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Great Salt Lake island is home to a free-roaming bison herd?",
+  "a": "Antelope Island",
+  "w": [
+   "Fremont Island",
+   "Stansbury Island",
+   "Gunnison Island"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which artist created the 'Spiral Jetty' earthwork in the Great Salt Lake?",
+  "a": "Robert Smithson",
+  "w": [
+   "Christo",
+   "Andy Goldsworthy",
+   "Michael Heizer"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Mountain man Jim Bridger is often credited as the first European American to see which lake?",
+  "a": "Great Salt Lake",
+  "w": [
+   "Lake Tahoe",
+   "Bear Lake",
+   "Utah Lake"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The Jordan River flows from Utah Lake into which body of water?",
+  "a": "Great Salt Lake",
+  "w": [
+   "Bear Lake",
+   "Lake Powell",
+   "Strawberry Reservoir"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the largest natural freshwater lake in Utah?",
+  "a": "Utah Lake",
+  "w": [
+   "Bear Lake",
+   "Great Salt Lake",
+   "Lake Powell"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Bear Lake, the 'Caribbean of the Rockies,' is shared by Utah and which state?",
+  "a": "Idaho",
+  "w": [
+   "Wyoming",
+   "Nevada",
+   "Colorado"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Garden City on Bear Lake is famous for milkshakes made with which fruit?",
+  "a": "Raspberries",
+  "w": [
+   "Huckleberries",
+   "Peaches",
+   "Cherries"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Utah's Bonneville Salt Flats are world-famous for what activity?",
+  "a": "Land speed racing",
+  "w": [
+   "Hot air ballooning",
+   "Kite surfing",
+   "Dog sledding"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which of these is NOT one of Utah's 'Mighty 5' national parks?",
+  "a": "Great Basin",
+  "w": [
+   "Arches",
+   "Capitol Reef",
+   "Canyonlands"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Delicate Arch is found in which national park?",
+  "a": "Arches",
+  "w": [
+   "Canyonlands",
+   "Capitol Reef",
+   "Zion"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Arches National Park contains roughly how many documented natural arches?",
+  "a": "Over 2,000",
+  "w": [
+   "About 200",
+   "About 500",
+   "Over 10,000"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which arch is the longest span in Arches National Park?",
+  "a": "Landscape Arch",
+  "w": [
+   "Delicate Arch",
+   "Double Arch",
+   "North Window"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which was Utah's first national park?",
+  "a": "Zion",
+  "w": [
+   "Arches",
+   "Bryce Canyon",
+   "Canyonlands"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which famous Zion hike has you wading up the Virgin River between towering canyon walls?",
+  "a": "The Narrows",
+  "w": [
+   "The Wave",
+   "Fiery Furnace",
+   "Island in the Sky"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Zion hike is known for its chain-assisted ridge and a permit lottery?",
+  "a": "Angels Landing",
+  "w": [
+   "Half Dome",
+   "Delicate Arch",
+   "Observation Point"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which small town sits at the main entrance to Zion National Park?",
+  "a": "Springdale",
+  "w": [
+   "Moab",
+   "Torrey",
+   "Tropic"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What are the tall, thin rock spires of Bryce Canyon called?",
+  "a": "Hoodoos",
+  "w": [
+   "Buttes",
+   "Mesas",
+   "Arches"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Technically, Bryce Canyon isn't a canyon. What is it?",
+  "a": "A series of natural amphitheaters",
+  "w": [
+   "A collapsed volcano",
+   "A dry lakebed",
+   "A glacial valley"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Ebenezer Bryce reportedly called Bryce Canyon 'a hell of a place to lose a' what?",
+  "a": "Cow",
+  "w": [
+   "Horse",
+   "Wife",
+   "Wagon"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Canyonlands National Park is carved by the Colorado and which other river?",
+  "a": "Green River",
+  "w": [
+   "Snake River",
+   "Virgin River",
+   "San Juan River"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which of these is NOT a district of Canyonlands National Park?",
+  "a": "Devils Garden",
+  "w": [
+   "Island in the Sky",
+   "The Needles",
+   "The Maze"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Capitol Reef National Park is built around a 100-mile wrinkle in the earth called what?",
+  "a": "Waterpocket Fold",
+  "w": [
+   "San Rafael Swell",
+   "Grand Staircase",
+   "Kaibab Plateau"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Capitol Reef's 'Capitol' comes from white sandstone domes that resemble what?",
+  "a": "The U.S. Capitol dome",
+  "w": [
+   "A state capitol in Utah",
+   "A Roman temple",
+   "A pioneer bonnet"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In which historic Capitol Reef settlement can visitors pick fruit from pioneer orchards?",
+  "a": "Fruita",
+  "w": [
+   "Torrey",
+   "Boulder",
+   "Hanksville"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Utah town is the gateway to both Arches and Canyonlands?",
+  "a": "Moab",
+  "w": [
+   "Springdale",
+   "Torrey",
+   "Kanab"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Utah state park is filled with mushroom-shaped rocks nicknamed 'goblins'?",
+  "a": "Goblin Valley",
+  "w": [
+   "Snow Canyon",
+   "Dead Horse Point",
+   "Kodachrome Basin"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Monument Valley's famous buttes lie within which tribal nation's land?",
+  "a": "Navajo Nation",
+  "w": [
+   "Ute",
+   "Paiute",
+   "Hopi"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Lake Powell was created by which dam?",
+  "a": "Glen Canyon Dam",
+  "w": [
+   "Hoover Dam",
+   "Flaming Gorge Dam",
+   "Davis Dam"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which giant natural bridge, sacred to the Navajo, is usually reached by boat on Lake Powell?",
+  "a": "Rainbow Bridge",
+  "w": [
+   "Delicate Arch",
+   "Landscape Arch",
+   "Owachomo Bridge"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Explorer John Wesley Powell, who ran the Colorado River in 1869, had lost what in the Civil War?",
+  "a": "His right arm",
+  "w": [
+   "His left leg",
+   "An eye",
+   "His hearing"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Dinosaur National Monument sits on the border of Utah and which state?",
+  "a": "Colorado",
+  "w": [
+   "Wyoming",
+   "Idaho",
+   "Arizona"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Pando, one of Earth's most massive living organisms, is a clonal grove of which tree in Utah?",
+  "a": "Quaking aspen",
+  "w": [
+   "Bristlecone pine",
+   "Blue spruce",
+   "Ponderosa pine"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the highest point in Utah?",
+  "a": "Kings Peak",
+  "w": [
+   "Mount Timpanogos",
+   "Mount Nebo",
+   "Lone Peak"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Kings Peak is in which Utah range, one of the few major U.S. ranges running east to west?",
+  "a": "Uinta Mountains",
+  "w": [
+   "Wasatch Range",
+   "Oquirrh Mountains",
+   "La Sal Mountains"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which mountain range rises directly east of Salt Lake City?",
+  "a": "Wasatch Range",
+  "w": [
+   "Uinta Mountains",
+   "Oquirrh Mountains",
+   "Teton Range"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Mount Timpanogos towers over which pair of Utah cities?",
+  "a": "Provo and Orem",
+  "w": [
+   "Ogden and Logan",
+   "St. George and Cedar City",
+   "Moab and Monticello"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Timpanogos Cave National Monument is reached through which canyon?",
+  "a": "American Fork Canyon",
+  "w": [
+   "Provo Canyon",
+   "Big Cottonwood Canyon",
+   "Logan Canyon"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Provo is named after which French-Canadian fur trapper?",
+  "a": "Etienne Provost",
+  "w": [
+   "Peter Skene Ogden",
+   "Jedediah Smith",
+   "Jim Bridger"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Bingham Canyon, one of the world's largest open-pit mines near Salt Lake City, mainly produces which metal?",
+  "a": "Copper",
+  "w": [
+   "Silver",
+   "Gold",
+   "Iron"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Utah city's region was nicknamed 'Utah's Dixie' after early cotton growing?",
+  "a": "St. George",
+  "w": [
+   "Cedar City",
+   "Moab",
+   "Kanab"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The Utah Shakespeare Festival is held in which city?",
+  "a": "Cedar City",
+  "w": [
+   "Logan",
+   "Park City",
+   "St. George"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which southern Utah town is nicknamed 'Little Hollywood' for its many Western films?",
+  "a": "Kanab",
+  "w": [
+   "Moab",
+   "Springdale",
+   "Panguitch"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The famous cliff-jump ending of 'Thelma & Louise' was filmed near which Utah town?",
+  "a": "Moab",
+  "w": [
+   "Kanab",
+   "St. George",
+   "Price"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The original 1984 'Footloose' was filmed mostly in which state?",
+  "a": "Utah",
+  "w": [
+   "Oklahoma",
+   "Idaho",
+   "Texas"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Disney's 'High School Musical' was filmed at East High School in which city?",
+  "a": "Salt Lake City",
+  "w": [
+   "Provo",
+   "Boise",
+   "Denver"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which film festival founded by Robert Redford's institute was long held in Park City?",
+  "a": "Sundance",
+  "w": [
+   "Telluride",
+   "Tribeca",
+   "South by Southwest"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Salt Lake City hosted the Winter Olympics in which year?",
+  "a": "2002",
+  "w": [
+   "1998",
+   "2006",
+   "1994"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who led the organizing committee that rescued the 2002 Salt Lake Olympics?",
+  "a": "Mitt Romney",
+  "w": [
+   "Jon Huntsman Jr.",
+   "Orrin Hatch",
+   "Mike Leavitt"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which slogan has long appeared on Utah license plates?",
+  "a": "Greatest Snow on Earth",
+  "w": [
+   "Best Powder Anywhere",
+   "Ski the Summit",
+   "Rocky Mountain High"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Little Cottonwood Canyon ski area is famous for not allowing snowboarders?",
+  "a": "Alta",
+  "w": [
+   "Snowbird",
+   "Brighton",
+   "Solitude"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which amusement park in Farmington is Utah's largest?",
+  "a": "Lagoon",
+  "w": [
+   "Cherry Hill",
+   "Seven Peaks",
+   "Raging Waters"
+  ],
+  "d": 2
+ },
+ {
+  "q": "BYU's athletic teams are called the what?",
+  "a": "Cougars",
+  "w": [
+   "Utes",
+   "Aggies",
+   "Wolverines"
+  ],
+  "d": 1
+ },
+ {
+  "q": "University of Utah athletes are known as the what?",
+  "a": "Utes",
+  "w": [
+   "Cougars",
+   "Aggies",
+   "Wildcats"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Utah State University in Logan calls its teams the what?",
+  "a": "Aggies",
+  "w": [
+   "Cougars",
+   "Wildcats",
+   "Thunderbirds"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Weber State University is located in which city?",
+  "a": "Ogden",
+  "w": [
+   "Logan",
+   "Orem",
+   "Cedar City"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Utah Valley University is located in which city?",
+  "a": "Orem",
+  "w": [
+   "Provo",
+   "Lehi",
+   "American Fork"
+  ],
+  "d": 2
+ },
+ {
+  "q": "BYU football claimed a national championship for which season?",
+  "a": "1984",
+  "w": [
+   "1990",
+   "1996",
+   "1979"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which BYU quarterback won the 1990 Heisman Trophy?",
+  "a": "Ty Detmer",
+  "w": [
+   "Steve Young",
+   "Jim McMahon",
+   "Robbie Bosco"
+  ],
+  "d": 2
+ },
+ {
+  "q": "BYU star Steve Young was named Super Bowl MVP with which team?",
+  "a": "San Francisco 49ers",
+  "w": [
+   "Dallas Cowboys",
+   "Denver Broncos",
+   "Oakland Raiders"
+  ],
+  "d": 1
+ },
+ {
+  "q": "'Jimmermania' swept BYU in 2011 thanks to which sharpshooting guard?",
+  "a": "Jimmer Fredette",
+  "w": [
+   "Danny Ainge",
+   "Kyle Collinsworth",
+   "Tyler Haws"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Jeopardy! legend Ken Jennings graduated from which Utah university?",
+  "a": "BYU",
+  "w": [
+   "University of Utah",
+   "Utah State",
+   "Weber State"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Before moving to Utah in 1979, the Jazz played in which city?",
+  "a": "New Orleans",
+  "w": [
+   "Memphis",
+   "Kansas City",
+   "Seattle"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What was Utah Jazz star Karl Malone's nickname?",
+  "a": "The Mailman",
+  "w": [
+   "The Glove",
+   "The Admiral",
+   "The Dream"
+  ],
+  "d": 1
+ },
+ {
+  "q": "John Stockton holds the NBA career records for assists and which other stat?",
+  "a": "Steals",
+  "w": [
+   "Blocks",
+   "Free throws made",
+   "Three-pointers made"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The Utah Jazz lost back-to-back NBA Finals in 1997 and 1998 to which team?",
+  "a": "Chicago Bulls",
+  "w": [
+   "Houston Rockets",
+   "Los Angeles Lakers",
+   "San Antonio Spurs"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who coached the Utah Jazz for 23 seasons, including the Stockton-Malone Finals runs?",
+  "a": "Jerry Sloan",
+  "w": [
+   "Frank Layden",
+   "Phil Jackson",
+   "Quin Snyder"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Utah's NHL team arrived in 2024 by relocating from which state?",
+  "a": "Arizona",
+  "w": [
+   "Washington",
+   "Georgia",
+   "Colorado"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Real Salt Lake won its MLS Cup championship in which year?",
+  "a": "2009",
+  "w": [
+   "2005",
+   "2013",
+   "2017"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Outlaw Butch Cassidy was born and raised in which state?",
+  "a": "Utah",
+  "w": [
+   "Wyoming",
+   "Texas",
+   "Montana"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Butch Cassidy and the Sundance Kid rode with which outlaw gang?",
+  "a": "The Wild Bunch",
+  "w": [
+   "The James-Younger Gang",
+   "The Dalton Gang",
+   "The Cowboys"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What was Butch Cassidy's real name?",
+  "a": "Robert LeRoy Parker",
+  "w": [
+   "Harry Longabaugh",
+   "William Bonney",
+   "Henry McCarty"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The Sundance Kid got his nickname from a jail stint in Sundance, in which state?",
+  "a": "Wyoming",
+  "w": [
+   "Utah",
+   "Montana",
+   "Colorado"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which TV pioneer, born in Utah, dreamed up electronic television as a teen on an Idaho farm?",
+  "a": "Philo Farnsworth",
+  "w": [
+   "Vladimir Zworykin",
+   "John Logie Baird",
+   "Lee de Forest"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Legendary firearms designer John Moses Browning was from which Utah city?",
+  "a": "Ogden",
+  "w": [
+   "Provo",
+   "Logan",
+   "St. George"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Hotel founder J. Willard Marriott was born in which state?",
+  "a": "Utah",
+  "w": [
+   "Idaho",
+   "Virginia",
+   "Nevada"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Donny and Marie belong to which singing family from Ogden, Utah?",
+  "a": "The Osmonds",
+  "w": [
+   "The Jacksons",
+   "The Carpenters",
+   "The Cowsills"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the capital of Idaho?",
+  "a": "Boise",
+  "w": [
+   "Idaho Falls",
+   "Pocatello",
+   "Coeur d'Alene"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is Idaho's official nickname?",
+  "a": "The Gem State",
+  "w": [
+   "The Potato State",
+   "The Silver State",
+   "The Treasure State"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In what year did Idaho become a state?",
+  "a": "1890",
+  "w": [
+   "1864",
+   "1876",
+   "1896"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Idaho borders how many U.S. states?",
+  "a": "Six",
+  "w": [
+   "Four",
+   "Five",
+   "Seven"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Idaho's panhandle borders which Canadian province?",
+  "a": "British Columbia",
+  "w": [
+   "Alberta",
+   "Saskatchewan",
+   "Manitoba"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Most of southern Idaho uses Mountain Time. Which time zone does northern Idaho use?",
+  "a": "Pacific Time",
+  "w": [
+   "Central Time",
+   "Alaska Time",
+   "Mountain Time too"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Boise's name comes from a French phrase meaning what?",
+  "a": "The wooded",
+  "w": [
+   "The river",
+   "The rocks",
+   "The valley"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is Idaho's state motto, Latin for 'Let it be perpetual'?",
+  "a": "Esto Perpetua",
+  "w": [
+   "Oro y Plata",
+   "Ditat Deus",
+   "Nil Sine Numine"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is Idaho's state bird?",
+  "a": "Mountain bluebird",
+  "w": [
+   "California gull",
+   "Western meadowlark",
+   "Ring-necked pheasant"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is Idaho's state flower?",
+  "a": "Syringa",
+  "w": [
+   "Sego lily",
+   "Bitterroot",
+   "Sagebrush"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What wild berry is Idaho's official state fruit?",
+  "a": "Huckleberry",
+  "w": [
+   "Raspberry",
+   "Chokecherry",
+   "Serviceberry"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Idaho's state gem is found in significant amounts only in Idaho and India. What is it?",
+  "a": "Star garnet",
+  "w": [
+   "Star sapphire",
+   "Opal",
+   "Turquoise"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which spotted horse breed, developed by the Nez Perce, is Idaho's state horse?",
+  "a": "Appaloosa",
+  "w": [
+   "Mustang",
+   "Pinto",
+   "Morgan"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Idaho's state fossil, from Hagerman Fossil Beds, is an ancient species of what?",
+  "a": "Horse",
+  "w": [
+   "Mammoth",
+   "Camel",
+   "Saber-toothed cat"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which potato variety is the classic 'Idaho potato'?",
+  "a": "Russet Burbank",
+  "w": [
+   "Yukon Gold",
+   "Red Pontiac",
+   "Kennebec"
+  ],
+  "d": 1
+ },
+ {
+  "q": "The Idaho Potato Museum is in which town?",
+  "a": "Blackfoot",
+  "w": [
+   "Rexburg",
+   "Burley",
+   "Shelley"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Idaho businessman pioneered frozen french fries and became a major McDonald's supplier?",
+  "a": "J.R. Simplot",
+  "w": [
+   "Ray Kroc",
+   "Joe Albertson",
+   "Harry Morrison"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which grocery chain was founded in Boise in 1939?",
+  "a": "Albertsons",
+  "w": [
+   "Safeway",
+   "Kroger",
+   "Smith's"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which memory-chip giant is headquartered in Boise?",
+  "a": "Micron Technology",
+  "w": [
+   "Intel",
+   "Nvidia",
+   "Western Digital"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In 1955, Arco, Idaho, became the first town in the world lit by what?",
+  "a": "Nuclear power",
+  "w": [
+   "Solar power",
+   "Wind power",
+   "Geothermal power"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Idaho's State Capitol is famously heated by what?",
+  "a": "Geothermal water",
+  "w": [
+   "Natural gas",
+   "Coal",
+   "Wood stoves"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the name of Boise's 25-plus-mile riverside path?",
+  "a": "The Greenbelt",
+  "w": [
+   "The Riverwalk",
+   "The Parkway",
+   "The Bluebelt"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Boise's downtown 'Basque Block' celebrates immigrants from which European region?",
+  "a": "Basque Country",
+  "w": [
+   "Catalonia",
+   "Brittany",
+   "Bavaria"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What color is the famous football field at Boise State?",
+  "a": "Blue",
+  "w": [
+   "Orange",
+   "Green",
+   "Gray"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Boise State's teams are known as the what?",
+  "a": "Broncos",
+  "w": [
+   "Vandals",
+   "Bengals",
+   "Coyotes"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Boise State's 2007 Fiesta Bowl upset, with its 'Statue of Liberty' trick play, came against which team?",
+  "a": "Oklahoma",
+  "w": [
+   "Texas",
+   "TCU",
+   "Oregon"
+  ],
+  "d": 2
+ },
+ {
+  "q": "After the 2007 Fiesta Bowl, which Boise State running back proposed to his cheerleader girlfriend on TV?",
+  "a": "Ian Johnson",
+  "w": [
+   "Jared Zabransky",
+   "Doug Martin",
+   "Jay Ajayi"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Boise State quarterback finished his career with 50 wins, then an NCAA record?",
+  "a": "Kellen Moore",
+  "w": [
+   "Jared Zabransky",
+   "Brett Rypien",
+   "Chase Cord"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The University of Idaho, home of the Vandals, is in which city?",
+  "a": "Moscow",
+  "w": [
+   "Lewiston",
+   "Pocatello",
+   "Coeur d'Alene"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Idaho State University, home of the Bengals, is in which city?",
+  "a": "Pocatello",
+  "w": [
+   "Idaho Falls",
+   "Twin Falls",
+   "Nampa"
+  ],
+  "d": 2
+ },
+ {
+  "q": "BYU-Idaho is located in which city?",
+  "a": "Rexburg",
+  "w": [
+   "Idaho Falls",
+   "Rigby",
+   "Ammon"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Near which city did Evel Knievel try to jump the Snake River Canyon in 1974?",
+  "a": "Twin Falls",
+  "w": [
+   "Idaho Falls",
+   "Pocatello",
+   "Lewiston"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Idaho waterfall, taller than Niagara, is called the 'Niagara of the West'?",
+  "a": "Shoshone Falls",
+  "w": [
+   "Upper Mesa Falls",
+   "Multnomah Falls",
+   "Palouse Falls"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Twin Falls' Perrine Bridge is one of few U.S. structures where you can legally do what year-round?",
+  "a": "BASE jumping",
+  "w": [
+   "Bungee jumping",
+   "Ziplining",
+   "Cliff diving"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Hells Canyon, North America's deepest river gorge, forms part of Idaho's border with which state?",
+  "a": "Oregon",
+  "w": [
+   "Montana",
+   "Nevada",
+   "Wyoming"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The Snake River is the largest tributary of which river?",
+  "a": "Columbia River",
+  "w": [
+   "Missouri River",
+   "Colorado River",
+   "Mississippi River"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The Snake River begins in or near which national park?",
+  "a": "Yellowstone",
+  "w": [
+   "Glacier",
+   "Grand Canyon",
+   "Rocky Mountain"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Idaho river is nicknamed the 'River of No Return'?",
+  "a": "Salmon River",
+  "w": [
+   "Snake River",
+   "Clearwater River",
+   "Payette River"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Thanks to dams on the Snake and Columbia, which Idaho city is a seaport hundreds of miles inland?",
+  "a": "Lewiston",
+  "w": [
+   "Boise",
+   "Coeur d'Alene",
+   "Twin Falls"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Idaho national monument's lava fields helped train Apollo astronauts in geology?",
+  "a": "Craters of the Moon",
+  "w": [
+   "Hagerman Fossil Beds",
+   "City of Rocks",
+   "Sunset Crater"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Bruneau Dunes State Park in Idaho is home to what notable feature?",
+  "a": "North America's tallest single-structured sand dune",
+  "w": [
+   "The deepest hot spring in the U.S.",
+   "The oldest petroglyphs in the West",
+   "The largest natural arch in Idaho"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the highest peak in Idaho?",
+  "a": "Borah Peak",
+  "w": [
+   "Castle Peak",
+   "Mount Heyburn",
+   "Scotchman Peak"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which jagged Idaho range towers over the tiny town of Stanley?",
+  "a": "Sawtooth Range",
+  "w": [
+   "Bitterroot Range",
+   "Teton Range",
+   "Wasatch Range"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Sun Valley, Idaho, which opened in 1936, debuted which ski innovation?",
+  "a": "The chairlift",
+  "w": [
+   "Snowmaking",
+   "The gondola",
+   "The snowboard"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which famous author spent his final years and is buried in Ketchum, Idaho?",
+  "a": "Ernest Hemingway",
+  "w": [
+   "F. Scott Fitzgerald",
+   "John Steinbeck",
+   "William Faulkner"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which ski area is the closest major resort to Boise?",
+  "a": "Bogus Basin",
+  "w": [
+   "Schweitzer",
+   "Brundage",
+   "Pebble Creek"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Schweitzer, a large Idaho ski resort, overlooks which lakeside town?",
+  "a": "Sandpoint",
+  "w": [
+   "Coeur d'Alene",
+   "McCall",
+   "Bonners Ferry"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the largest lake in Idaho?",
+  "a": "Lake Pend Oreille",
+  "w": [
+   "Coeur d'Alene Lake",
+   "Priest Lake",
+   "Bear Lake"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Why does the U.S. Navy run a research station on landlocked Lake Pend Oreille?",
+  "a": "To test submarine designs",
+  "w": [
+   "To train Navy SEALs in cold water",
+   "To store old aircraft carriers",
+   "To breed dolphins"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The name Coeur d'Alene comes from French words meaning what?",
+  "a": "Heart of an awl",
+  "w": [
+   "Heart of the Alps",
+   "Lake of the heart",
+   "Golden heart"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Silver Valley mining town proclaimed itself the 'Center of the Universe'?",
+  "a": "Wallace",
+  "w": [
+   "Kellogg",
+   "Mullan",
+   "Salmon"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Idaho town hosts an annual 'Spud Day' with free baked potatoes?",
+  "a": "Shelley",
+  "w": [
+   "Boise",
+   "Coeur d'Alene",
+   "Sandpoint"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The cult comedy 'Napoleon Dynamite' was filmed in which Idaho town?",
+  "a": "Preston",
+  "w": [
+   "Rexburg",
+   "Pocatello",
+   "Twin Falls"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which WWII Japanese American incarceration camp was located in Idaho?",
+  "a": "Minidoka",
+  "w": [
+   "Topaz",
+   "Manzanar",
+   "Heart Mountain"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Nez Perce leader declared 'I will fight no more forever' in 1877?",
+  "a": "Chief Joseph",
+  "w": [
+   "Sitting Bull",
+   "Crazy Horse",
+   "Geronimo"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Sacagawea, guide on the Lewis and Clark expedition, was born into which tribe in present-day Idaho?",
+  "a": "Lemhi Shoshone",
+  "w": [
+   "Nez Perce",
+   "Blackfeet",
+   "Crow"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Lewis and Clark crossed the Bitterroot Mountains into Idaho on which trail?",
+  "a": "Lolo Trail",
+  "w": [
+   "South Pass",
+   "Donner Pass",
+   "Teton Pass"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which trading post near present-day Pocatello was a key Oregon Trail stop?",
+  "a": "Fort Hall",
+  "w": [
+   "Fort Laramie",
+   "Fort Bridger",
+   "Fort Vancouver"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which former Alaska governor and 2008 VP nominee was born in Sandpoint, Idaho?",
+  "a": "Sarah Palin",
+  "w": [
+   "Lisa Murkowski",
+   "Mary Peltola",
+   "Frank Murkowski"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which modernist poet was born in Hailey, Idaho?",
+  "a": "Ezra Pound",
+  "w": [
+   "T.S. Eliot",
+   "Robert Frost",
+   "Carl Sandburg"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which classic Hollywood star was born in the mining town of Wallace, Idaho?",
+  "a": "Lana Turner",
+  "w": [
+   "Marilyn Monroe",
+   "Rita Hayworth",
+   "Jean Harlow"
+  ],
+  "d": 3
+ },
+ {
+  "q": "'Breaking Bad' actor Aaron Paul grew up in which state?",
+  "a": "Idaho",
+  "w": [
+   "Utah",
+   "Nevada",
+   "Montana"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Olympic downhill gold medalist grew up in the tiny town of Triumph, Idaho?",
+  "a": "Picabo Street",
+  "w": [
+   "Lindsey Vonn",
+   "Julia Mancuso",
+   "Mikaela Shiffrin"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Mount Rushmore sculptor Gutzon Borglum was born in which present-day state?",
+  "a": "Idaho",
+  "w": [
+   "South Dakota",
+   "Utah",
+   "Montana"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the capital of Wyoming?",
+  "a": "Cheyenne",
+  "w": [
+   "Casper",
+   "Laramie",
+   "Jackson"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Wyoming is called the Equality State because it was the first to do what?",
+  "a": "Give women the right to vote",
+  "w": [
+   "Abolish slavery",
+   "Elect a Black governor",
+   "Ban child labor"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which is the least populous U.S. state?",
+  "a": "Wyoming",
+  "w": [
+   "Vermont",
+   "Alaska",
+   "North Dakota"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which animal is featured on Wyoming's state flag?",
+  "a": "Bison",
+  "w": [
+   "Elk",
+   "Bucking horse",
+   "Eagle"
+  ],
+  "d": 1
+ },
+ {
+  "q": "The University of Wyoming is located in which city?",
+  "a": "Laramie",
+  "w": [
+   "Cheyenne",
+   "Casper",
+   "Sheridan"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In what year did Yellowstone become the world's first national park?",
+  "a": "1872",
+  "w": [
+   "1849",
+   "1890",
+   "1916"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of Yellowstone's famously regular geyser?",
+  "a": "Old Faithful",
+  "w": [
+   "Steamboat",
+   "Castle Geyser",
+   "Grand Geyser"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the largest hot spring in the United States, famous for its rainbow rings?",
+  "a": "Grand Prismatic Spring",
+  "w": [
+   "Morning Glory Pool",
+   "Mammoth Hot Springs",
+   "Emerald Pool"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Yellowstone National Park extends into Wyoming, Montana, and which other state?",
+  "a": "Idaho",
+  "w": [
+   "Utah",
+   "Colorado",
+   "South Dakota"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In what year were gray wolves reintroduced to Yellowstone?",
+  "a": "1995",
+  "w": [
+   "1972",
+   "1985",
+   "2005"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What was America's first national monument, proclaimed in 1906?",
+  "a": "Devils Tower",
+  "w": [
+   "Muir Woods",
+   "Statue of Liberty",
+   "Grand Canyon"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Steven Spielberg film featured Devils Tower as its alien landing site?",
+  "a": "Close Encounters of the Third Kind",
+  "w": [
+   "E.T. the Extra-Terrestrial",
+   "Poltergeist",
+   "Jaws"
+  ],
+  "d": 1
+ },
+ {
+  "q": "The arches on the town square of Jackson, Wyoming, are made of what?",
+  "a": "Elk antlers",
+  "w": [
+   "Moose antlers",
+   "Bison horns",
+   "Bleached driftwood"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Wyoming rodeo bills itself as 'The Daddy of 'em All'?",
+  "a": "Cheyenne Frontier Days",
+  "w": [
+   "Cody Stampede",
+   "National Finals Rodeo",
+   "Pendleton Round-Up"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which showman founded the town of Cody, Wyoming?",
+  "a": "Buffalo Bill Cody",
+  "w": [
+   "Wild Bill Hickok",
+   "Kit Carson",
+   "Jim Bridger"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Pioneers aimed to reach which Wyoming granite landmark by July 4th, carving names into it?",
+  "a": "Independence Rock",
+  "w": [
+   "Chimney Rock",
+   "Devils Tower",
+   "Courthouse Rock"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which broad Wyoming pass let wagon trains cross the Continental Divide?",
+  "a": "South Pass",
+  "w": [
+   "Raton Pass",
+   "Donner Pass",
+   "Lolo Pass"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which steep chute at Jackson Hole Mountain Resort is one of skiing's most famous expert runs?",
+  "a": "Corbet's Couloir",
+  "w": [
+   "Rendezvous Bowl",
+   "The Headwall",
+   "Cody Gulch"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the capital of Montana?",
+  "a": "Helena",
+  "w": [
+   "Billings",
+   "Missoula",
+   "Bozeman"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Montana's official nickname is 'The ___ State.'",
+  "a": "Treasure",
+  "w": [
+   "Gem",
+   "Silver",
+   "Mountain"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Custer's Last Stand took place in which present-day state?",
+  "a": "Montana",
+  "w": [
+   "Wyoming",
+   "South Dakota",
+   "Nebraska"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which scenic road crosses the Continental Divide in Glacier National Park?",
+  "a": "Going-to-the-Sun Road",
+  "w": [
+   "Beartooth Highway",
+   "Trail Ridge Road",
+   "Million Dollar Highway"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Montana city was nicknamed 'The Richest Hill on Earth' for its copper?",
+  "a": "Butte",
+  "w": [
+   "Helena",
+   "Anaconda",
+   "Great Falls"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is Montana's state flower?",
+  "a": "Bitterroot",
+  "w": [
+   "Syringa",
+   "Sego lily",
+   "Columbine"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The Spanish-derived name 'Montana' means what?",
+  "a": "Mountainous",
+  "w": [
+   "Big sky",
+   "Golden",
+   "River land"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Montana town sits at Yellowstone's west entrance?",
+  "a": "West Yellowstone",
+  "w": [
+   "Gardiner",
+   "Cooke City",
+   "Bozeman"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the capital of Colorado?",
+  "a": "Denver",
+  "w": [
+   "Colorado Springs",
+   "Boulder",
+   "Pueblo"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Denver's nickname, the 'Mile High City,' refers to an elevation of how many feet?",
+  "a": "5,280",
+  "w": [
+   "3,280",
+   "6,000",
+   "10,000"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Colorado is called the Centennial State because it joined the Union in which year?",
+  "a": "1876",
+  "w": [
+   "1776",
+   "1861",
+   "1900"
+  ],
+  "d": 2
+ },
+ {
+  "q": "At Coors Field, a row of purple seats marks what?",
+  "a": "One mile above sea level",
+  "w": [
+   "The longest home run",
+   "The original stadium wall",
+   "Seats for military families"
+  ],
+  "d": 1
+ },
+ {
+  "q": "The name 'Colorado' comes from a Spanish word meaning what?",
+  "a": "Red-colored",
+  "w": [
+   "Snowy",
+   "Golden",
+   "Mountainous"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The view from which Colorado summit inspired the poem 'America the Beautiful'?",
+  "a": "Pikes Peak",
+  "w": [
+   "Longs Peak",
+   "Mount Elbert",
+   "Maroon Bells"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the highest peak in Colorado and the entire Rocky Mountains?",
+  "a": "Mount Elbert",
+  "w": [
+   "Pikes Peak",
+   "Longs Peak",
+   "Mount of the Holy Cross"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Colorado national park protects cliff dwellings built by Ancestral Puebloans?",
+  "a": "Mesa Verde",
+  "w": [
+   "Black Canyon of the Gunnison",
+   "Great Sand Dunes",
+   "Rocky Mountain"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which national park has the tallest sand dunes in North America?",
+  "a": "Great Sand Dunes",
+  "w": [
+   "White Sands",
+   "Death Valley",
+   "Bruneau Dunes"
+  ],
+  "d": 1
+ },
+ {
+  "q": "The Colorado River's headwaters lie in which national park?",
+  "a": "Rocky Mountain",
+  "w": [
+   "Yellowstone",
+   "Grand Teton",
+   "Glacier"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which famous outdoor concert venue near Denver is set between giant sandstone monoliths?",
+  "a": "Red Rocks Amphitheatre",
+  "w": [
+   "The Gorge",
+   "Hollywood Bowl",
+   "Fiddler's Green"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Colorado's Stanley Hotel, which inspired Stephen King's 'The Shining,' is in which town?",
+  "a": "Estes Park",
+  "w": [
+   "Boulder",
+   "Aspen",
+   "Breckenridge"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Before becoming a glitzy ski resort, Aspen boomed in the 1880s mining what?",
+  "a": "Silver",
+  "w": [
+   "Gold",
+   "Coal",
+   "Copper"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Broncos quarterback won back-to-back Super Bowls after the 1997 and 1998 seasons?",
+  "a": "John Elway",
+  "w": [
+   "Peyton Manning",
+   "Craig Morton",
+   "Brian Griese"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In what year did the Denver Nuggets win their first NBA championship?",
+  "a": "2023",
+  "w": [
+   "2019",
+   "2021",
+   "2024"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which heavyweight champion was nicknamed 'The Manassa Mauler' after his Colorado hometown?",
+  "a": "Jack Dempsey",
+  "w": [
+   "Gene Tunney",
+   "Joe Louis",
+   "Jack Johnson"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which brewery has its famous flagship brewery in Golden, Colorado?",
+  "a": "Coors",
+  "w": [
+   "Budweiser",
+   "Pabst",
+   "Miller"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the capital of Arizona?",
+  "a": "Phoenix",
+  "w": [
+   "Tucson",
+   "Flagstaff",
+   "Prescott"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In 1912, Arizona became the last of the 48 contiguous states. On which holiday did it join?",
+  "a": "Valentine's Day",
+  "w": [
+   "Christmas Day",
+   "Independence Day",
+   "New Year's Day"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Unlike most of the country, most of Arizona does not observe what?",
+  "a": "Daylight saving time",
+  "w": [
+   "Columbus Day",
+   "Leap years",
+   "Standard time"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Arizona city bought London Bridge and rebuilt it in the desert?",
+  "a": "Lake Havasu City",
+  "w": [
+   "Sedona",
+   "Yuma",
+   "Bullhead City"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Arizona's state flower is the blossom of which cactus?",
+  "a": "Saguaro",
+  "w": [
+   "Prickly pear",
+   "Cholla",
+   "Barrel cactus"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which is NOT one of Arizona's traditional 'Five C's' economic pillars?",
+  "a": "Coal",
+  "w": [
+   "Copper",
+   "Cattle",
+   "Citrus"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Pluto was discovered in 1930 at which observatory in Flagstaff, Arizona?",
+  "a": "Lowell Observatory",
+  "w": [
+   "Palomar Observatory",
+   "Kitt Peak",
+   "Mount Wilson"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Arizona's Meteor Crater lies closest to which small city?",
+  "a": "Winslow",
+  "w": [
+   "Tucson",
+   "Yuma",
+   "Kingman"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Horseshoe Bend, the famous Colorado River overlook, is near which Arizona town?",
+  "a": "Page",
+  "w": [
+   "Sedona",
+   "Flagstaff",
+   "Williams"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Arizona national park is famous for ancient logs turned to stone?",
+  "a": "Petrified Forest",
+  "w": [
+   "Saguaro",
+   "Grand Canyon",
+   "Organ Pipe"
+  ],
+  "d": 1
+ },
+ {
+  "q": "The Arizona Diamondbacks won the 2001 World Series over which team?",
+  "a": "New York Yankees",
+  "w": [
+   "Atlanta Braves",
+   "Boston Red Sox",
+   "Cleveland Indians"
+  ],
+  "d": 1
+ },
+ {
+  "q": "The Gunfight at the O.K. Corral took place in which Arizona town?",
+  "a": "Tombstone",
+  "w": [
+   "Yuma",
+   "Prescott",
+   "Bisbee"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In what year did the Gunfight at the O.K. Corral happen?",
+  "a": "1881",
+  "w": [
+   "1865",
+   "1876",
+   "1892"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Before becoming a gunfighter, Doc Holliday trained in which profession?",
+  "a": "Dentistry",
+  "w": [
+   "Law",
+   "Medicine",
+   "Pharmacy"
+  ],
+  "d": 1
+ },
+ {
+  "q": "The Pony Express carried mail between Missouri and which state?",
+  "a": "California",
+  "w": [
+   "Oregon",
+   "Nevada",
+   "Utah"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Roughly how long did the Pony Express operate?",
+  "a": "About 18 months",
+  "w": [
+   "About 5 years",
+   "About 10 years",
+   "About 3 months"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What invention put the Pony Express out of business in 1861?",
+  "a": "The transcontinental telegraph",
+  "w": [
+   "The transcontinental railroad",
+   "The telephone",
+   "The steam automobile"
+  ],
+  "d": 2
+ },
+ {
+  "q": "The Donner Party was fatally delayed by a shortcut across Utah called what?",
+  "a": "Hastings Cutoff",
+  "w": [
+   "Sublette Cutoff",
+   "Lander Road",
+   "Applegate Trail"
+  ],
+  "d": 3
+ }
+]

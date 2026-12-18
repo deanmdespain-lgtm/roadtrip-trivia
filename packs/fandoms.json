@@ -1,0 +1,5458 @@
+[
+ {
+  "q": "What is the name of Frodo's loyal gardener who travels with him to Mordor?",
+  "a": "Samwise Gamgee",
+  "w": [
+   "Meriadoc Brandybuck",
+   "Peregrin Took",
+   "Fredegar Bolger"
+  ],
+  "d": 1,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "In which volcano was the One Ring forged, and where it must be destroyed?",
+  "a": "Mount Doom",
+  "w": [
+   "Erebor",
+   "Caradhras",
+   "Mount Gundabad"
+  ],
+  "d": 1,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "Who wrote The Lord of the Rings?",
+  "a": "J.R.R. Tolkien",
+  "w": [
+   "C.S. Lewis",
+   "George R.R. Martin",
+   "T.H. White"
+  ],
+  "d": 1,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "What is the name of the great white horse Gandalf rides in The Two Towers?",
+  "a": "Shadowfax",
+  "w": [
+   "Brego",
+   "Snowmane",
+   "Bill"
+  ],
+  "d": 2,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "What race does Legolas belong to?",
+  "a": "Elf",
+  "w": [
+   "Dwarf",
+   "Man",
+   "Hobbit"
+  ],
+  "d": 1,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "Gimli is the son of which dwarf, a member of Thorin's company in The Hobbit?",
+  "a": "Glóin",
+  "w": [
+   "Balin",
+   "Dwalin",
+   "Bombur"
+  ],
+  "d": 3,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "What was Gollum's name before the Ring twisted him?",
+  "a": "Sméagol",
+  "w": [
+   "Déagol",
+   "Gríma",
+   "Radagast"
+  ],
+  "d": 1,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "Who directed the Lord of the Rings film trilogy?",
+  "a": "Peter Jackson",
+  "w": [
+   "Guillermo del Toro",
+   "Ridley Scott",
+   "Sam Raimi"
+  ],
+  "d": 1,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "Aragorn's sword Andúril was reforged from the shards of which blade?",
+  "a": "Narsil",
+  "w": [
+   "Glamdring",
+   "Orcrist",
+   "Sting"
+  ],
+  "d": 2,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "What is the name of Bilbo's small sword that glows blue when orcs are near?",
+  "a": "Sting",
+  "w": [
+   "Glamdring",
+   "Orcrist",
+   "Andúril"
+  ],
+  "d": 1,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "Which sword from the trolls' hoard does Gandalf take as his own in The Hobbit?",
+  "a": "Glamdring",
+  "w": [
+   "Orcrist",
+   "Sting",
+   "Anglachel"
+  ],
+  "d": 3,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "What is the name of the dragon guarding the treasure of the Lonely Mountain?",
+  "a": "Smaug",
+  "w": [
+   "Glaurung",
+   "Ancalagon",
+   "Scatha"
+  ],
+  "d": 1,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "What is the name of the green, peaceful homeland of the hobbits?",
+  "a": "The Shire",
+  "w": [
+   "Bree",
+   "Rivendell",
+   "Dale"
+  ],
+  "d": 1,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "How many members made up the Fellowship of the Ring?",
+  "a": "Nine",
+  "w": [
+   "Seven",
+   "Eight",
+   "Twelve"
+  ],
+  "d": 1,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "Including Thorin himself, how many dwarves were in Thorin's company in The Hobbit?",
+  "a": "Thirteen",
+  "w": [
+   "Twelve",
+   "Nine",
+   "Fourteen"
+  ],
+  "d": 3,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "What is the name of Bilbo Baggins's hobbit-hole in Hobbiton?",
+  "a": "Bag End",
+  "w": [
+   "Brandy Hall",
+   "Great Smials",
+   "Bywater Hall"
+  ],
+  "d": 1,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "Which actor played Gandalf in Peter Jackson's films?",
+  "a": "Ian McKellen",
+  "w": [
+   "Christopher Lee",
+   "Patrick Stewart",
+   "Michael Gambon"
+  ],
+  "d": 1,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "Which actor played the wizard Saruman in the films?",
+  "a": "Christopher Lee",
+  "w": [
+   "Ian Holm",
+   "Hugo Weaving",
+   "Bernard Hill"
+  ],
+  "d": 1,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "Hugo Weaving played which Elf lord of Rivendell?",
+  "a": "Elrond",
+  "w": [
+   "Celeborn",
+   "Thranduil",
+   "Glorfindel"
+  ],
+  "d": 2,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "What is the name of Saruman's black tower at Isengard?",
+  "a": "Orthanc",
+  "w": [
+   "Barad-dûr",
+   "Minas Morgul",
+   "Cirith Ungol"
+  ],
+  "d": 2,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "What kind of tree-like creature is Treebeard?",
+  "a": "An Ent",
+  "w": [
+   "A Huorn",
+   "A troll",
+   "A Maia"
+  ],
+  "d": 2,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "What gift did Galadriel give Frodo to be a light in dark places?",
+  "a": "A phial of starlight",
+  "w": [
+   "A lantern of mithril",
+   "An Elven ring",
+   "A glowing arrow"
+  ],
+  "d": 2,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "Who struck the killing blow against the Witch-king of Angmar on the Pelennor Fields?",
+  "a": "Éowyn",
+  "w": [
+   "Aragorn",
+   "Éomer",
+   "Faramir"
+  ],
+  "d": 2,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "In which ancient dwarf realm does Gandalf face the Balrog?",
+  "a": "Moria",
+  "w": [
+   "Erebor",
+   "Isengard",
+   "Lothlórien"
+  ],
+  "d": 2,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "After his return from death, Gandalf the Grey becomes Gandalf the what?",
+  "a": "White",
+  "w": [
+   "Blue",
+   "Silver",
+   "Brown"
+  ],
+  "d": 1,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "What is the name of Sauron's great fortress in Mordor?",
+  "a": "Barad-dûr",
+  "w": [
+   "Orthanc",
+   "Minas Tirith",
+   "Dol Guldur"
+  ],
+  "d": 2,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "What is the white city that serves as the capital of Gondor during the War of the Ring?",
+  "a": "Minas Tirith",
+  "w": [
+   "Osgiliath",
+   "Edoras",
+   "Pelargir"
+  ],
+  "d": 2,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "Edoras, with its golden hall Meduseld, is the capital of which realm?",
+  "a": "Rohan",
+  "w": [
+   "Gondor",
+   "Arnor",
+   "Dale"
+  ],
+  "d": 2,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "Who is King of Rohan during the War of the Ring?",
+  "a": "Théoden",
+  "w": [
+   "Éomer",
+   "Denethor",
+   "Thengel"
+  ],
+  "d": 2,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "Who is the Steward of Gondor when the Fellowship sets out?",
+  "a": "Denethor",
+  "w": [
+   "Boromir",
+   "Faramir",
+   "Ecthelion"
+  ],
+  "d": 3,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "Boromir's younger brother is named what?",
+  "a": "Faramir",
+  "w": [
+   "Éomer",
+   "Imrahil",
+   "Beregond"
+  ],
+  "d": 1,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "What is the name of the giant spider that attacks Frodo near the pass into Mordor?",
+  "a": "Shelob",
+  "w": [
+   "Ungoliant",
+   "Aragog",
+   "Arachne"
+  ],
+  "d": 2,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "How old does Bilbo turn at his farewell birthday party?",
+  "a": "111",
+  "w": [
+   "100",
+   "99",
+   "121"
+  ],
+  "d": 2,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "Bilbo and Frodo share a birthday. What date is it?",
+  "a": "September 22",
+  "w": [
+   "March 25",
+   "October 6",
+   "June 21"
+  ],
+  "d": 3,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "Which actor played Frodo Baggins?",
+  "a": "Elijah Wood",
+  "w": [
+   "Sean Astin",
+   "Dominic Monaghan",
+   "Billy Boyd"
+  ],
+  "d": 1,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "Sean Astin played which hobbit in the films?",
+  "a": "Samwise Gamgee",
+  "w": [
+   "Merry Brandybuck",
+   "Pippin Took",
+   "Bilbo Baggins"
+  ],
+  "d": 1,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "Which actor gave motion-capture life to Gollum?",
+  "a": "Andy Serkis",
+  "w": [
+   "Ian Holm",
+   "Martin Freeman",
+   "Billy Boyd"
+  ],
+  "d": 1,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "Galadriel secretly bears which of the three Elven rings?",
+  "a": "Nenya",
+  "w": [
+   "Vilya",
+   "Narya",
+   "Elessar"
+  ],
+  "d": 3,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "In The Hobbit, what game do Bilbo and Gollum play in the dark?",
+  "a": "A game of riddles",
+  "w": [
+   "A game of chess",
+   "A game of dice",
+   "Hide and seek"
+  ],
+  "d": 1,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "What is the name of the battle that ends The Hobbit?",
+  "a": "The Battle of the Five Armies",
+  "w": [
+   "The Battle of Helm's Deep",
+   "The Battle of the Pelennor Fields",
+   "The Battle of Dagorlad"
+  ],
+  "d": 2,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "Who kills Smaug with a black arrow?",
+  "a": "Bard the Bowman",
+  "w": [
+   "Thorin Oakenshield",
+   "Beorn",
+   "Thranduil"
+  ],
+  "d": 2,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "Which skin-changer in The Hobbit can take the form of a great bear?",
+  "a": "Beorn",
+  "w": [
+   "Radagast",
+   "Bombur",
+   "Dáin"
+  ],
+  "d": 2,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "Which hobbit swore service to King Théoden of Rohan?",
+  "a": "Merry",
+  "w": [
+   "Pippin",
+   "Sam",
+   "Frodo"
+  ],
+  "d": 2,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "According to the ring verse, how many rings of power were given to mortal Men?",
+  "a": "Nine",
+  "w": [
+   "Seven",
+   "Three",
+   "Thirteen"
+  ],
+  "d": 2,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "How many Academy Awards did The Return of the King win?",
+  "a": "11",
+  "w": [
+   "9",
+   "13",
+   "7"
+  ],
+  "d": 3,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "In which country were the Lord of the Rings films shot?",
+  "a": "New Zealand",
+  "w": [
+   "Ireland",
+   "Australia",
+   "Iceland"
+  ],
+  "d": 1,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "What is the name of the inn at Bree where the hobbits meet Strider?",
+  "a": "The Prancing Pony",
+  "w": [
+   "The Green Dragon",
+   "The Golden Perch",
+   "The Ivy Bush"
+  ],
+  "d": 3,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "Who is the innkeeper of the inn at Bree?",
+  "a": "Barliman Butterbur",
+  "w": [
+   "Farmer Maggot",
+   "Ted Sandyman",
+   "Lotho Sackville-Baggins"
+  ],
+  "d": 3,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "What is the name of Tom Bombadil's wife?",
+  "a": "Goldberry",
+  "w": [
+   "Lobelia",
+   "Celebrían",
+   "Melian"
+  ],
+  "d": 3,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "Whom does Samwise marry after returning to the Shire?",
+  "a": "Rosie Cotton",
+  "w": [
+   "Lobelia Sackville-Baggins",
+   "Goldberry",
+   "Diamond of Long Cleeve"
+  ],
+  "d": 3,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "As a boy in Rivendell, Aragorn was called by what Elvish name meaning hope?",
+  "a": "Estel",
+  "w": [
+   "Elessar",
+   "Telcontar",
+   "Thorongil"
+  ],
+  "d": 3,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "Gríma, the treacherous advisor to Théoden, is better known by what nickname?",
+  "a": "Wormtongue",
+  "w": [
+   "Snakeskin",
+   "Halfhand",
+   "Crookback"
+  ],
+  "d": 3,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "Which Elf, daughter of Elrond, gives up her immortality for Aragorn?",
+  "a": "Arwen",
+  "w": [
+   "Galadriel",
+   "Éowyn",
+   "Tauriel"
+  ],
+  "d": 2,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "After losing their horses, what winged creatures do the Nazgûl ride?",
+  "a": "Fell beasts",
+  "w": [
+   "Wargs",
+   "Great Eagles",
+   "Crebain"
+  ],
+  "d": 3,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "What do the hobbits call the huge war elephants of the Haradrim?",
+  "a": "Oliphaunts",
+  "w": [
+   "Wargs",
+   "Mammoths",
+   "Behemoths"
+  ],
+  "d": 2,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "Which Great Eagle rescues Gandalf from the top of Orthanc?",
+  "a": "Gwaihir",
+  "w": [
+   "Thorondor",
+   "Roäc",
+   "Shadowfax"
+  ],
+  "d": 3,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "Who wrote The Chronicles of Narnia?",
+  "a": "C.S. Lewis",
+  "w": [
+   "J.R.R. Tolkien",
+   "Roald Dahl",
+   "Lewis Carroll"
+  ],
+  "d": 1,
+  "sub": "Narnia"
+ },
+ {
+  "q": "What is the name of the great lion of Narnia?",
+  "a": "Aslan",
+  "w": [
+   "Tash",
+   "Reepicheep",
+   "Caspian"
+  ],
+  "d": 1,
+  "sub": "Narnia"
+ },
+ {
+  "q": "In The Lion, the Witch and the Wardrobe, the children reach Narnia through what?",
+  "a": "A wardrobe",
+  "w": [
+   "A painting",
+   "A mirror",
+   "A well"
+  ],
+  "d": 1,
+  "sub": "Narnia"
+ },
+ {
+  "q": "Which Pevensie child is the first to enter Narnia?",
+  "a": "Lucy",
+  "w": [
+   "Edmund",
+   "Susan",
+   "Peter"
+  ],
+  "d": 1,
+  "sub": "Narnia"
+ },
+ {
+  "q": "What is the White Witch's name?",
+  "a": "Jadis",
+  "w": [
+   "Lilith",
+   "Morgana",
+   "Maleficent"
+  ],
+  "d": 3,
+  "sub": "Narnia"
+ },
+ {
+  "q": "What is the name of the faun Lucy meets by the lamp-post?",
+  "a": "Mr. Tumnus",
+  "w": [
+   "Mr. Beaver",
+   "Reepicheep",
+   "Trumpkin"
+  ],
+  "d": 2,
+  "sub": "Narnia"
+ },
+ {
+  "q": "What sweet does the White Witch use to tempt Edmund?",
+  "a": "Turkish Delight",
+  "w": [
+   "Fudge",
+   "Lemon drops",
+   "Gingerbread"
+  ],
+  "d": 1,
+  "sub": "Narnia"
+ },
+ {
+  "q": "Under the White Witch's spell, Narnia is always winter but never what?",
+  "a": "Christmas",
+  "w": [
+   "Spring",
+   "Daylight",
+   "Snowing"
+  ],
+  "d": 1,
+  "sub": "Narnia"
+ },
+ {
+  "q": "Which cousin of the Pevensies sails on The Voyage of the Dawn Treader?",
+  "a": "Eustace Scrubb",
+  "w": [
+   "Digory Kirke",
+   "Jill Pole",
+   "Polly Plummer"
+  ],
+  "d": 2,
+  "sub": "Narnia"
+ },
+ {
+  "q": "What is the name of the brave talking mouse who sails on the Dawn Treader?",
+  "a": "Reepicheep",
+  "w": [
+   "Trufflehunter",
+   "Puddleglum",
+   "Trumpkin"
+  ],
+  "d": 2,
+  "sub": "Narnia"
+ },
+ {
+  "q": "Which Narnia book tells of the world's creation and shows the Professor as a boy?",
+  "a": "The Magician's Nephew",
+  "w": [
+   "The Last Battle",
+   "The Silver Chair",
+   "The Horse and His Boy"
+  ],
+  "d": 2,
+  "sub": "Narnia"
+ },
+ {
+  "q": "Which Pevensie is crowned High King of Narnia?",
+  "a": "Peter",
+  "w": [
+   "Edmund",
+   "Caspian",
+   "Lucy"
+  ],
+  "d": 1,
+  "sub": "Narnia"
+ },
+ {
+  "q": "Which Pevensie receives a bow and a magic horn from Father Christmas?",
+  "a": "Susan",
+  "w": [
+   "Lucy",
+   "Peter",
+   "Edmund"
+  ],
+  "d": 2,
+  "sub": "Narnia"
+ },
+ {
+  "q": "What healing gift does Lucy receive from Father Christmas?",
+  "a": "A cordial that heals wounds",
+  "w": [
+   "A magic horn",
+   "A silver shield",
+   "A golden apple"
+  ],
+  "d": 3,
+  "sub": "Narnia"
+ },
+ {
+  "q": "On what is Aslan slain by the White Witch?",
+  "a": "The Stone Table",
+  "w": [
+   "The Lamp-post",
+   "The Iron Throne",
+   "The Cair Paravel steps"
+  ],
+  "d": 2,
+  "sub": "Narnia"
+ },
+ {
+  "q": "Who is Prince Caspian's villainous uncle who seized the throne?",
+  "a": "Miraz",
+  "w": [
+   "Rilian",
+   "Rabadash",
+   "Tash"
+  ],
+  "d": 3,
+  "sub": "Narnia"
+ },
+ {
+  "q": "In The Horse and His Boy, what is the name of Shasta's talking warhorse?",
+  "a": "Bree",
+  "w": [
+   "Puzzle",
+   "Strawberry",
+   "Glenstorm"
+  ],
+  "d": 3,
+  "sub": "Narnia"
+ },
+ {
+  "q": "What is the name of the cruel god worshipped by the Calormenes?",
+  "a": "Tash",
+  "w": [
+   "Rabadash",
+   "Tisroc",
+   "Jadis"
+  ],
+  "d": 3,
+  "sub": "Narnia"
+ },
+ {
+  "q": "Which book was the last Narnia story published?",
+  "a": "The Last Battle",
+  "w": [
+   "The Silver Chair",
+   "Prince Caspian",
+   "The Magician's Nephew"
+  ],
+  "d": 2,
+  "sub": "Narnia"
+ },
+ {
+  "q": "Which Narnia book was published first, in 1950?",
+  "a": "The Lion, the Witch and the Wardrobe",
+  "w": [
+   "The Magician's Nephew",
+   "Prince Caspian",
+   "The Horse and His Boy"
+  ],
+  "d": 3,
+  "sub": "Narnia"
+ },
+ {
+  "q": "In The Magician's Nephew, the Narnian lamp-post grows from what?",
+  "a": "A piece of iron lamp-post thrown by Jadis",
+  "w": [
+   "A silver apple seed",
+   "A dropped sword",
+   "A wizard's staff"
+  ],
+  "d": 3,
+  "sub": "Narnia"
+ },
+ {
+  "q": "Who played the White Witch in the 2005 film?",
+  "a": "Tilda Swinton",
+  "w": [
+   "Cate Blanchett",
+   "Helen Mirren",
+   "Charlize Theron"
+  ],
+  "d": 2,
+  "sub": "Narnia"
+ },
+ {
+  "q": "Who captained the USS Enterprise in the original Star Trek series?",
+  "a": "James T. Kirk",
+  "w": [
+   "Jean-Luc Picard",
+   "Leonard McCoy",
+   "Hikaru Sulu"
+  ],
+  "d": 1,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "Spock is half human and half what?",
+  "a": "Vulcan",
+  "w": [
+   "Romulan",
+   "Klingon",
+   "Betazoid"
+  ],
+  "d": 1,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "Who commands the Enterprise-D in Star Trek: The Next Generation?",
+  "a": "Jean-Luc Picard",
+  "w": [
+   "James T. Kirk",
+   "William Riker",
+   "Benjamin Sisko"
+  ],
+  "d": 1,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "Which actor played Captain Jean-Luc Picard?",
+  "a": "Patrick Stewart",
+  "w": [
+   "Ian McKellen",
+   "William Shatner",
+   "Jonathan Frakes"
+  ],
+  "d": 1,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "What was the registry number of Kirk's USS Enterprise in the original series?",
+  "a": "NCC-1701",
+  "w": [
+   "NX-01",
+   "NCC-74656",
+   "NCC-1864"
+  ],
+  "d": 2,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "What nickname does Kirk use for Dr. Leonard McCoy?",
+  "a": "Bones",
+  "w": [
+   "Doc",
+   "Sawbones",
+   "Scalpel"
+  ],
+  "d": 1,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "Who is the chief engineer of the original Enterprise?",
+  "a": "Montgomery Scott",
+  "w": [
+   "Pavel Chekov",
+   "Hikaru Sulu",
+   "Geordi La Forge"
+  ],
+  "d": 2,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "What is the name of the android officer aboard the Enterprise-D?",
+  "a": "Data",
+  "w": [
+   "Lore",
+   "Odo",
+   "Tuvok"
+  ],
+  "d": 1,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "Which Klingon serves as a Starfleet officer on The Next Generation?",
+  "a": "Worf",
+  "w": [
+   "Kor",
+   "Martok",
+   "Gowron"
+  ],
+  "d": 1,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "What Vulcan phrase accompanies the split-fingered hand salute?",
+  "a": "Live long and prosper",
+  "w": [
+   "Logic is the beginning of wisdom",
+   "May the force be with you",
+   "Logic above all"
+  ],
+  "d": 1,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "Which captain's catchphrase is Make it so?",
+  "a": "Jean-Luc Picard",
+  "w": [
+   "James T. Kirk",
+   "Kathryn Janeway",
+   "Benjamin Sisko"
+  ],
+  "d": 1,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "Who captains the starship Voyager?",
+  "a": "Kathryn Janeway",
+  "w": [
+   "Benjamin Sisko",
+   "Rachel Garrett",
+   "Elizabeth Shelby"
+  ],
+  "d": 1,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "Who commands the space station in Star Trek: Deep Space Nine?",
+  "a": "Benjamin Sisko",
+  "w": [
+   "Kathryn Janeway",
+   "Jonathan Archer",
+   "William Riker"
+  ],
+  "d": 2,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "What cybernetic collective tells its victims that resistance is futile?",
+  "a": "The Borg",
+  "w": [
+   "The Dominion",
+   "The Romulans",
+   "The Cardassians"
+  ],
+  "d": 1,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "What name do the Borg give Picard after assimilating him?",
+  "a": "Locutus",
+  "w": [
+   "Seven of Nine",
+   "Hugh",
+   "Unimatrix"
+  ],
+  "d": 3,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "Seven of Nine, a former Borg drone, is a main character in which series?",
+  "a": "Star Trek: Voyager",
+  "w": [
+   "Star Trek: Deep Space Nine",
+   "Star Trek: Enterprise",
+   "Star Trek: The Next Generation"
+  ],
+  "d": 2,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "At Starfleet Academy, what is the Kobayashi Maru?",
+  "a": "A no-win training scenario",
+  "w": [
+   "A captured enemy starship",
+   "A Vulcan meditation ritual",
+   "A Klingon battle song"
+  ],
+  "d": 2,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "What is the name of Spock's father?",
+  "a": "Sarek",
+  "w": [
+   "Surak",
+   "Tuvok",
+   "Soval"
+  ],
+  "d": 3,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "Which villain, played by Ricardo Montalbán, returns in the 1982 film The Wrath of...?",
+  "a": "Khan",
+  "w": [
+   "Kruge",
+   "Shinzon",
+   "Nero"
+  ],
+  "d": 1,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "What small, furry, rapidly multiplying creatures overrun the Enterprise in a classic episode?",
+  "a": "Tribbles",
+  "w": [
+   "Gremlins",
+   "Mogwai",
+   "Targs"
+  ],
+  "d": 1,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "What is the name of the Ferengi bar owner on Deep Space Nine?",
+  "a": "Quark",
+  "w": [
+   "Rom",
+   "Nog",
+   "Brunt"
+  ],
+  "d": 2,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "The mischievous, all-powerful being Q comes from where?",
+  "a": "The Q Continuum",
+  "w": [
+   "The Delta Quadrant",
+   "The Mirror Universe",
+   "The Nexus"
+  ],
+  "d": 2,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "Which actor played Geordi La Forge, who wears a visor to see?",
+  "a": "LeVar Burton",
+  "w": [
+   "Michael Dorn",
+   "Brent Spiner",
+   "Avery Brooks"
+  ],
+  "d": 2,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "What is Lieutenant Uhura's job on the original Enterprise?",
+  "a": "Communications officer",
+  "w": [
+   "Helmsman",
+   "Science officer",
+   "Chief medical officer"
+  ],
+  "d": 2,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "In what year did the original Star Trek series premiere on TV?",
+  "a": "1966",
+  "w": [
+   "1963",
+   "1969",
+   "1971"
+  ],
+  "d": 3,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "Who created Star Trek?",
+  "a": "Gene Roddenberry",
+  "w": [
+   "George Lucas",
+   "Rod Serling",
+   "J.J. Abrams"
+  ],
+  "d": 2,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "What is the name of the Klingon homeworld?",
+  "a": "Qo'noS (Kronos)",
+  "w": [
+   "Romulus",
+   "Vulcan",
+   "Cardassia Prime"
+  ],
+  "d": 3,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "What drink does Picard order from the replicator as Earl Grey, hot?",
+  "a": "Tea",
+  "w": [
+   "Coffee",
+   "Hot chocolate",
+   "Raktajino"
+  ],
+  "d": 1,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "Who is Picard's first officer, nicknamed Number One?",
+  "a": "William Riker",
+  "w": [
+   "Data",
+   "Worf",
+   "Geordi La Forge"
+  ],
+  "d": 2,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "Counselor Deanna Troi is half human and half what?",
+  "a": "Betazoid",
+  "w": [
+   "Vulcan",
+   "Bajoran",
+   "Trill"
+  ],
+  "d": 2,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "Starfleet's Prime Directive forbids what?",
+  "a": "Interfering with the development of other civilizations",
+  "w": [
+   "Firing first in combat",
+   "Entering the Neutral Zone",
+   "Abandoning a ship while crew remain"
+  ],
+  "d": 2,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "What does the T in James T. Kirk stand for?",
+  "a": "Tiberius",
+  "w": [
+   "Thomas",
+   "Theodore",
+   "Tyrone"
+  ],
+  "d": 2,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "Who directed the 2009 Star Trek reboot film?",
+  "a": "J.J. Abrams",
+  "w": [
+   "Michael Bay",
+   "Christopher Nolan",
+   "Bryan Singer"
+  ],
+  "d": 2,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "What is the name of Data's sinister android brother?",
+  "a": "Lore",
+  "w": [
+   "Lal",
+   "B-4",
+   "Locutus"
+  ],
+  "d": 3,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "Which actor originated the role of Spock?",
+  "a": "Leonard Nimoy",
+  "w": [
+   "William Shatner",
+   "DeForest Kelley",
+   "George Takei"
+  ],
+  "d": 1,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "Which Star Trek series is set mainly aboard a space station?",
+  "a": "Deep Space Nine",
+  "w": [
+   "Voyager",
+   "Enterprise",
+   "The Next Generation"
+  ],
+  "d": 1,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "In Star Trek IV: The Voyage Home, the crew travels back in time to retrieve what animals?",
+  "a": "Humpback whales",
+  "w": [
+   "Dolphins",
+   "Bald eagles",
+   "Gray wolves"
+  ],
+  "d": 2,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "Deep Space Nine orbits which planet?",
+  "a": "Bajor",
+  "w": [
+   "Cardassia",
+   "Ferenginar",
+   "Romulus"
+  ],
+  "d": 3,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "In which film does Spock sacrifice himself to save the Enterprise?",
+  "a": "The Wrath of Khan",
+  "w": [
+   "The Search for Spock",
+   "The Motion Picture",
+   "The Undiscovered Country"
+  ],
+  "d": 2,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "Who wrote the novel Jurassic Park?",
+  "a": "Michael Crichton",
+  "w": [
+   "Stephen King",
+   "Tom Clancy",
+   "Dean Koontz"
+  ],
+  "d": 1,
+  "sub": "Jurassic Park"
+ },
+ {
+  "q": "Who directed the 1993 film Jurassic Park?",
+  "a": "Steven Spielberg",
+  "w": [
+   "James Cameron",
+   "George Lucas",
+   "Robert Zemeckis"
+  ],
+  "d": 1,
+  "sub": "Jurassic Park"
+ },
+ {
+  "q": "On what fictional island is the park built in the first film?",
+  "a": "Isla Nublar",
+  "w": [
+   "Isla Sorna",
+   "Skull Island",
+   "Isla de Muerta"
+  ],
+  "d": 2,
+  "sub": "Jurassic Park"
+ },
+ {
+  "q": "What is the name of the billionaire who founds Jurassic Park?",
+  "a": "John Hammond",
+  "w": [
+   "Peter Ludlow",
+   "Lewis Dodgson",
+   "Simon Masrani"
+  ],
+  "d": 2,
+  "sub": "Jurassic Park"
+ },
+ {
+  "q": "Which actor played John Hammond in the 1993 film?",
+  "a": "Richard Attenborough",
+  "w": [
+   "Anthony Hopkins",
+   "Sean Connery",
+   "Michael Caine"
+  ],
+  "d": 2,
+  "sub": "Jurassic Park"
+ },
+ {
+  "q": "Which chaos-theory mathematician warns that life finds a way?",
+  "a": "Ian Malcolm",
+  "w": [
+   "Alan Grant",
+   "Henry Wu",
+   "Ray Arnold"
+  ],
+  "d": 1,
+  "sub": "Jurassic Park"
+ },
+ {
+  "q": "Which actor played Ian Malcolm?",
+  "a": "Jeff Goldblum",
+  "w": [
+   "Sam Neill",
+   "Bill Pullman",
+   "Laura Dern"
+  ],
+  "d": 1,
+  "sub": "Jurassic Park"
+ },
+ {
+  "q": "Dinosaur DNA in the park is extracted from mosquitoes preserved in what?",
+  "a": "Amber",
+  "w": [
+   "Ice",
+   "Tar",
+   "Volcanic ash"
+  ],
+  "d": 2,
+  "sub": "Jurassic Park"
+ },
+ {
+  "q": "What animal's DNA was used to fill the gaps in the dinosaur DNA?",
+  "a": "Frog",
+  "w": [
+   "Lizard",
+   "Chicken",
+   "Crocodile"
+  ],
+  "d": 3,
+  "sub": "Jurassic Park"
+ },
+ {
+  "q": "Which dinosaur kills Dennis Nedry by spitting venom at him?",
+  "a": "Dilophosaurus",
+  "w": [
+   "Velociraptor",
+   "Compsognathus",
+   "Gallimimus"
+  ],
+  "d": 2,
+  "sub": "Jurassic Park"
+ },
+ {
+  "q": "What does Nedry use to smuggle the stolen dinosaur embryos?",
+  "a": "A shaving cream can",
+  "w": [
+   "A thermos",
+   "A lunchbox",
+   "A hollow book"
+  ],
+  "d": 3,
+  "sub": "Jurassic Park"
+ },
+ {
+  "q": "What is the name of the paleontologist played by Sam Neill?",
+  "a": "Alan Grant",
+  "w": [
+   "Ian Malcolm",
+   "Robert Muldoon",
+   "Donald Gennaro"
+  ],
+  "d": 1,
+  "sub": "Jurassic Park"
+ },
+ {
+  "q": "What is Ellie Sattler's scientific specialty?",
+  "a": "Paleobotany",
+  "w": [
+   "Paleontology",
+   "Genetics",
+   "Mathematics"
+  ],
+  "d": 3,
+  "sub": "Jurassic Park"
+ },
+ {
+  "q": "How did the park's scientists try to stop the dinosaurs from breeding?",
+  "a": "By making them all female",
+  "w": [
+   "By sterilizing them with radiation",
+   "By feeding them a special diet",
+   "By keeping each species on a separate island"
+  ],
+  "d": 2,
+  "sub": "Jurassic Park"
+ },
+ {
+  "q": "What is the name of Chris Pratt's raptor trainer in Jurassic World?",
+  "a": "Owen Grady",
+  "w": [
+   "Alan Grant",
+   "Roland Tembo",
+   "Billy Brennan"
+  ],
+  "d": 2,
+  "sub": "Jurassic Park"
+ },
+ {
+  "q": "What is the genetically engineered hybrid dinosaur in Jurassic World (2015)?",
+  "a": "Indominus rex",
+  "w": [
+   "Indoraptor",
+   "Spinosaurus",
+   "Giganotosaurus"
+  ],
+  "d": 2,
+  "sub": "Jurassic Park"
+ },
+ {
+  "q": "In the first film, rippling water in a cup signals the approach of which dinosaur?",
+  "a": "Tyrannosaurus rex",
+  "w": [
+   "Brachiosaurus",
+   "Triceratops",
+   "Velociraptor"
+  ],
+  "d": 1,
+  "sub": "Jurassic Park"
+ },
+ {
+  "q": "In what year was the first Jurassic Park film released?",
+  "a": "1993",
+  "w": [
+   "1990",
+   "1995",
+   "1997"
+  ],
+  "d": 1,
+  "sub": "Jurassic Park"
+ },
+ {
+  "q": "The Lost World: Jurassic Park takes place mainly on which island, known as Site B?",
+  "a": "Isla Sorna",
+  "w": [
+   "Isla Nublar",
+   "Isla Matanceros",
+   "Isla Pena"
+  ],
+  "d": 3,
+  "sub": "Jurassic Park"
+ },
+ {
+  "q": "Who composed the Jurassic Park film score?",
+  "a": "John Williams",
+  "w": [
+   "Hans Zimmer",
+   "Danny Elfman",
+   "James Horner"
+  ],
+  "d": 2,
+  "sub": "Jurassic Park"
+ },
+ {
+  "q": "What are the names of John Hammond's two grandchildren in the first film?",
+  "a": "Lex and Tim",
+  "w": [
+   "Kelly and Eric",
+   "Zach and Gray",
+   "Maisie and Ben"
+  ],
+  "d": 2,
+  "sub": "Jurassic Park"
+ },
+ {
+  "q": "In the Jurassic World films, what species is Blue?",
+  "a": "Velociraptor",
+  "w": [
+   "Dilophosaurus",
+   "Pteranodon",
+   "Compsognathus"
+  ],
+  "d": 1,
+  "sub": "Jurassic Park"
+ },
+ {
+  "q": "What is Marty's last name in Back to the Future?",
+  "a": "McFly",
+  "w": [
+   "Brown",
+   "Tannen",
+   "Baines"
+  ],
+  "d": 1,
+  "sub": "Back to the Future"
+ },
+ {
+  "q": "What is Doc Brown's first name?",
+  "a": "Emmett",
+  "w": [
+   "Edward",
+   "Ernest",
+   "Elmer"
+  ],
+  "d": 2,
+  "sub": "Back to the Future"
+ },
+ {
+  "q": "What make of car does Doc Brown turn into a time machine?",
+  "a": "DeLorean",
+  "w": [
+   "Corvette",
+   "Mustang",
+   "Porsche"
+  ],
+  "d": 1,
+  "sub": "Back to the Future"
+ },
+ {
+  "q": "How fast must the time machine go to travel through time?",
+  "a": "88 miles per hour",
+  "w": [
+   "55 miles per hour",
+   "99 miles per hour",
+   "121 miles per hour"
+  ],
+  "d": 1,
+  "sub": "Back to the Future"
+ },
+ {
+  "q": "How much electrical power does the time machine need?",
+  "a": "1.21 gigawatts",
+  "w": [
+   "2.1 gigawatts",
+   "88 megawatts",
+   "1.21 terawatts"
+  ],
+  "d": 3,
+  "sub": "Back to the Future"
+ },
+ {
+  "q": "What component, according to Doc, makes time travel possible?",
+  "a": "The flux capacitor",
+  "w": [
+   "The warp coil",
+   "The quantum regulator",
+   "The chrono-converter"
+  ],
+  "d": 2,
+  "sub": "Back to the Future"
+ },
+ {
+  "q": "What fuel did Doc originally use to power the DeLorean?",
+  "a": "Plutonium",
+  "w": [
+   "Uranium",
+   "Gasoline",
+   "Hydrogen"
+  ],
+  "d": 2,
+  "sub": "Back to the Future"
+ },
+ {
+  "q": "To what year does Marty accidentally travel in the first film?",
+  "a": "1955",
+  "w": [
+   "1945",
+   "1965",
+   "1885"
+  ],
+  "d": 1,
+  "sub": "Back to the Future"
+ },
+ {
+  "q": "To what date in the future do Marty and Doc travel in Part II?",
+  "a": "October 21, 2015",
+  "w": [
+   "October 26, 2015",
+   "July 4, 2015",
+   "January 1, 2020"
+  ],
+  "d": 2,
+  "sub": "Back to the Future"
+ },
+ {
+  "q": "To what year does Marty travel in Back to the Future Part III?",
+  "a": "1885",
+  "w": [
+   "1855",
+   "1905",
+   "1955"
+  ],
+  "d": 2,
+  "sub": "Back to the Future"
+ },
+ {
+  "q": "What is the name of the town where the films take place?",
+  "a": "Hill Valley",
+  "w": [
+   "Hill Grove",
+   "Green Valley",
+   "Pleasantville"
+  ],
+  "d": 2,
+  "sub": "Back to the Future"
+ },
+ {
+  "q": "Who is the bully who torments George McFly?",
+  "a": "Biff Tannen",
+  "w": [
+   "Skinner",
+   "Needles",
+   "Mr. Strickland"
+  ],
+  "d": 1,
+  "sub": "Back to the Future"
+ },
+ {
+  "q": "At what time does lightning strike the Hill Valley clock tower?",
+  "a": "10:04 p.m.",
+  "w": [
+   "10:00 p.m.",
+   "11:04 p.m.",
+   "9:45 p.m."
+  ],
+  "d": 3,
+  "sub": "Back to the Future"
+ },
+ {
+  "q": "Which actor played Marty McFly?",
+  "a": "Michael J. Fox",
+  "w": [
+   "Eric Stoltz",
+   "Matthew Broderick",
+   "John Cusack"
+  ],
+  "d": 1,
+  "sub": "Back to the Future"
+ },
+ {
+  "q": "Which actor played Doc Brown?",
+  "a": "Christopher Lloyd",
+  "w": [
+   "Gene Wilder",
+   "Danny DeVito",
+   "Rick Moranis"
+  ],
+  "d": 1,
+  "sub": "Back to the Future"
+ },
+ {
+  "q": "What is the first name of Marty's mother?",
+  "a": "Lorraine",
+  "w": [
+   "Linda",
+   "Jennifer",
+   "Clara"
+  ],
+  "d": 2,
+  "sub": "Back to the Future"
+ },
+ {
+  "q": "What Chuck Berry song does Marty play at the 1955 dance?",
+  "a": "Johnny B. Goode",
+  "w": [
+   "Maybellene",
+   "Roll Over Beethoven",
+   "Sweet Little Sixteen"
+  ],
+  "d": 2,
+  "sub": "Back to the Future"
+ },
+ {
+  "q": "What book does old Biff use to get rich in Part II?",
+  "a": "A sports almanac",
+  "w": [
+   "A stock market guide",
+   "A lottery ticket list",
+   "A racing form"
+  ],
+  "d": 2,
+  "sub": "Back to the Future"
+ },
+ {
+  "q": "What is the name of Doc's dog in 1985?",
+  "a": "Einstein",
+  "w": [
+   "Copernicus",
+   "Newton",
+   "Edison"
+  ],
+  "d": 3,
+  "sub": "Back to the Future"
+ },
+ {
+  "q": "Whom does Doc Brown fall in love with in 1885?",
+  "a": "Clara Clayton",
+  "w": [
+   "Lorraine Baines",
+   "Jennifer Parker",
+   "Maggie McFly"
+  ],
+  "d": 2,
+  "sub": "Back to the Future"
+ },
+ {
+  "q": "What alias does Marty use in the Old West?",
+  "a": "Clint Eastwood",
+  "w": [
+   "John Wayne",
+   "Gary Cooper",
+   "Billy the Kid"
+  ],
+  "d": 3,
+  "sub": "Back to the Future"
+ },
+ {
+  "q": "What is the name of the school dance where Marty's parents must fall in love?",
+  "a": "The Enchantment Under the Sea dance",
+  "w": [
+   "The Moonlight Serenade",
+   "The Starlight Ball",
+   "The Spring Fling"
+  ],
+  "d": 2,
+  "sub": "Back to the Future"
+ },
+ {
+  "q": "What is the first name of Marty's girlfriend?",
+  "a": "Jennifer",
+  "w": [
+   "Lorraine",
+   "Linda",
+   "Suzy"
+  ],
+  "d": 2,
+  "sub": "Back to the Future"
+ },
+ {
+  "q": "Which actor plays Indiana Jones?",
+  "a": "Harrison Ford",
+  "w": [
+   "Tom Selleck",
+   "Kevin Costner",
+   "Mel Gibson"
+  ],
+  "d": 1,
+  "sub": "Indiana Jones"
+ },
+ {
+  "q": "What was the first Indiana Jones film, released in 1981?",
+  "a": "Raiders of the Lost Ark",
+  "w": [
+   "Temple of Doom",
+   "The Last Crusade",
+   "Kingdom of the Crystal Skull"
+  ],
+  "d": 1,
+  "sub": "Indiana Jones"
+ },
+ {
+  "q": "What creatures is Indiana Jones famously afraid of?",
+  "a": "Snakes",
+  "w": [
+   "Spiders",
+   "Rats",
+   "Bats"
+  ],
+  "d": 1,
+  "sub": "Indiana Jones"
+ },
+ {
+  "q": "What is Indiana Jones's real first name?",
+  "a": "Henry",
+  "w": [
+   "Harold",
+   "Howard",
+   "Harrison"
+  ],
+  "d": 2,
+  "sub": "Indiana Jones"
+ },
+ {
+  "q": "In The Last Crusade, where does Indy's nickname turn out to come from?",
+  "a": "The family dog",
+  "w": [
+   "His grandfather",
+   "His hometown",
+   "A college mascot"
+  ],
+  "d": 2,
+  "sub": "Indiana Jones"
+ },
+ {
+  "q": "Which actor played Indy's father in The Last Crusade?",
+  "a": "Sean Connery",
+  "w": [
+   "Michael Caine",
+   "Peter O'Toole",
+   "Christopher Lee"
+  ],
+  "d": 1,
+  "sub": "Indiana Jones"
+ },
+ {
+  "q": "What is the name of Indy's young sidekick in Temple of Doom?",
+  "a": "Short Round",
+  "w": [
+   "Mutt",
+   "Sallah",
+   "Marcus"
+  ],
+  "d": 2,
+  "sub": "Indiana Jones"
+ },
+ {
+  "q": "What sacred artifact is Indy racing the Nazis for in Raiders?",
+  "a": "The Ark of the Covenant",
+  "w": [
+   "The Holy Grail",
+   "The Spear of Destiny",
+   "The Crystal Skull"
+  ],
+  "d": 1,
+  "sub": "Indiana Jones"
+ },
+ {
+  "q": "What legendary object is sought in The Last Crusade?",
+  "a": "The Holy Grail",
+  "w": [
+   "The Ark of the Covenant",
+   "Excalibur",
+   "The Golden Fleece"
+  ],
+  "d": 1,
+  "sub": "Indiana Jones"
+ },
+ {
+  "q": "In what year was Kingdom of the Crystal Skull released?",
+  "a": "2008",
+  "w": [
+   "2004",
+   "2011",
+   "2013"
+  ],
+  "d": 3,
+  "sub": "Indiana Jones"
+ },
+ {
+  "q": "What is Indiana Jones's signature weapon?",
+  "a": "A bullwhip",
+  "w": [
+   "A boomerang",
+   "A machete",
+   "A crossbow"
+  ],
+  "d": 1,
+  "sub": "Indiana Jones"
+ },
+ {
+  "q": "What is the name of Indy's love interest in Raiders of the Lost Ark?",
+  "a": "Marion Ravenwood",
+  "w": [
+   "Willie Scott",
+   "Elsa Schneider",
+   "Helena Shaw"
+  ],
+  "d": 2,
+  "sub": "Indiana Jones"
+ },
+ {
+  "q": "In Dial of Destiny, the dial is said to have been built by which ancient Greek?",
+  "a": "Archimedes",
+  "w": [
+   "Aristotle",
+   "Pythagoras",
+   "Euclid"
+  ],
+  "d": 3,
+  "sub": "Indiana Jones"
+ },
+ {
+  "q": "What murderous cult does Indy face in Temple of Doom?",
+  "a": "The Thuggee",
+  "w": [
+   "The Hashshashin",
+   "The Brotherhood of the Cruciform Sword",
+   "The Ugha"
+  ],
+  "d": 3,
+  "sub": "Indiana Jones"
+ },
+ {
+  "q": "What is Indiana Jones's day job?",
+  "a": "Archaeology professor",
+  "w": [
+   "Museum curator",
+   "Private detective",
+   "Airline pilot"
+  ],
+  "d": 1,
+  "sub": "Indiana Jones"
+ },
+ {
+  "q": "In the opening of Raiders, what does Indy outrun as he escapes the temple?",
+  "a": "A giant rolling boulder",
+  "w": [
+   "A flood of water",
+   "A swarm of bats",
+   "A collapsing ceiling of spikes"
+  ],
+  "d": 1,
+  "sub": "Indiana Jones"
+ },
+ {
+  "q": "In which country is most of Temple of Doom set?",
+  "a": "India",
+  "w": [
+   "Egypt",
+   "China",
+   "Peru"
+  ],
+  "d": 2,
+  "sub": "Indiana Jones"
+ },
+ {
+  "q": "John Rhys-Davies played Sallah in Indiana Jones and which character in The Lord of the Rings films?",
+  "a": "Gimli",
+  "w": [
+   "Théoden",
+   "Elrond",
+   "Boromir"
+  ],
+  "d": 3,
+  "sub": "Indiana Jones"
+ },
+ {
+  "q": "In The Last Crusade, the true Holy Grail turns out to be what?",
+  "a": "A plain carpenter's cup",
+  "w": [
+   "A jeweled golden chalice",
+   "A silver goblet",
+   "A crystal bowl"
+  ],
+  "d": 2,
+  "sub": "Indiana Jones"
+ },
+ {
+  "q": "Who directed Dial of Destiny, the first Indiana Jones film not directed by Steven Spielberg?",
+  "a": "James Mangold",
+  "w": [
+   "George Lucas",
+   "J.J. Abrams",
+   "Ron Howard"
+  ],
+  "d": 3,
+  "sub": "Indiana Jones"
+ },
+ {
+  "q": "Who created the character of Indiana Jones?",
+  "a": "George Lucas",
+  "w": [
+   "Ridley Scott",
+   "John Milius",
+   "Francis Ford Coppola"
+  ],
+  "d": 2,
+  "sub": "Indiana Jones"
+ },
+ {
+  "q": "Who wrote The Hunger Games novels?",
+  "a": "Suzanne Collins",
+  "w": [
+   "Veronica Roth",
+   "Stephenie Meyer",
+   "Lois Lowry"
+  ],
+  "d": 1,
+  "sub": "The Hunger Games"
+ },
+ {
+  "q": "Which district is Katniss Everdeen from?",
+  "a": "District 12",
+  "w": [
+   "District 11",
+   "District 13",
+   "District 4"
+  ],
+  "d": 1,
+  "sub": "The Hunger Games"
+ },
+ {
+  "q": "Katniss volunteers as tribute to save whom?",
+  "a": "Her sister Prim",
+  "w": [
+   "Her mother",
+   "Gale",
+   "Peeta"
+  ],
+  "d": 1,
+  "sub": "The Hunger Games"
+ },
+ {
+  "q": "Who is the male tribute from District 12 alongside Katniss?",
+  "a": "Peeta Mellark",
+  "w": [
+   "Gale Hawthorne",
+   "Cato",
+   "Finnick Odair"
+  ],
+  "d": 1,
+  "sub": "The Hunger Games"
+ },
+ {
+  "q": "What is the name of Katniss's hunting partner back home?",
+  "a": "Gale Hawthorne",
+  "w": [
+   "Peeta Mellark",
+   "Haymitch Abernathy",
+   "Cinna"
+  ],
+  "d": 1,
+  "sub": "The Hunger Games"
+ },
+ {
+  "q": "Which former victor mentors Katniss and Peeta?",
+  "a": "Haymitch Abernathy",
+  "w": [
+   "Finnick Odair",
+   "Beetee Latier",
+   "Plutarch Heavensbee"
+  ],
+  "d": 2,
+  "sub": "The Hunger Games"
+ },
+ {
+  "q": "Who is the ruthless president of Panem?",
+  "a": "Coriolanus Snow",
+  "w": [
+   "Alma Coin",
+   "Seneca Crane",
+   "Plutarch Heavensbee"
+  ],
+  "d": 1,
+  "sub": "The Hunger Games"
+ },
+ {
+  "q": "What bird becomes the symbol of the rebellion?",
+  "a": "The mockingjay",
+  "w": [
+   "The phoenix",
+   "The raven",
+   "The jabberjay"
+  ],
+  "d": 1,
+  "sub": "The Hunger Games"
+ },
+ {
+  "q": "What is the name of the nation where The Hunger Games takes place?",
+  "a": "Panem",
+  "w": [
+   "Gilead",
+   "Oceania",
+   "Tributia"
+  ],
+  "d": 2,
+  "sub": "The Hunger Games"
+ },
+ {
+  "q": "What is the second book in The Hunger Games trilogy?",
+  "a": "Catching Fire",
+  "w": [
+   "Mockingjay",
+   "Divergent",
+   "Insurgent"
+  ],
+  "d": 2,
+  "sub": "The Hunger Games"
+ },
+ {
+  "q": "What is the title of the 2020 prequel novel about a young Coriolanus Snow?",
+  "a": "The Ballad of Songbirds and Snakes",
+  "w": [
+   "Sunrise on the Reaping",
+   "The Mockingjay Rises",
+   "The Tenth Games"
+  ],
+  "d": 2,
+  "sub": "The Hunger Games"
+ },
+ {
+  "q": "What is the name of Katniss's stylist, who designs her fiery dress?",
+  "a": "Cinna",
+  "w": [
+   "Effie Trinket",
+   "Portia",
+   "Caesar Flickerman"
+  ],
+  "d": 2,
+  "sub": "The Hunger Games"
+ },
+ {
+  "q": "Who is the escort for District 12 tributes, known for her wigs and manners?",
+  "a": "Effie Trinket",
+  "w": [
+   "Cinna",
+   "Venia",
+   "Octavia"
+  ],
+  "d": 2,
+  "sub": "The Hunger Games"
+ },
+ {
+  "q": "What is the name of the young girl from District 11 who allies with Katniss?",
+  "a": "Rue",
+  "w": [
+   "Clove",
+   "Foxface",
+   "Glimmer"
+  ],
+  "d": 2,
+  "sub": "The Hunger Games"
+ },
+ {
+  "q": "What does Peeta's family do for a living?",
+  "a": "They run a bakery",
+  "w": [
+   "They mine coal",
+   "They run a butcher shop",
+   "They make shoes"
+  ],
+  "d": 2,
+  "sub": "The Hunger Games"
+ },
+ {
+  "q": "What is Katniss's weapon of choice?",
+  "a": "Bow and arrow",
+  "w": [
+   "Knife",
+   "Spear",
+   "Trident"
+  ],
+  "d": 1,
+  "sub": "The Hunger Games"
+ },
+ {
+  "q": "What is District 12's main industry?",
+  "a": "Coal mining",
+  "w": [
+   "Fishing",
+   "Agriculture",
+   "Lumber"
+  ],
+  "d": 2,
+  "sub": "The Hunger Games"
+ },
+ {
+  "q": "What are the poisonous berries Katniss and Peeta threaten to eat called?",
+  "a": "Nightlock",
+  "w": [
+   "Deathberry",
+   "Wolfsbane",
+   "Bloodroot"
+  ],
+  "d": 3,
+  "sub": "The Hunger Games"
+ },
+ {
+  "q": "Which handsome District 4 victor fights with a trident?",
+  "a": "Finnick Odair",
+  "w": [
+   "Cato",
+   "Gloss",
+   "Brutus"
+  ],
+  "d": 2,
+  "sub": "The Hunger Games"
+ },
+ {
+  "q": "Who is the Head Gamemaker during Katniss's first Hunger Games?",
+  "a": "Seneca Crane",
+  "w": [
+   "Plutarch Heavensbee",
+   "Caesar Flickerman",
+   "Claudius Templesmith"
+  ],
+  "d": 3,
+  "sub": "The Hunger Games"
+ },
+ {
+  "q": "Which actress played Katniss in the films?",
+  "a": "Jennifer Lawrence",
+  "w": [
+   "Shailene Woodley",
+   "Emma Stone",
+   "Kristen Stewart"
+  ],
+  "d": 1,
+  "sub": "The Hunger Games"
+ },
+ {
+  "q": "Which district, believed destroyed, secretly survives underground?",
+  "a": "District 13",
+  "w": [
+   "District 12",
+   "District 1",
+   "District 9"
+  ],
+  "d": 2,
+  "sub": "The Hunger Games"
+ },
+ {
+  "q": "How many tributes compete in a standard Hunger Games?",
+  "a": "24",
+  "w": [
+   "12",
+   "20",
+   "36"
+  ],
+  "d": 1,
+  "sub": "The Hunger Games"
+ },
+ {
+  "q": "What are the Capitol-engineered birds that could repeat overheard conversations?",
+  "a": "Jabberjays",
+  "w": [
+   "Mockingjays",
+   "Tracker jackers",
+   "Muttations"
+  ],
+  "d": 3,
+  "sub": "The Hunger Games"
+ },
+ {
+  "q": "What is the name of Prim's scruffy cat?",
+  "a": "Buttercup",
+  "w": [
+   "Whiskers",
+   "Mittens",
+   "Cinder"
+  ],
+  "d": 3,
+  "sub": "The Hunger Games"
+ },
+ {
+  "q": "What is the name of the District 12 tribute Snow mentors in The Ballad of Songbirds and Snakes?",
+  "a": "Lucy Gray Baird",
+  "w": [
+   "Maude Ivory",
+   "Sejanus Plinth",
+   "Tigris Snow"
+  ],
+  "d": 3,
+  "sub": "The Hunger Games"
+ },
+ {
+  "q": "Who wrote the Twilight series?",
+  "a": "Stephenie Meyer",
+  "w": [
+   "Suzanne Collins",
+   "Anne Rice",
+   "Cassandra Clare"
+  ],
+  "d": 1,
+  "sub": "Twilight"
+ },
+ {
+  "q": "What is the name of Twilight's heroine?",
+  "a": "Bella Swan",
+  "w": [
+   "Alice Cullen",
+   "Rosalie Hale",
+   "Leah Clearwater"
+  ],
+  "d": 1,
+  "sub": "Twilight"
+ },
+ {
+  "q": "What is the name of the vampire Bella falls in love with?",
+  "a": "Edward Cullen",
+  "w": [
+   "Jacob Black",
+   "Jasper Hale",
+   "Emmett Cullen"
+  ],
+  "d": 1,
+  "sub": "Twilight"
+ },
+ {
+  "q": "In what small rainy Washington town is Twilight set?",
+  "a": "Forks",
+  "w": [
+   "Aberdeen",
+   "Port Angeles",
+   "Tacoma"
+  ],
+  "d": 2,
+  "sub": "Twilight"
+ },
+ {
+  "q": "Jacob Black belongs to which Native American tribe?",
+  "a": "Quileute",
+  "w": [
+   "Makah",
+   "Lakota",
+   "Navajo"
+  ],
+  "d": 3,
+  "sub": "Twilight"
+ },
+ {
+  "q": "Which actor played Edward Cullen in the films?",
+  "a": "Robert Pattinson",
+  "w": [
+   "Taylor Lautner",
+   "Kellan Lutz",
+   "Cam Gigandet"
+  ],
+  "d": 1,
+  "sub": "Twilight"
+ },
+ {
+  "q": "Which actress played Bella Swan?",
+  "a": "Kristen Stewart",
+  "w": [
+   "Ashley Greene",
+   "Nikki Reed",
+   "Anna Kendrick"
+  ],
+  "d": 1,
+  "sub": "Twilight"
+ },
+ {
+  "q": "What is the second book in the Twilight series?",
+  "a": "New Moon",
+  "w": [
+   "Eclipse",
+   "Breaking Dawn",
+   "Midnight Sun"
+  ],
+  "d": 2,
+  "sub": "Twilight"
+ },
+ {
+  "q": "What is the name of Bella and Edward's daughter?",
+  "a": "Renesmee",
+  "w": [
+   "Renée",
+   "Esme",
+   "Rosalie"
+  ],
+  "d": 2,
+  "sub": "Twilight"
+ },
+ {
+  "q": "What is the name of the powerful vampire coven based in Italy?",
+  "a": "The Volturi",
+  "w": [
+   "The Denali coven",
+   "The Nomads",
+   "The Romanians"
+  ],
+  "d": 2,
+  "sub": "Twilight"
+ },
+ {
+  "q": "What happens to Twilight's vampires when they stand in sunlight?",
+  "a": "Their skin sparkles",
+  "w": [
+   "They burst into flames",
+   "They turn to stone",
+   "They become invisible"
+  ],
+  "d": 1,
+  "sub": "Twilight"
+ },
+ {
+  "q": "What is Bella's father Charlie's job?",
+  "a": "Police chief",
+  "w": [
+   "Doctor",
+   "Teacher",
+   "Fisherman"
+  ],
+  "d": 2,
+  "sub": "Twilight"
+ },
+ {
+  "q": "Which Cullen works as a doctor?",
+  "a": "Carlisle",
+  "w": [
+   "Jasper",
+   "Emmett",
+   "Edward"
+  ],
+  "d": 2,
+  "sub": "Twilight"
+ },
+ {
+  "q": "Which Cullen sister can see visions of the future?",
+  "a": "Alice",
+  "w": [
+   "Rosalie",
+   "Esme",
+   "Bella"
+  ],
+  "d": 2,
+  "sub": "Twilight"
+ },
+ {
+  "q": "What is Edward Cullen's special vampire ability?",
+  "a": "Reading minds",
+  "w": [
+   "Seeing the future",
+   "Controlling emotions",
+   "Shielding others"
+  ],
+  "d": 1,
+  "sub": "Twilight"
+ },
+ {
+  "q": "Which 2020 book retells the events of Twilight from Edward's point of view?",
+  "a": "Midnight Sun",
+  "w": [
+   "Life and Death",
+   "Breaking Dawn",
+   "The Short Second Life of Bree Tanner"
+  ],
+  "d": 3,
+  "sub": "Twilight"
+ },
+ {
+  "q": "What is the third book in the Twilight series?",
+  "a": "Eclipse",
+  "w": [
+   "New Moon",
+   "Breaking Dawn",
+   "Midnight Sun"
+  ],
+  "d": 2,
+  "sub": "Twilight"
+ },
+ {
+  "q": "Game of Thrones is based on which book series?",
+  "a": "A Song of Ice and Fire",
+  "w": [
+   "The Wheel of Time",
+   "The Dark Tower",
+   "The Kingkiller Chronicle"
+  ],
+  "d": 1,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "Who wrote the books behind Game of Thrones?",
+  "a": "George R.R. Martin",
+  "w": [
+   "J.R.R. Tolkien",
+   "Robert Jordan",
+   "Patrick Rothfuss"
+  ],
+  "d": 1,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "What are the words of House Stark?",
+  "a": "Winter Is Coming",
+  "w": [
+   "Fire and Blood",
+   "Ours Is the Fury",
+   "We Do Not Sow"
+  ],
+  "d": 1,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "What are the official words of House Lannister?",
+  "a": "Hear Me Roar!",
+  "w": [
+   "Fire and Blood",
+   "Ours Is the Fury",
+   "Growing Strong"
+  ],
+  "d": 3,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "What is the ancestral castle of House Stark?",
+  "a": "Winterfell",
+  "w": [
+   "Casterly Rock",
+   "Riverrun",
+   "The Eyrie"
+  ],
+  "d": 1,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "What is the capital of the Seven Kingdoms?",
+  "a": "King's Landing",
+  "w": [
+   "Winterfell",
+   "Oldtown",
+   "Dragonstone"
+  ],
+  "d": 1,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "How many dragons hatch for Daenerys at the end of season one?",
+  "a": "Three",
+  "w": [
+   "Two",
+   "Four",
+   "Five"
+  ],
+  "d": 1,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "Which of Daenerys's dragons is named after her late husband?",
+  "a": "Drogon",
+  "w": [
+   "Rhaegal",
+   "Viserion",
+   "Balerion"
+  ],
+  "d": 2,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "Which order, guarding the Wall, does Jon Snow join?",
+  "a": "The Night's Watch",
+  "w": [
+   "The Kingsguard",
+   "The Golden Company",
+   "The Brotherhood Without Banners"
+  ],
+  "d": 1,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "What is the name of Jon Snow's white direwolf?",
+  "a": "Ghost",
+  "w": [
+   "Summer",
+   "Grey Wind",
+   "Shaggydog"
+  ],
+  "d": 2,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "What does Arya Stark name her slim sword?",
+  "a": "Needle",
+  "w": [
+   "Longclaw",
+   "Oathkeeper",
+   "Widow's Wail"
+  ],
+  "d": 1,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "What is the name of Arya's direwolf?",
+  "a": "Nymeria",
+  "w": [
+   "Lady",
+   "Summer",
+   "Ghost"
+  ],
+  "d": 2,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "Which actor played Tyrion Lannister?",
+  "a": "Peter Dinklage",
+  "w": [
+   "Nikolaj Coster-Waldau",
+   "Charles Dance",
+   "Iain Glen"
+  ],
+  "d": 1,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "The Red Wedding takes place at the castle of which house?",
+  "a": "House Frey",
+  "w": [
+   "House Bolton",
+   "House Tully",
+   "House Lannister"
+  ],
+  "d": 2,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "According to legend, the Iron Throne was forged from what?",
+  "a": "The swords of Aegon's defeated enemies",
+  "w": [
+   "Melted Valyrian chains",
+   "The armor of fallen kings",
+   "The bones of dragons"
+  ],
+  "d": 2,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "Hodor's name turns out to come from which phrase?",
+  "a": "Hold the door",
+  "w": [
+   "Hold the horse",
+   "Hold the gate",
+   "Hold the road"
+  ],
+  "d": 1,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "How tall is the Wall in the north, according to the books and show?",
+  "a": "700 feet",
+  "w": [
+   "300 feet",
+   "1,000 feet",
+   "500 feet"
+  ],
+  "d": 3,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "Jon Snow's true mother is revealed to be whom?",
+  "a": "Lyanna Stark",
+  "w": [
+   "Catelyn Stark",
+   "Elia Martell",
+   "Lysa Arryn"
+  ],
+  "d": 2,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "Who kills the Night King?",
+  "a": "Arya Stark",
+  "w": [
+   "Jon Snow",
+   "Daenerys Targaryen",
+   "Bran Stark"
+  ],
+  "d": 2,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "Who admitted to poisoning King Joffrey at his wedding?",
+  "a": "Olenna Tyrell",
+  "w": [
+   "Tyrion Lannister",
+   "Sansa Stark",
+   "Varys"
+  ],
+  "d": 2,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "What is Littlefinger's real name?",
+  "a": "Petyr Baelish",
+  "w": [
+   "Varys",
+   "Bronn",
+   "Davos Seaworth"
+  ],
+  "d": 2,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "Which eunuch spymaster is known as the Spider?",
+  "a": "Varys",
+  "w": [
+   "Littlefinger",
+   "Qyburn",
+   "Pycelle"
+  ],
+  "d": 2,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "Which tall warrior woman swore to serve Catelyn Stark?",
+  "a": "Brienne of Tarth",
+  "w": [
+   "Yara Greyjoy",
+   "Lyanna Mormont",
+   "Ygritte"
+  ],
+  "d": 1,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "House Greyjoy rules which region?",
+  "a": "The Iron Islands",
+  "w": [
+   "The Reach",
+   "Dorne",
+   "The Vale"
+  ],
+  "d": 2,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "Sean Bean played Ned Stark and which member of the Fellowship in Lord of the Rings?",
+  "a": "Boromir",
+  "w": [
+   "Aragorn",
+   "Legolas",
+   "Faramir"
+  ],
+  "d": 1,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "What green, explosive substance does Tyrion use at the Battle of the Blackwater?",
+  "a": "Wildfire",
+  "w": [
+   "Dragonfire",
+   "Greek fire",
+   "Moonfire"
+  ],
+  "d": 1,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "In which Free City do the Faceless Men have their House of Black and White?",
+  "a": "Braavos",
+  "w": [
+   "Pentos",
+   "Volantis",
+   "Meereen"
+  ],
+  "d": 3,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "Who is Daenerys's Dothraki husband in season one?",
+  "a": "Khal Drogo",
+  "w": [
+   "Khal Moro",
+   "Rakharo",
+   "Daario Naharis"
+  ],
+  "d": 1,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "Who is named king of the Six Kingdoms at the end of the TV series?",
+  "a": "Bran Stark",
+  "w": [
+   "Jon Snow",
+   "Sansa Stark",
+   "Tyrion Lannister"
+  ],
+  "d": 2,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "Besides Valyrian steel, what material can kill White Walkers?",
+  "a": "Dragonglass",
+  "w": [
+   "Wildfire",
+   "Silver",
+   "Weirwood"
+  ],
+  "d": 2,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "What is the name of Cersei Lannister's twin brother?",
+  "a": "Jaime",
+  "w": [
+   "Tyrion",
+   "Tywin",
+   "Lancel"
+  ],
+  "d": 1,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "What is the real name of the scarred warrior known as the Hound?",
+  "a": "Sandor Clegane",
+  "w": [
+   "Gregor Clegane",
+   "Bronn",
+   "Ilyn Payne"
+  ],
+  "d": 2,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "What is the title of the Game of Thrones prequel series that premiered in 2022?",
+  "a": "House of the Dragon",
+  "w": [
+   "Blood of the Dragon",
+   "The Targaryen Age",
+   "A Knight of the Seven Kingdoms"
+  ],
+  "d": 1,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "How many seasons did Game of Thrones run?",
+  "a": "Eight",
+  "w": [
+   "Six",
+   "Seven",
+   "Ten"
+  ],
+  "d": 1,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "Jaime Lannister earned the name Kingslayer by killing which king?",
+  "a": "Aerys II, the Mad King",
+  "w": [
+   "Robert Baratheon",
+   "Joffrey Baratheon",
+   "Aegon the Conqueror"
+  ],
+  "d": 2,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "Who wrote the novel The Princess Bride?",
+  "a": "William Goldman",
+  "w": [
+   "Roald Dahl",
+   "Neil Gaiman",
+   "Terry Pratchett"
+  ],
+  "d": 3,
+  "sub": "The Princess Bride"
+ },
+ {
+  "q": "Who directed the 1987 film The Princess Bride?",
+  "a": "Rob Reiner",
+  "w": [
+   "Ron Howard",
+   "Rob Marshall",
+   "Steven Spielberg"
+  ],
+  "d": 2,
+  "sub": "The Princess Bride"
+ },
+ {
+  "q": "What phrase does Westley say to Buttercup that really means I love you?",
+  "a": "As you wish",
+  "w": [
+   "At your service",
+   "Whatever you desire",
+   "Truly yours"
+  ],
+  "d": 1,
+  "sub": "The Princess Bride"
+ },
+ {
+  "q": "Inigo Montoya seeks revenge on a man with what unusual feature?",
+  "a": "Six fingers on his right hand",
+  "w": [
+   "A scar across his eye",
+   "A missing ear",
+   "A silver tooth"
+  ],
+  "d": 1,
+  "sub": "The Princess Bride"
+ },
+ {
+  "q": "What is the name of the six-fingered man?",
+  "a": "Count Rugen",
+  "w": [
+   "Prince Humperdinck",
+   "Vizzini",
+   "Yellin"
+  ],
+  "d": 2,
+  "sub": "The Princess Bride"
+ },
+ {
+  "q": "What is the name of the gentle giant in The Princess Bride?",
+  "a": "Fezzik",
+  "w": [
+   "Inigo",
+   "Vizzini",
+   "Valerie"
+  ],
+  "d": 1,
+  "sub": "The Princess Bride"
+ },
+ {
+  "q": "Which wrestler played the giant Fezzik?",
+  "a": "André the Giant",
+  "w": [
+   "Hulk Hogan",
+   "The Rock",
+   "Big Show"
+  ],
+  "d": 1,
+  "sub": "The Princess Bride"
+ },
+ {
+  "q": "Which word does Vizzini keep exclaiming, though it may not mean what he thinks?",
+  "a": "Inconceivable",
+  "w": [
+   "Impossible",
+   "Unbelievable",
+   "Preposterous"
+  ],
+  "d": 1,
+  "sub": "The Princess Bride"
+ },
+ {
+  "q": "What feared pirate identity does Westley secretly take on?",
+  "a": "The Dread Pirate Roberts",
+  "w": [
+   "Captain Blackheart",
+   "The Black Corsair",
+   "The Sea Wolf"
+  ],
+  "d": 1,
+  "sub": "The Princess Bride"
+ },
+ {
+  "q": "What odorless, deadly poison is used in the battle of wits?",
+  "a": "Iocane powder",
+  "w": [
+   "Arsenic",
+   "Hemlock",
+   "Nightshade"
+  ],
+  "d": 2,
+  "sub": "The Princess Bride"
+ },
+ {
+  "q": "In the Fire Swamp, what does R.O.U.S. stand for?",
+  "a": "Rodents of Unusual Size",
+  "w": [
+   "Rats of Unusual Strength",
+   "Reptiles of Unusual Size",
+   "Rodents of Unknown Species"
+  ],
+  "d": 2,
+  "sub": "The Princess Bride"
+ },
+ {
+  "q": "Which comedian played Miracle Max?",
+  "a": "Billy Crystal",
+  "w": [
+   "Mel Brooks",
+   "Robin Williams",
+   "Wallace Shawn"
+  ],
+  "d": 2,
+  "sub": "The Princess Bride"
+ },
+ {
+  "q": "What is the name of the scheming prince who wants to marry Buttercup?",
+  "a": "Prince Humperdinck",
+  "w": [
+   "Prince Rugen",
+   "Prince Florin",
+   "Prince Westley"
+  ],
+  "d": 1,
+  "sub": "The Princess Bride"
+ },
+ {
+  "q": "Which actress played Buttercup?",
+  "a": "Robin Wright",
+  "w": [
+   "Meg Ryan",
+   "Elisabeth Shue",
+   "Kelly McGillis"
+  ],
+  "d": 2,
+  "sub": "The Princess Bride"
+ },
+ {
+  "q": "Which actor played the sick grandson being read the story?",
+  "a": "Fred Savage",
+  "w": [
+   "Sean Astin",
+   "Corey Feldman",
+   "Macaulay Culkin"
+  ],
+  "d": 3,
+  "sub": "The Princess Bride"
+ },
+ {
+  "q": "Miracle Max declares Westley is not all dead, but only what?",
+  "a": "Mostly dead",
+  "w": [
+   "Half dead",
+   "Nearly dead",
+   "Slightly dead"
+  ],
+  "d": 1,
+  "sub": "The Princess Bride"
+ },
+ {
+  "q": "What is the name of Humperdinck's country, rival of Guilder?",
+  "a": "Florin",
+  "w": [
+   "Genovia",
+   "Sylvania",
+   "Ruritania"
+  ],
+  "d": 3,
+  "sub": "The Princess Bride"
+ },
+ {
+  "q": "Who plays Captain Jack Sparrow?",
+  "a": "Johnny Depp",
+  "w": [
+   "Orlando Bloom",
+   "Geoffrey Rush",
+   "Javier Bardem"
+  ],
+  "d": 1,
+  "sub": "Pirates of the Caribbean"
+ },
+ {
+  "q": "What is the name of Jack Sparrow's ship?",
+  "a": "The Black Pearl",
+  "w": [
+   "The Flying Dutchman",
+   "Queen Anne's Revenge",
+   "The Interceptor"
+  ],
+  "d": 1,
+  "sub": "Pirates of the Caribbean"
+ },
+ {
+  "q": "Barbossa's crew is cursed after taking what?",
+  "a": "Aztec gold",
+  "w": [
+   "Spanish silver",
+   "Mayan jade",
+   "Inca emeralds"
+  ],
+  "d": 2,
+  "sub": "Pirates of the Caribbean"
+ },
+ {
+  "q": "What ship does Davy Jones captain?",
+  "a": "The Flying Dutchman",
+  "w": [
+   "The Black Pearl",
+   "The Silent Mary",
+   "The Endeavour"
+  ],
+  "d": 1,
+  "sub": "Pirates of the Caribbean"
+ },
+ {
+  "q": "Which actor played Will Turner?",
+  "a": "Orlando Bloom",
+  "w": [
+   "Johnny Depp",
+   "Jack Davenport",
+   "Brenton Thwaites"
+  ],
+  "d": 1,
+  "sub": "Pirates of the Caribbean"
+ },
+ {
+  "q": "Which actress played Elizabeth Swann?",
+  "a": "Keira Knightley",
+  "w": [
+   "Natalie Portman",
+   "Penélope Cruz",
+   "Kaya Scodelario"
+  ],
+  "d": 1,
+  "sub": "Pirates of the Caribbean"
+ },
+ {
+  "q": "The Pirates of the Caribbean films are based on what?",
+  "a": "A Disney theme park ride",
+  "w": [
+   "A classic novel",
+   "A comic book series",
+   "A video game"
+  ],
+  "d": 1,
+  "sub": "Pirates of the Caribbean"
+ },
+ {
+  "q": "What is the name of Barbossa's pet monkey?",
+  "a": "Jack",
+  "w": [
+   "Pintel",
+   "Ragetti",
+   "Cotton"
+  ],
+  "d": 3,
+  "sub": "Pirates of the Caribbean"
+ },
+ {
+  "q": "What sea monster does Davy Jones command?",
+  "a": "The Kraken",
+  "w": [
+   "Leviathan",
+   "Charybdis",
+   "The Midgard Serpent"
+  ],
+  "d": 1,
+  "sub": "Pirates of the Caribbean"
+ },
+ {
+  "q": "What does Jack Sparrow's compass point toward?",
+  "a": "The thing you want most",
+  "w": [
+   "Magnetic north",
+   "The nearest treasure",
+   "The way home"
+  ],
+  "d": 1,
+  "sub": "Pirates of the Caribbean"
+ },
+ {
+  "q": "What is Blackbeard searching for in On Stranger Tides?",
+  "a": "The Fountain of Youth",
+  "w": [
+   "The Holy Grail",
+   "The Trident of Poseidon",
+   "El Dorado"
+  ],
+  "d": 1,
+  "sub": "Pirates of the Caribbean"
+ },
+ {
+  "q": "Which Rolling Stones guitarist played Jack Sparrow's father?",
+  "a": "Keith Richards",
+  "w": [
+   "Mick Jagger",
+   "Ronnie Wood",
+   "Charlie Watts"
+  ],
+  "d": 2,
+  "sub": "Pirates of the Caribbean"
+ },
+ {
+  "q": "What is the subtitle of the first Pirates of the Caribbean film?",
+  "a": "The Curse of the Black Pearl",
+  "w": [
+   "Dead Man's Chest",
+   "At World's End",
+   "On Stranger Tides"
+  ],
+  "d": 2,
+  "sub": "Pirates of the Caribbean"
+ },
+ {
+  "q": "On what hidden island did Barbossa's crew store the cursed treasure?",
+  "a": "Isla de Muerta",
+  "w": [
+   "Isla Cruces",
+   "Tortuga",
+   "Shipwreck Cove"
+  ],
+  "d": 3,
+  "sub": "Pirates of the Caribbean"
+ },
+ {
+  "q": "Which naval officer is Elizabeth's suitor in the first film?",
+  "a": "Commodore Norrington",
+  "w": [
+   "Lord Cutler Beckett",
+   "Governor Swann",
+   "Lieutenant Gillette"
+  ],
+  "d": 2,
+  "sub": "Pirates of the Caribbean"
+ },
+ {
+  "q": "What is the nickname of Will Turner's pirate father?",
+  "a": "Bootstrap Bill",
+  "w": [
+   "Bloody Bill",
+   "Black Bill",
+   "Bonnie Bill"
+  ],
+  "d": 3,
+  "sub": "Pirates of the Caribbean"
+ },
+ {
+  "q": "The mystic Tia Dalma is revealed to be which sea goddess?",
+  "a": "Calypso",
+  "w": [
+   "Amphitrite",
+   "Thetis",
+   "Tethys"
+  ],
+  "d": 3,
+  "sub": "Pirates of the Caribbean"
+ },
+ {
+  "q": "Where does Davy Jones keep his still-beating heart?",
+  "a": "In a locked chest",
+  "w": [
+   "In a bottle",
+   "In his ship's hull",
+   "In a cave on Tortuga"
+  ],
+  "d": 1,
+  "sub": "Pirates of the Caribbean"
+ },
+ {
+  "q": "Which pirate's ship is the Queen Anne's Revenge in On Stranger Tides?",
+  "a": "Blackbeard",
+  "w": [
+   "Captain Teague",
+   "Davy Jones",
+   "Captain Salazar"
+  ],
+  "d": 2,
+  "sub": "Pirates of the Caribbean"
+ },
+ {
+  "q": "What is Batman's secret identity?",
+  "a": "Bruce Wayne",
+  "w": [
+   "Clark Kent",
+   "Dick Grayson",
+   "Oliver Queen"
+  ],
+  "d": 1,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "What name does Superman use as a mild-mannered reporter?",
+  "a": "Clark Kent",
+  "w": [
+   "Bruce Wayne",
+   "Barry Allen",
+   "Hal Jordan"
+  ],
+  "d": 1,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "What is Superman's home planet?",
+  "a": "Krypton",
+  "w": [
+   "Daxam",
+   "Apokolips",
+   "Oa"
+  ],
+  "d": 1,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "What glowing green mineral weakens Superman?",
+  "a": "Kryptonite",
+  "w": [
+   "Vibranium",
+   "Adamantium",
+   "Nth metal"
+  ],
+  "d": 1,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "What was Superman's birth name on his home planet?",
+  "a": "Kal-El",
+  "w": [
+   "Jor-El",
+   "Zod",
+   "Kara Zor-El"
+  ],
+  "d": 2,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "What is the name of Batman's loyal butler?",
+  "a": "Alfred Pennyworth",
+  "w": [
+   "Lucius Fox",
+   "Jarvis",
+   "James Gordon"
+  ],
+  "d": 1,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "What is the name of Wonder Woman's island home of the Amazons?",
+  "a": "Themyscira",
+  "w": [
+   "Atlantis",
+   "Krypton",
+   "Avalon"
+  ],
+  "d": 2,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "What is Wonder Woman's civilian name?",
+  "a": "Diana Prince",
+  "w": [
+   "Diana Ross",
+   "Kara Danvers",
+   "Selina Kyle"
+  ],
+  "d": 1,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "What magical weapon compels anyone it binds to tell the truth?",
+  "a": "Wonder Woman's lasso",
+  "w": [
+   "Batman's grappling hook",
+   "Green Lantern's ring",
+   "Aquaman's trident"
+  ],
+  "d": 1,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "What is the name of the forensic scientist who becomes the Flash, struck by lightning in his lab?",
+  "a": "Barry Allen",
+  "w": [
+   "Hal Jordan",
+   "Oliver Queen",
+   "Arthur Curry"
+  ],
+  "d": 2,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "Where does Green Lantern's power come from?",
+  "a": "A power ring",
+  "w": [
+   "An ancient amulet",
+   "A cosmic belt",
+   "A magic sword"
+  ],
+  "d": 1,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "Hal Jordan's power ring was famously powerless against things of what color?",
+  "a": "Yellow",
+  "w": [
+   "Red",
+   "Black",
+   "Green"
+  ],
+  "d": 2,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "What is Aquaman's civilian name?",
+  "a": "Arthur Curry",
+  "w": [
+   "Arthur Pendragon",
+   "Orin Waters",
+   "Victor Stone"
+  ],
+  "d": 2,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "What is Green Arrow's real name?",
+  "a": "Oliver Queen",
+  "w": [
+   "Roy Harper",
+   "Ray Palmer",
+   "Ted Kord"
+  ],
+  "d": 2,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "What is Harley Quinn's real name?",
+  "a": "Harleen Quinzel",
+  "w": [
+   "Harriet Quinn",
+   "Helena Quincy",
+   "Holly Quinlan"
+  ],
+  "d": 3,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "At which newspaper do Clark Kent and Lois Lane work?",
+  "a": "The Daily Planet",
+  "w": [
+   "The Daily Bugle",
+   "The Gotham Gazette",
+   "The Metropolis Times"
+  ],
+  "d": 1,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "In which city does Batman fight crime?",
+  "a": "Gotham City",
+  "w": [
+   "Metropolis",
+   "Central City",
+   "Star City"
+  ],
+  "d": 1,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "In which city does Superman live and work?",
+  "a": "Metropolis",
+  "w": [
+   "Gotham City",
+   "Coast City",
+   "Smallville"
+  ],
+  "d": 1,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "Which villain was once Gotham's district attorney, Harvey Dent?",
+  "a": "Two-Face",
+  "w": [
+   "The Riddler",
+   "Scarecrow",
+   "Mr. Freeze"
+  ],
+  "d": 2,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "What is the Riddler's real name?",
+  "a": "Edward Nygma",
+  "w": [
+   "Oswald Cobblepot",
+   "Jonathan Crane",
+   "Victor Fries"
+  ],
+  "d": 2,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "What is the Penguin's real name?",
+  "a": "Oswald Cobblepot",
+  "w": [
+   "Edward Nygma",
+   "Roman Sionis",
+   "Waylon Jones"
+  ],
+  "d": 3,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "What is Catwoman's real name?",
+  "a": "Selina Kyle",
+  "w": [
+   "Pamela Isley",
+   "Harleen Quinzel",
+   "Talia al Ghul"
+  ],
+  "d": 2,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "Which villain famously broke Batman's back in the Knightfall story?",
+  "a": "Bane",
+  "w": [
+   "Killer Croc",
+   "Deathstroke",
+   "Ra's al Ghul"
+  ],
+  "d": 3,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "Who was the first Robin?",
+  "a": "Dick Grayson",
+  "w": [
+   "Jason Todd",
+   "Tim Drake",
+   "Damian Wayne"
+  ],
+  "d": 3,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "What hero name does Dick Grayson take after leaving Robin behind?",
+  "a": "Nightwing",
+  "w": [
+   "Red Hood",
+   "Red Robin",
+   "Batwing"
+  ],
+  "d": 2,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "In many versions of the story, who murdered Bruce Wayne's parents?",
+  "a": "Joe Chill",
+  "w": [
+   "Joe Kerr",
+   "Carmine Falcone",
+   "Rupert Thorne"
+  ],
+  "d": 3,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "In which Kansas town did Superman grow up?",
+  "a": "Smallville",
+  "w": [
+   "Hill Valley",
+   "Wichita",
+   "Riverdale"
+  ],
+  "d": 1,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "Batman made his first appearance in which comic book in 1939?",
+  "a": "Detective Comics #27",
+  "w": [
+   "Action Comics #1",
+   "All-Star Comics #8",
+   "Batman #1"
+  ],
+  "d": 3,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "Superman debuted in 1938 in which comic book?",
+  "a": "Action Comics #1",
+  "w": [
+   "Detective Comics #27",
+   "Superman #1",
+   "Adventure Comics #1"
+  ],
+  "d": 3,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "Which actor won a posthumous Oscar for playing the Joker in The Dark Knight?",
+  "a": "Heath Ledger",
+  "w": [
+   "Jared Leto",
+   "Jack Nicholson",
+   "Joaquin Phoenix"
+  ],
+  "d": 1,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "Who directed The Dark Knight trilogy?",
+  "a": "Christopher Nolan",
+  "w": [
+   "Zack Snyder",
+   "Tim Burton",
+   "Matt Reeves"
+  ],
+  "d": 1,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "What is the name of Gotham's asylum for the criminally insane?",
+  "a": "Arkham Asylum",
+  "w": [
+   "Blackgate Asylum",
+   "Belle Reve Asylum",
+   "Iron Heights Asylum"
+  ],
+  "d": 2,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "Which bald billionaire is Superman's archenemy?",
+  "a": "Lex Luthor",
+  "w": [
+   "Brainiac",
+   "General Zod",
+   "Darkseid"
+  ],
+  "d": 1,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "What is the name of Darkseid's hellish home planet?",
+  "a": "Apokolips",
+  "w": [
+   "New Genesis",
+   "Thanagar",
+   "Oa"
+  ],
+  "d": 3,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "Which boy becomes the hero Shazam by saying a magic word?",
+  "a": "Billy Batson",
+  "w": [
+   "Freddy Freeman",
+   "Jimmy Olsen",
+   "Wally West"
+  ],
+  "d": 2,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "What is the name of Ra's al Ghul's daughter, who has a son with Batman?",
+  "a": "Talia",
+  "w": [
+   "Selina",
+   "Nyssa",
+   "Zatanna"
+  ],
+  "d": 3,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "Who played Batman in The Dark Knight trilogy?",
+  "a": "Christian Bale",
+  "w": [
+   "Ben Affleck",
+   "Michael Keaton",
+   "Robert Pattinson"
+  ],
+  "d": 1,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "Who played Superman in the 1978 film?",
+  "a": "Christopher Reeve",
+  "w": [
+   "George Reeves",
+   "Dean Cain",
+   "Brandon Routh"
+  ],
+  "d": 1,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "What rank does Batman's police ally James Gordon hold?",
+  "a": "Commissioner",
+  "w": [
+   "Chief",
+   "Sheriff",
+   "Captain"
+  ],
+  "d": 2,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "What is the real name of the hero Cyborg?",
+  "a": "Victor Stone",
+  "w": [
+   "Silas Stone",
+   "John Henry Irons",
+   "Garfield Logan"
+  ],
+  "d": 3,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "Which Batman villain uses fear toxin and was once Dr. Jonathan Crane?",
+  "a": "Scarecrow",
+  "w": [
+   "Mad Hatter",
+   "Hush",
+   "Clayface"
+  ],
+  "d": 2,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "What is Poison Ivy's real name?",
+  "a": "Pamela Isley",
+  "w": [
+   "Selina Kyle",
+   "Kirk Langstrom",
+   "Harleen Quinzel"
+  ],
+  "d": 3,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "What was Ash Ketchum's first Pokémon in the anime?",
+  "a": "Pikachu",
+  "w": [
+   "Charmander",
+   "Squirtle",
+   "Bulbasaur"
+  ],
+  "d": 1,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "Which Pokémon is number 001 in the National Pokédex?",
+  "a": "Bulbasaur",
+  "w": [
+   "Pikachu",
+   "Mew",
+   "Charmander"
+  ],
+  "d": 3,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "Which of these was a starter Pokémon in the original Red and Blue games?",
+  "a": "Squirtle",
+  "w": [
+   "Chikorita",
+   "Torchic",
+   "Totodile"
+  ],
+  "d": 1,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "What is Charmander's final evolution?",
+  "a": "Charizard",
+  "w": [
+   "Charmeleon",
+   "Dragonite",
+   "Arcanine"
+  ],
+  "d": 1,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "Which professor gives Ash his first Pokémon?",
+  "a": "Professor Oak",
+  "w": [
+   "Professor Elm",
+   "Professor Birch",
+   "Professor Rowan"
+  ],
+  "d": 1,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "Who is Ash's main rival in the original anime and grandson of Professor Oak?",
+  "a": "Gary Oak",
+  "w": [
+   "Brock",
+   "Paul",
+   "Silver"
+  ],
+  "d": 2,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "What are the names of the Team Rocket trio in the anime?",
+  "a": "Jessie, James and Meowth",
+  "w": [
+   "Butch, Cassidy and Wobbuffet",
+   "Jessie, Giovanni and Meowth",
+   "James, Archer and Persian"
+  ],
+  "d": 1,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "What type is Pikachu?",
+  "a": "Electric",
+  "w": [
+   "Normal",
+   "Fire",
+   "Psychic"
+  ],
+  "d": 1,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "Which evolution stone turns Eevee into Vaporeon?",
+  "a": "Water Stone",
+  "w": [
+   "Moon Stone",
+   "Thunder Stone",
+   "Leaf Stone"
+  ],
+  "d": 2,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "What is the name of Ash's hometown?",
+  "a": "Pallet Town",
+  "w": [
+   "Viridian City",
+   "Cerulean City",
+   "Pewter City"
+  ],
+  "d": 1,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "How many Pokémon were in the original Red and Blue games?",
+  "a": "151",
+  "w": [
+   "150",
+   "100",
+   "251"
+  ],
+  "d": 1,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "Mewtwo was cloned from the DNA of which Pokémon?",
+  "a": "Mew",
+  "w": [
+   "Ditto",
+   "Celebi",
+   "Arceus"
+  ],
+  "d": 2,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "What item wakes up a sleeping Snorlax blocking the road in Red and Blue?",
+  "a": "The Poké Flute",
+  "w": [
+   "A Silph Scope",
+   "A Super Potion",
+   "A Rare Candy"
+  ],
+  "d": 3,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "Which pink Pokémon sings everyone to sleep, then draws on their faces?",
+  "a": "Jigglypuff",
+  "w": [
+   "Clefairy",
+   "Chansey",
+   "Wigglytuff"
+  ],
+  "d": 1,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "Which Cerulean City gym leader travels with Ash and loves Water types?",
+  "a": "Misty",
+  "w": [
+   "Erika",
+   "Sabrina",
+   "May"
+  ],
+  "d": 1,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "Which type does Brock, the Pewter City gym leader, specialize in?",
+  "a": "Rock",
+  "w": [
+   "Water",
+   "Grass",
+   "Ground"
+  ],
+  "d": 2,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "Which legendary bird is an Ice and Flying type?",
+  "a": "Articuno",
+  "w": [
+   "Zapdos",
+   "Moltres",
+   "Lugia"
+  ],
+  "d": 3,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "Normal-type attacks have no effect on which type?",
+  "a": "Ghost",
+  "w": [
+   "Psychic",
+   "Dark",
+   "Steel"
+  ],
+  "d": 2,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "Which type is super effective against Fire?",
+  "a": "Water",
+  "w": [
+   "Grass",
+   "Ice",
+   "Bug"
+  ],
+  "d": 1,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "In what year was Pokémon Go released?",
+  "a": "2016",
+  "w": [
+   "2014",
+   "2018",
+   "2012"
+  ],
+  "d": 2,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "Who created Pokémon?",
+  "a": "Satoshi Tajiri",
+  "w": [
+   "Shigeru Miyamoto",
+   "Hideo Kojima",
+   "Masahiro Sakurai"
+  ],
+  "d": 3,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "What does Magikarp evolve into?",
+  "a": "Gyarados",
+  "w": [
+   "Goldeen",
+   "Seaking",
+   "Milotic"
+  ],
+  "d": 1,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "Which Poké Ball catches any wild Pokémon without fail?",
+  "a": "Master Ball",
+  "w": [
+   "Ultra Ball",
+   "Great Ball",
+   "Premier Ball"
+  ],
+  "d": 1,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "Onix evolves into Steelix when traded while holding what item?",
+  "a": "Metal Coat",
+  "w": [
+   "Dragon Scale",
+   "King's Rock",
+   "Hard Stone"
+  ],
+  "d": 3,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "What two types is Lucario?",
+  "a": "Fighting and Steel",
+  "w": [
+   "Fighting and Dark",
+   "Steel and Psychic",
+   "Fighting and Psychic"
+  ],
+  "d": 3,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "Which Pokémon can transform into a copy of any other Pokémon?",
+  "a": "Ditto",
+  "w": [
+   "Mew",
+   "Smeargle",
+   "Zorua"
+  ],
+  "d": 1,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "What does Pikachu evolve into?",
+  "a": "Raichu",
+  "w": [
+   "Pichu",
+   "Plusle",
+   "Jolteon"
+  ],
+  "d": 1,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "Which actor voiced Pikachu in the 2019 film Detective Pikachu?",
+  "a": "Ryan Reynolds",
+  "w": [
+   "Ryan Gosling",
+   "Chris Pratt",
+   "Jack Black"
+  ],
+  "d": 2,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "Which region's league was the first that Ash won in the anime?",
+  "a": "Alola",
+  "w": [
+   "Kalos",
+   "Sinnoh",
+   "Unova"
+  ],
+  "d": 3,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "What region was introduced in Pokémon Gold and Silver?",
+  "a": "Johto",
+  "w": [
+   "Hoenn",
+   "Sinnoh",
+   "Kanto"
+  ],
+  "d": 2,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "Which legendary Pokémon appears on the cover of Pokémon Silver?",
+  "a": "Lugia",
+  "w": [
+   "Ho-Oh",
+   "Suicune",
+   "Celebi"
+  ],
+  "d": 2,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "What two types is Gengar?",
+  "a": "Ghost and Poison",
+  "w": [
+   "Ghost and Dark",
+   "Ghost and Psychic",
+   "Dark and Poison"
+  ],
+  "d": 3,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "Which tiny Pokémon is the pre-evolution of Pikachu?",
+  "a": "Pichu",
+  "w": [
+   "Pachirisu",
+   "Dedenne",
+   "Togepi"
+  ],
+  "d": 2,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "In which region are Pokémon Ruby and Sapphire set?",
+  "a": "Hoenn",
+  "w": [
+   "Johto",
+   "Kalos",
+   "Galar"
+  ],
+  "d": 2,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "What is the name of Mario's brother?",
+  "a": "Luigi",
+  "w": [
+   "Wario",
+   "Toad",
+   "Waluigi"
+  ],
+  "d": 1,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "What was Mario called in the original 1981 Donkey Kong arcade game?",
+  "a": "Jumpman",
+  "w": [
+   "Mr. Video",
+   "Plumber Man",
+   "Hammer Man"
+  ],
+  "d": 3,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "What is Mario's trade?",
+  "a": "Plumber",
+  "w": [
+   "Carpenter",
+   "Electrician",
+   "Chef"
+  ],
+  "d": 1,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "What is the name of the princess Mario usually rescues?",
+  "a": "Princess Peach",
+  "w": [
+   "Princess Daisy",
+   "Princess Zelda",
+   "Princess Rosalina"
+  ],
+  "d": 1,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "What kind of creature is Bowser?",
+  "a": "A Koopa",
+  "w": [
+   "A Goomba",
+   "A dragon",
+   "A Boo"
+  ],
+  "d": 2,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "What is the name of the hero in The Legend of Zelda games?",
+  "a": "Link",
+  "w": [
+   "Zelda",
+   "Ganon",
+   "Epona"
+  ],
+  "d": 1,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "What is the name of the kingdom where most Zelda games take place?",
+  "a": "Hyrule",
+  "w": [
+   "Termina",
+   "Lorule",
+   "Mushroom Kingdom"
+  ],
+  "d": 1,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "Who is the main villain of The Legend of Zelda series?",
+  "a": "Ganon",
+  "w": [
+   "Bowser",
+   "Ridley",
+   "King K. Rool"
+  ],
+  "d": 1,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "What is the name of Link's fairy companion in Ocarina of Time?",
+  "a": "Navi",
+  "w": [
+   "Tatl",
+   "Midna",
+   "Fi"
+  ],
+  "d": 2,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "What is the name of Link's legendary blade that evil cannot touch?",
+  "a": "The Master Sword",
+  "w": [
+   "The Biggoron Sword",
+   "The Kokiri Sword",
+   "The Buster Sword"
+  ],
+  "d": 1,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "The Triforce is made up of Power, Wisdom and what?",
+  "a": "Courage",
+  "w": [
+   "Strength",
+   "Honor",
+   "Hope"
+  ],
+  "d": 1,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "Who is the designer who created Mario and The Legend of Zelda?",
+  "a": "Shigeru Miyamoto",
+  "w": [
+   "Satoru Iwata",
+   "Hideo Kojima",
+   "Gunpei Yokoi"
+  ],
+  "d": 2,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "When Nintendo was founded in 1889, what did it make?",
+  "a": "Playing cards",
+  "w": [
+   "Toys",
+   "Rice cookers",
+   "Pianos"
+  ],
+  "d": 2,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "What is the name of the green dinosaur Mario rides?",
+  "a": "Yoshi",
+  "w": [
+   "Birdo",
+   "Rex",
+   "Dino"
+  ],
+  "d": 1,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "In which game does Luigi explore a haunted house with a ghost-sucking vacuum?",
+  "a": "Luigi's Mansion",
+  "w": [
+   "Ghost House",
+   "Boo's Revenge",
+   "Luigi's Nightmare"
+  ],
+  "d": 1,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "Which Mario Kart item hunts down the racer in first place?",
+  "a": "The Spiny (blue) Shell",
+  "w": [
+   "The Red Shell",
+   "The Bob-omb",
+   "The Bullet Bill"
+  ],
+  "d": 1,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "What is the name of Kirby's home on Planet Popstar?",
+  "a": "Dream Land",
+  "w": [
+   "Cloud Kingdom",
+   "Star Valley",
+   "Sweet Land"
+  ],
+  "d": 2,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "What is the name of the bounty hunter heroine of Metroid?",
+  "a": "Samus Aran",
+  "w": [
+   "Zero Suit",
+   "Ridley",
+   "Krystal"
+  ],
+  "d": 2,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "What is the name of Mario's living hat sidekick in Super Mario Odyssey?",
+  "a": "Cappy",
+  "w": [
+   "Hatty",
+   "Toadette",
+   "Tippi"
+  ],
+  "d": 3,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "In what year was the Nintendo Switch released?",
+  "a": "2017",
+  "w": [
+   "2015",
+   "2019",
+   "2013"
+  ],
+  "d": 1,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "What are the mushroom-headed citizens of the Mushroom Kingdom called?",
+  "a": "Toads",
+  "w": [
+   "Shrooms",
+   "Goombas",
+   "Fungi"
+  ],
+  "d": 1,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "Who voiced Mario in The Super Mario Bros. Movie (2023)?",
+  "a": "Chris Pratt",
+  "w": [
+   "Jack Black",
+   "Charlie Day",
+   "Seth Rogen"
+  ],
+  "d": 1,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "In what year was The Legend of Zelda: Ocarina of Time released?",
+  "a": "1998",
+  "w": [
+   "1996",
+   "2000",
+   "2002"
+  ],
+  "d": 3,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "What is the title of the 2023 sequel to Breath of the Wild?",
+  "a": "Tears of the Kingdom",
+  "w": [
+   "Echoes of Wisdom",
+   "Skyward Sword",
+   "Twilight Princess"
+  ],
+  "d": 1,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "In Majora's Mask, Link has three days before what crashes into Termina?",
+  "a": "The moon",
+  "w": [
+   "A comet",
+   "A sky castle",
+   "A meteor"
+  ],
+  "d": 2,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "What is the name of Link's loyal horse?",
+  "a": "Epona",
+  "w": [
+   "Shadowfax",
+   "Agro",
+   "Roach"
+  ],
+  "d": 2,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "What is the currency in The Legend of Zelda games?",
+  "a": "Rupees",
+  "w": [
+   "Coins",
+   "Gil",
+   "Zenny"
+  ],
+  "d": 2,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "Which raccoon runs the shop and sells you a house in Animal Crossing?",
+  "a": "Tom Nook",
+  "w": [
+   "K.K. Slider",
+   "Isabelle",
+   "Mr. Resetti"
+  ],
+  "d": 2,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "What is the name of the fox pilot who leads Star Fox?",
+  "a": "Fox McCloud",
+  "w": [
+   "Falco Lombardi",
+   "Peppy Hare",
+   "Slippy Toad"
+  ],
+  "d": 2,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "Princess Daisy rules which kingdom?",
+  "a": "Sarasaland",
+  "w": [
+   "Mushroom Kingdom",
+   "Beanbean Kingdom",
+   "Dream Land"
+  ],
+  "d": 3,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "In what year was the original Game Boy released in North America?",
+  "a": "1989",
+  "w": [
+   "1985",
+   "1992",
+   "1994"
+  ],
+  "d": 3,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "Who was the damsel in distress in the original Donkey Kong arcade game?",
+  "a": "Pauline",
+  "w": [
+   "Peach",
+   "Daisy",
+   "Rosalina"
+  ],
+  "d": 2,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "Who created the Super Smash Bros. series, as well as Kirby?",
+  "a": "Masahiro Sakurai",
+  "w": [
+   "Satoru Iwata",
+   "Shigeru Miyamoto",
+   "Koji Kondo"
+  ],
+  "d": 3,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "Which crocodile king is Donkey Kong's archenemy?",
+  "a": "King K. Rool",
+  "w": [
+   "King Bob-omb",
+   "King Boo",
+   "Kamek"
+  ],
+  "d": 2,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "What is the Elvish (Sindarin) name for Mount Doom?",
+  "a": "Orodruin",
+  "w": [
+   "Angband",
+   "Thangorodrim",
+   "Caradhras"
+  ],
+  "d": 3,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "What is the name of King Théoden's horse?",
+  "a": "Snowmane",
+  "w": [
+   "Hasufel",
+   "Arod",
+   "Brego"
+  ],
+  "d": 3,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "What was the name of Bilbo Baggins's mother?",
+  "a": "Belladonna Took",
+  "w": [
+   "Primula Brandybuck",
+   "Lobelia Bracegirdle",
+   "Rosamunda Took"
+  ],
+  "d": 3,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "What was the name of Frodo's mother?",
+  "a": "Primula Brandybuck",
+  "w": [
+   "Belladonna Took",
+   "Esmeralda Took",
+   "Lobelia Bracegirdle"
+  ],
+  "d": 3,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "Which character is known to the Elves as Mithrandir?",
+  "a": "Gandalf",
+  "w": [
+   "Saruman",
+   "Elrond",
+   "Radagast"
+  ],
+  "d": 3,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "In The Hobbit, the mysterious Necromancer of Dol Guldur is really whom?",
+  "a": "Sauron",
+  "w": [
+   "Saruman",
+   "The Witch-king",
+   "Smaug"
+  ],
+  "d": 2,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "How many wizards, the Istari, came to Middle-earth?",
+  "a": "Five",
+  "w": [
+   "Three",
+   "Seven",
+   "Nine"
+  ],
+  "d": 3,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "What emblem appears on the banner of the King of Gondor?",
+  "a": "A white tree",
+  "w": [
+   "A white horse",
+   "A silver swan",
+   "A red eye"
+  ],
+  "d": 2,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "Which Elven smith forged the Rings of Power under Sauron's guidance?",
+  "a": "Celebrimbor",
+  "w": [
+   "Fëanor",
+   "Gil-galad",
+   "Círdan"
+  ],
+  "d": 3,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "Who cut the One Ring from Sauron's hand?",
+  "a": "Isildur",
+  "w": [
+   "Elendil",
+   "Gil-galad",
+   "Elrond"
+  ],
+  "d": 2,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "What priceless gift does Bilbo give Frodo in Rivendell?",
+  "a": "A mithril mail shirt",
+  "w": [
+   "An Elven cloak",
+   "The Arkenstone",
+   "A silver horn"
+  ],
+  "d": 2,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "Which member of the Fellowship is the son of the Thain of the Shire?",
+  "a": "Pippin",
+  "w": [
+   "Merry",
+   "Sam",
+   "Frodo"
+  ],
+  "d": 3,
+  "sub": "Lord of the Rings"
+ },
+ {
+  "q": "Which red-bearded dwarf guides the Pevensies in Prince Caspian?",
+  "a": "Trumpkin",
+  "w": [
+   "Trufflehunter",
+   "Puddleglum",
+   "Ginarrbrik"
+  ],
+  "d": 3,
+  "sub": "Narnia"
+ },
+ {
+  "q": "What is the name of the gloomy Marsh-wiggle in The Silver Chair?",
+  "a": "Puddleglum",
+  "w": [
+   "Reepicheep",
+   "Trumpkin",
+   "Glimfeather"
+  ],
+  "d": 3,
+  "sub": "Narnia"
+ },
+ {
+  "q": "What is the name of the castle where the Pevensies reign as kings and queens?",
+  "a": "Cair Paravel",
+  "w": [
+   "Anvard",
+   "Tashbaan",
+   "Harfang"
+  ],
+  "d": 2,
+  "sub": "Narnia"
+ },
+ {
+  "q": "Which lost prince, Caspian's son, is rescued in The Silver Chair?",
+  "a": "Rilian",
+  "w": [
+   "Rabadash",
+   "Corin",
+   "Tirian"
+  ],
+  "d": 3,
+  "sub": "Narnia"
+ },
+ {
+  "q": "Which actress voiced the Starfleet computer and was married to Gene Roddenberry?",
+  "a": "Majel Barrett",
+  "w": [
+   "Nichelle Nichols",
+   "Marina Sirtis",
+   "Kate Mulgrew"
+  ],
+  "d": 3,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "What potent alcoholic drink are Klingons famous for?",
+  "a": "Bloodwine",
+  "w": [
+   "Romulan ale",
+   "Saurian brandy",
+   "Kanar"
+  ],
+  "d": 3,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "What kind of being is Odo, the security chief on Deep Space Nine?",
+  "a": "A Changeling",
+  "w": [
+   "A Trill",
+   "A Betazoid",
+   "A Bajoran"
+  ],
+  "d": 2,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "What color is Vulcan blood?",
+  "a": "Green",
+  "w": [
+   "Blue",
+   "Purple",
+   "Silver"
+  ],
+  "d": 2,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "What musical instrument does Commander Riker play?",
+  "a": "Trombone",
+  "w": [
+   "Saxophone",
+   "Trumpet",
+   "Clarinet"
+  ],
+  "d": 3,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "Which scientist created the android Data?",
+  "a": "Dr. Noonien Soong",
+  "w": [
+   "Dr. Richard Daystrom",
+   "Dr. Zefram Cochrane",
+   "Dr. Ira Graves"
+  ],
+  "d": 3,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "Who captains the NX-01 in Star Trek: Enterprise?",
+  "a": "Jonathan Archer",
+  "w": [
+   "Christopher Pike",
+   "Robert April",
+   "Hikaru Sulu"
+  ],
+  "d": 2,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "What is Hikaru Sulu's main job on the original Enterprise?",
+  "a": "Helmsman",
+  "w": [
+   "Navigator",
+   "Chief engineer",
+   "Communications officer"
+  ],
+  "d": 2,
+  "sub": "Star Trek"
+ },
+ {
+  "q": "Which chief engineer of the park was played by Samuel L. Jackson?",
+  "a": "Ray Arnold",
+  "w": [
+   "Robert Muldoon",
+   "Donald Gennaro",
+   "Dennis Nedry"
+  ],
+  "d": 3,
+  "sub": "Jurassic Park"
+ },
+ {
+  "q": "Which character is eaten by the T. rex while hiding in an outhouse?",
+  "a": "Donald Gennaro",
+  "w": [
+   "Dennis Nedry",
+   "Ray Arnold",
+   "Robert Muldoon"
+  ],
+  "d": 2,
+  "sub": "Jurassic Park"
+ },
+ {
+  "q": "Which game warden utters Clever girl just before a raptor attacks?",
+  "a": "Robert Muldoon",
+  "w": [
+   "Alan Grant",
+   "Ray Arnold",
+   "Owen Grady"
+  ],
+  "d": 2,
+  "sub": "Jurassic Park"
+ },
+ {
+  "q": "Which rival company pays Dennis Nedry to steal embryos?",
+  "a": "Biosyn",
+  "w": [
+   "InGen",
+   "Masrani Global",
+   "Mantah Corp"
+  ],
+  "d": 3,
+  "sub": "Jurassic Park"
+ },
+ {
+  "q": "What is the name of Hammond's genetics company that creates the dinosaurs?",
+  "a": "InGen",
+  "w": [
+   "Biosyn",
+   "Umbrella",
+   "Cyberdyne"
+  ],
+  "d": 2,
+  "sub": "Jurassic Park"
+ },
+ {
+  "q": "Which actor played George McFly in the first film?",
+  "a": "Crispin Glover",
+  "w": [
+   "Thomas F. Wilson",
+   "James Tolkan",
+   "Christopher Lloyd"
+  ],
+  "d": 3,
+  "sub": "Back to the Future"
+ },
+ {
+  "q": "What toy brand is Marty's pink hoverboard in Part II?",
+  "a": "Mattel",
+  "w": [
+   "Nike",
+   "Hasbro",
+   "Tonka"
+  ],
+  "d": 3,
+  "sub": "Back to the Future"
+ },
+ {
+  "q": "After Marty knocks down a pine tree in 1955, what does Twin Pines Mall become?",
+  "a": "Lone Pine Mall",
+  "w": [
+   "One Pine Mall",
+   "Pine Valley Mall",
+   "Hill Valley Mall"
+  ],
+  "d": 3,
+  "sub": "Back to the Future"
+ },
+ {
+  "q": "Who directed the Back to the Future trilogy?",
+  "a": "Robert Zemeckis",
+  "w": [
+   "Steven Spielberg",
+   "Ron Howard",
+   "John Hughes"
+  ],
+  "d": 2,
+  "sub": "Back to the Future"
+ },
+ {
+  "q": "In the dark alternate 1985 of Part II, what is the name of Biff's casino?",
+  "a": "Biff Tannen's Pleasure Paradise",
+  "w": [
+   "Biff's Golden Palace",
+   "Tannen Tower Casino",
+   "Biff's Lucky Strike"
+  ],
+  "d": 3,
+  "sub": "Back to the Future"
+ },
+ {
+  "q": "At the end of Raiders, where is the Ark of the Covenant stored?",
+  "a": "A huge government warehouse",
+  "w": [
+   "A museum basement",
+   "A Cairo vault",
+   "A sunken ship"
+  ],
+  "d": 2,
+  "sub": "Indiana Jones"
+ },
+ {
+  "q": "At what college does Indy teach in Raiders of the Lost Ark?",
+  "a": "Marshall College",
+  "w": [
+   "Princeton College",
+   "Miskatonic University",
+   "Brookfield College"
+  ],
+  "d": 3,
+  "sub": "Indiana Jones"
+ },
+ {
+  "q": "In The Last Crusade, Dr. Elsa Schneider is secretly working with whom?",
+  "a": "The Nazis",
+  "w": [
+   "The Soviets",
+   "The Thuggee",
+   "The Vatican"
+  ],
+  "d": 2,
+  "sub": "Indiana Jones"
+ },
+ {
+  "q": "Which actor played Mutt Williams in Kingdom of the Crystal Skull?",
+  "a": "Shia LaBeouf",
+  "w": [
+   "Ke Huy Quan",
+   "River Phoenix",
+   "Logan Lerman"
+  ],
+  "d": 2,
+  "sub": "Indiana Jones"
+ },
+ {
+  "q": "Who played a teenage Indy in the opening of The Last Crusade?",
+  "a": "River Phoenix",
+  "w": [
+   "Sean Patrick Flanery",
+   "Corey Haim",
+   "Shia LaBeouf"
+  ],
+  "d": 2,
+  "sub": "Indiana Jones"
+ },
+ {
+  "q": "Katniss and Peeta win which numbered Hunger Games?",
+  "a": "The 74th",
+  "w": [
+   "The 50th",
+   "The 75th",
+   "The 76th"
+  ],
+  "d": 2,
+  "sub": "The Hunger Games"
+ },
+ {
+  "q": "Who is the leader of District 13 during the rebellion?",
+  "a": "Alma Coin",
+  "w": [
+   "Paylor",
+   "Plutarch Heavensbee",
+   "Boggs"
+  ],
+  "d": 2,
+  "sub": "The Hunger Games"
+ },
+ {
+  "q": "Beetee, the wire-wielding inventor, is a victor from which district?",
+  "a": "District 3",
+  "w": [
+   "District 5",
+   "District 6",
+   "District 8"
+  ],
+  "d": 3,
+  "sub": "The Hunger Games"
+ },
+ {
+  "q": "What is District 4's main industry?",
+  "a": "Fishing",
+  "w": [
+   "Mining",
+   "Textiles",
+   "Agriculture"
+  ],
+  "d": 2,
+  "sub": "The Hunger Games"
+ },
+ {
+  "q": "Who is the blue-haired TV host who interviews the tributes?",
+  "a": "Caesar Flickerman",
+  "w": [
+   "Claudius Templesmith",
+   "Plutarch Heavensbee",
+   "Seneca Crane"
+  ],
+  "d": 2,
+  "sub": "The Hunger Games"
+ },
+ {
+  "q": "Katniss is named after what kind of thing?",
+  "a": "An edible plant",
+  "w": [
+   "A bird",
+   "A star",
+   "A river"
+  ],
+  "d": 3,
+  "sub": "The Hunger Games"
+ },
+ {
+  "q": "Haymitch won which Hunger Games, the second Quarter Quell?",
+  "a": "The 50th",
+  "w": [
+   "The 25th",
+   "The 60th",
+   "The 74th"
+  ],
+  "d": 3,
+  "sub": "The Hunger Games"
+ },
+ {
+  "q": "What was Edward Cullen's physical age when he was turned into a vampire?",
+  "a": "17",
+  "w": [
+   "19",
+   "21",
+   "25"
+  ],
+  "d": 2,
+  "sub": "Twilight"
+ },
+ {
+  "q": "From which city does Bella move to Forks?",
+  "a": "Phoenix",
+  "w": [
+   "Seattle",
+   "Los Angeles",
+   "Jacksonville"
+  ],
+  "d": 2,
+  "sub": "Twilight"
+ },
+ {
+  "q": "Which actor played Jacob Black?",
+  "a": "Taylor Lautner",
+  "w": [
+   "Robert Pattinson",
+   "Kellan Lutz",
+   "Jackson Rathbone"
+  ],
+  "d": 1,
+  "sub": "Twilight"
+ },
+ {
+  "q": "What is the name of the tracker vampire who hunts Bella in the first book?",
+  "a": "James",
+  "w": [
+   "Laurent",
+   "Demetri",
+   "Riley"
+  ],
+  "d": 2,
+  "sub": "Twilight"
+ },
+ {
+  "q": "What is the name of Tyrion's sellsword friend and bodyguard?",
+  "a": "Bronn",
+  "w": [
+   "Podrick",
+   "Davos",
+   "Shae"
+  ],
+  "d": 2,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "What was the name of Ned Stark's Valyrian steel greatsword?",
+  "a": "Ice",
+  "w": [
+   "Longclaw",
+   "Dawn",
+   "Heartsbane"
+  ],
+  "d": 3,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "What is the name of the Valyrian steel sword Jeor Mormont gives Jon Snow?",
+  "a": "Longclaw",
+  "w": [
+   "Ice",
+   "Needle",
+   "Oathkeeper"
+  ],
+  "d": 2,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "What is the name of the red priestess who serves Stannis Baratheon?",
+  "a": "Melisandre",
+  "w": [
+   "Kinvara",
+   "Thoros",
+   "Ygritte"
+  ],
+  "d": 2,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "By what nickname is Prince Oberyn Martell known?",
+  "a": "The Red Viper",
+  "w": [
+   "The Sand Snake",
+   "The Red Lion",
+   "The Viper of Dorne"
+  ],
+  "d": 2,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "What is Davos Seaworth's nickname?",
+  "a": "The Onion Knight",
+  "w": [
+   "The Smuggler King",
+   "The Salt Lord",
+   "The Fish Knight"
+  ],
+  "d": 2,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "Whom does Tyrion kill with a crossbow while he sits on a privy?",
+  "a": "Tywin Lannister",
+  "w": [
+   "Joffrey Baratheon",
+   "Gregor Clegane",
+   "Walder Frey"
+  ],
+  "d": 2,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "Which house rules Dorne from Sunspear?",
+  "a": "House Martell",
+  "w": [
+   "House Tyrell",
+   "House Arryn",
+   "House Tully"
+  ],
+  "d": 3,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "What song does the band play as the signal for the Red Wedding?",
+  "a": "The Rains of Castamere",
+  "w": [
+   "The Bear and the Maiden Fair",
+   "Jenny of Oldstones",
+   "The Dornishman's Wife"
+  ],
+  "d": 3,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "What is the name of Theon Greyjoy's sister?",
+  "a": "Yara",
+  "w": [
+   "Asha",
+   "Osha",
+   "Myrcella"
+  ],
+  "d": 2,
+  "sub": "Game of Thrones"
+ },
+ {
+  "q": "Which actor played the scheming Sicilian Vizzini?",
+  "a": "Wallace Shawn",
+  "w": [
+   "Christopher Guest",
+   "Chris Sarandon",
+   "Billy Crystal"
+  ],
+  "d": 3,
+  "sub": "The Princess Bride"
+ },
+ {
+  "q": "Which actor played the grandfather who reads the story?",
+  "a": "Peter Falk",
+  "w": [
+   "Peter Cook",
+   "Mel Brooks",
+   "Christopher Lee"
+  ],
+  "d": 3,
+  "sub": "The Princess Bride"
+ },
+ {
+  "q": "Which actor played Inigo Montoya?",
+  "a": "Mandy Patinkin",
+  "w": [
+   "Cary Elwes",
+   "Chris Sarandon",
+   "Christopher Guest"
+  ],
+  "d": 2,
+  "sub": "The Princess Bride"
+ },
+ {
+  "q": "What is the name of Count Rugen's underground torture chamber?",
+  "a": "The Pit of Despair",
+  "w": [
+   "The Cliffs of Insanity",
+   "The Zoo of Death",
+   "The Fire Swamp"
+  ],
+  "d": 3,
+  "sub": "The Princess Bride"
+ },
+ {
+  "q": "What is Captain Barbossa's first name?",
+  "a": "Hector",
+  "w": [
+   "Henry",
+   "Hugo",
+   "Harold"
+  ],
+  "d": 3,
+  "sub": "Pirates of the Caribbean"
+ },
+ {
+  "q": "Who directed the first three Pirates of the Caribbean films?",
+  "a": "Gore Verbinski",
+  "w": [
+   "Rob Marshall",
+   "Michael Bay",
+   "Jon Turteltaub"
+  ],
+  "d": 3,
+  "sub": "Pirates of the Caribbean"
+ },
+ {
+  "q": "Which actor played Davy Jones?",
+  "a": "Bill Nighy",
+  "w": [
+   "Geoffrey Rush",
+   "Ian McShane",
+   "Javier Bardem"
+  ],
+  "d": 2,
+  "sub": "Pirates of the Caribbean"
+ },
+ {
+  "q": "What is the name of Will and Elizabeth's son in Dead Men Tell No Tales?",
+  "a": "Henry Turner",
+  "w": [
+   "William Turner III",
+   "Jack Turner",
+   "Weatherby Turner"
+  ],
+  "d": 3,
+  "sub": "Pirates of the Caribbean"
+ },
+ {
+  "q": "What is the name of Superman's dog?",
+  "a": "Krypto",
+  "w": [
+   "Ace",
+   "Streaky",
+   "Comet"
+  ],
+  "d": 2,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "What is the name of Superman's arctic hideout?",
+  "a": "The Fortress of Solitude",
+  "w": [
+   "The Batcave",
+   "The Hall of Justice",
+   "The Watchtower"
+  ],
+  "d": 1,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "Which psychologist, also linked to the lie detector, created Wonder Woman?",
+  "a": "William Moulton Marston",
+  "w": [
+   "Bob Kane",
+   "Jerry Siegel",
+   "Gardner Fox"
+  ],
+  "d": 3,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "Which city does Barry Allen's Flash usually protect?",
+  "a": "Central City",
+  "w": [
+   "Coast City",
+   "Star City",
+   "Keystone City"
+  ],
+  "d": 2,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "On which planet are the Green Lantern Corps headquartered?",
+  "a": "Oa",
+  "w": [
+   "Korugar",
+   "Rann",
+   "Thanagar"
+  ],
+  "d": 3,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "What is Supergirl's Kryptonian name?",
+  "a": "Kara Zor-El",
+  "w": [
+   "Kal-El",
+   "Lara Lor-Van",
+   "Kara Jor-El"
+  ],
+  "d": 2,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "Who played the Joker in Tim Burton's 1989 Batman?",
+  "a": "Jack Nicholson",
+  "w": [
+   "Cesar Romero",
+   "Mark Hamill",
+   "Heath Ledger"
+  ],
+  "d": 1,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "In Batman v Superman, what name do both heroes' mothers share?",
+  "a": "Martha",
+  "w": [
+   "Mary",
+   "Margaret",
+   "Mildred"
+  ],
+  "d": 2,
+  "sub": "DC Comics"
+ },
+ {
+  "q": "Who is the boss of Team Rocket?",
+  "a": "Giovanni",
+  "w": [
+   "Archie",
+   "Cyrus",
+   "Maxie"
+  ],
+  "d": 2,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "What is Pikachu's number in the National Pokédex?",
+  "a": "25",
+  "w": [
+   "1",
+   "52",
+   "151"
+  ],
+  "d": 2,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "Which Pokémon is said in the games to have shaped the universe?",
+  "a": "Arceus",
+  "w": [
+   "Mew",
+   "Dialga",
+   "Rayquaza"
+  ],
+  "d": 3,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "In which games was the Fairy type introduced?",
+  "a": "Pokémon X and Y",
+  "w": [
+   "Pokémon Black and White",
+   "Pokémon Sun and Moon",
+   "Pokémon Diamond and Pearl"
+  ],
+  "d": 3,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "What does Psyduck evolve into?",
+  "a": "Golduck",
+  "w": [
+   "Slowbro",
+   "Poliwrath",
+   "Quagsire"
+  ],
+  "d": 2,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "Butterfree evolves from which Pokémon?",
+  "a": "Metapod",
+  "w": [
+   "Kakuna",
+   "Weedle",
+   "Silcoon"
+  ],
+  "d": 2,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "In Red and Blue, who is the eighth and final gym leader?",
+  "a": "Giovanni",
+  "w": [
+   "Blaine",
+   "Sabrina",
+   "Lance"
+  ],
+  "d": 3,
+  "sub": "Pokemon"
+ },
+ {
+  "q": "What mysterious imp from the Twilight Realm partners with Link in Twilight Princess?",
+  "a": "Midna",
+  "w": [
+   "Navi",
+   "Tatl",
+   "Fi"
+  ],
+  "d": 2,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "In which Japanese city is Nintendo headquartered?",
+  "a": "Kyoto",
+  "w": [
+   "Tokyo",
+   "Osaka",
+   "Nagoya"
+  ],
+  "d": 2,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "In which game did Yoshi make his debut?",
+  "a": "Super Mario World",
+  "w": [
+   "Super Mario Bros. 3",
+   "Super Mario 64",
+   "Super Mario Land"
+  ],
+  "d": 3,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "In what year was the original Legend of Zelda first released in Japan?",
+  "a": "1986",
+  "w": [
+   "1983",
+   "1989",
+   "1991"
+  ],
+  "d": 3,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "What was Kirby's first game, released on Game Boy in 1992?",
+  "a": "Kirby's Dream Land",
+  "w": [
+   "Kirby's Adventure",
+   "Kirby Super Star",
+   "Kirby's Pinball Land"
+  ],
+  "d": 3,
+  "sub": "Nintendo"
+ },
+ {
+  "q": "What building serves as the hub world of Super Mario 64?",
+  "a": "Peach's Castle",
+  "w": [
+   "Bowser's Castle",
+   "Toad Town",
+   "Star Road"
+  ],
+  "d": 2,
+  "sub": "Nintendo"
+ }
+]

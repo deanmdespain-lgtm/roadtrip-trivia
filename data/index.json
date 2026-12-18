@@ -1,0 +1,180 @@
+{
+ "total": 57037,
+ "categories": [
+  {
+   "id": "star-wars",
+   "name": "Star Wars",
+   "group": "Fandoms",
+   "icon": "\ud83c\udf0c",
+   "count": 406
+  },
+  {
+   "id": "marvel",
+   "name": "Marvel",
+   "group": "Fandoms",
+   "icon": "\ud83d\udee1\ufe0f",
+   "count": 478
+  },
+  {
+   "id": "harry-potter",
+   "name": "Harry Potter",
+   "group": "Fandoms",
+   "icon": "\ud83e\ude84",
+   "count": 469
+  },
+  {
+   "id": "disney-pixar",
+   "name": "Disney and Pixar",
+   "group": "Fandoms",
+   "icon": "\ud83c\udff0",
+   "count": 325
+  },
+  {
+   "id": "fandoms",
+   "name": "More fandoms",
+   "group": "Fandoms",
+   "icon": "\ud83d\udde1\ufe0f",
+   "count": 496
+  },
+  {
+   "id": "pop-culture",
+   "name": "Pop culture",
+   "group": "Entertainment",
+   "icon": "\u2728",
+   "count": 515
+  },
+  {
+   "id": "movies",
+   "name": "Movies",
+   "group": "Entertainment",
+   "icon": "\ud83c\udfac",
+   "count": 4480
+  },
+  {
+   "id": "tv",
+   "name": "TV",
+   "group": "Entertainment",
+   "icon": "\ud83d\udcfa",
+   "count": 5479
+  },
+  {
+   "id": "music",
+   "name": "Music",
+   "group": "Entertainment",
+   "icon": "\ud83c\udfb5",
+   "count": 5588
+  },
+  {
+   "id": "celebrities",
+   "name": "Famous people",
+   "group": "Entertainment",
+   "icon": "\u2b50",
+   "count": 5844
+  },
+  {
+   "id": "games",
+   "name": "Games and comics",
+   "group": "Entertainment",
+   "icon": "\ud83c\udfae",
+   "count": 2126
+  },
+  {
+   "id": "usa-road-trip",
+   "name": "USA road trip",
+   "group": "Places",
+   "icon": "\ud83d\udee3\ufe0f",
+   "count": 458
+  },
+  {
+   "id": "mountain-west",
+   "name": "Mountain West",
+   "group": "Places",
+   "icon": "\ud83c\udfd4\ufe0f",
+   "count": 325
+  },
+  {
+   "id": "geography",
+   "name": "Geography",
+   "group": "Places",
+   "icon": "\ud83c\udf0e",
+   "count": 1211
+  },
+  {
+   "id": "world",
+   "name": "World",
+   "group": "Places",
+   "icon": "\ud83d\uddfa\ufe0f",
+   "count": 4789
+  },
+  {
+   "id": "history",
+   "name": "History",
+   "group": "Knowledge",
+   "icon": "\ud83c\udfdb\ufe0f",
+   "count": 2064
+  },
+  {
+   "id": "science",
+   "name": "Science and tech",
+   "group": "Knowledge",
+   "icon": "\ud83d\udd2c",
+   "count": 3034
+  },
+  {
+   "id": "animals",
+   "name": "Animals and nature",
+   "group": "Knowledge",
+   "icon": "\ud83d\udc3e",
+   "count": 1460
+  },
+  {
+   "id": "books",
+   "name": "Books",
+   "group": "Knowledge",
+   "icon": "\ud83d\udcda",
+   "count": 1371
+  },
+  {
+   "id": "humanities",
+   "name": "Art, faith and myth",
+   "group": "Knowledge",
+   "icon": "\ud83c\udfa8",
+   "count": 1836
+  },
+  {
+   "id": "general",
+   "name": "General knowledge",
+   "group": "Knowledge",
+   "icon": "\ud83d\udca1",
+   "count": 3713
+  },
+  {
+   "id": "sports",
+   "name": "Sports",
+   "group": "Fun",
+   "icon": "\ud83c\udfc8",
+   "count": 2990
+  },
+  {
+   "id": "hobbies",
+   "name": "Hobbies and cars",
+   "group": "Fun",
+   "icon": "\ud83d\ude97",
+   "count": 1318
+  },
+  {
+   "id": "brain-teasers",
+   "name": "Brain teasers and kids",
+   "group": "Fun",
+   "icon": "\ud83e\udde9",
+   "count": 1196
+  },
+  {
+   "id": "mixed",
+   "name": "Mixed bag",
+   "group": "Fun",
+   "icon": "\ud83d\udd00",
+   "count": 5066
+  }
+ ]
+}

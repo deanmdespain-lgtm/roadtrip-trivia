@@ -1,0 +1,4062 @@
+[
+ {
+  "q": "What is the name of Han Solo's ship?",
+  "a": "Millennium Falcon",
+  "w": [
+   "Slave I",
+   "Ghost",
+   "Razor Crest"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who is Luke Skywalker's father?",
+  "a": "Anakin Skywalker",
+  "w": [
+   "Obi-Wan Kenobi",
+   "Owen Lars",
+   "Bail Organa"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What species is Chewbacca?",
+  "a": "Wookiee",
+  "w": [
+   "Ewok",
+   "Gungan",
+   "Trandoshan"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which desert planet is Luke Skywalker's home in A New Hope?",
+  "a": "Tatooine",
+  "w": [
+   "Jakku",
+   "Geonosis",
+   "Jedha"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What color is Luke Skywalker's lightsaber in Return of the Jedi?",
+  "a": "Green",
+  "w": [
+   "Blue",
+   "Purple",
+   "Yellow"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who played Han Solo in the original trilogy?",
+  "a": "Harrison Ford",
+  "w": [
+   "Mark Hamill",
+   "Billy Dee Williams",
+   "Kurt Russell"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who played Princess Leia in the original trilogy?",
+  "a": "Carrie Fisher",
+  "w": [
+   "Natalie Portman",
+   "Daisy Ridley",
+   "Sigourney Weaver"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who played Luke Skywalker?",
+  "a": "Mark Hamill",
+  "w": [
+   "Harrison Ford",
+   "Hayden Christensen",
+   "Ewan McGregor"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What small furry species helps the Rebels on the forest moon of Endor?",
+  "a": "Ewoks",
+  "w": [
+   "Jawas",
+   "Wookiees",
+   "Porgs"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who composed the music for the original Star Wars films?",
+  "a": "John Williams",
+  "w": [
+   "Hans Zimmer",
+   "Howard Shore",
+   "Danny Elfman"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who created Star Wars?",
+  "a": "George Lucas",
+  "w": [
+   "Steven Spielberg",
+   "J.J. Abrams",
+   "Irvin Kershner"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which golden droid claims to be fluent in over six million forms of communication?",
+  "a": "C-3PO",
+  "w": [
+   "R2-D2",
+   "BB-8",
+   "K-2SO"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the ice planet at the start of The Empire Strikes Back?",
+  "a": "Hoth",
+  "w": [
+   "Kamino",
+   "Mustafar",
+   "Dagobah"
+  ],
+  "d": 1
+ },
+ {
+  "q": "On which swampy planet does Luke train with Yoda?",
+  "a": "Dagobah",
+  "w": [
+   "Endor",
+   "Naboo",
+   "Felucia"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What shocking secret does Darth Vader reveal to Luke at the end of The Empire Strikes Back?",
+  "a": "He is Luke's father",
+  "w": [
+   "He is Luke's uncle",
+   "He is a clone",
+   "He was never a Jedi"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which character is frozen in carbonite in The Empire Strikes Back?",
+  "a": "Han Solo",
+  "w": [
+   "Lando Calrissian",
+   "Chewbacca",
+   "Luke Skywalker"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the floating gas-mining colony run by Lando?",
+  "a": "Cloud City",
+  "w": [
+   "Canto Bight",
+   "Mos Eisley",
+   "Kessel"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which gangster displays a frozen Han Solo in his palace?",
+  "a": "Jabba the Hutt",
+  "w": [
+   "Ziro the Hutt",
+   "Dryden Vos",
+   "Watto"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In A New Hope, which planet does the Death Star destroy?",
+  "a": "Alderaan",
+  "w": [
+   "Hosnian Prime",
+   "Corellia",
+   "Naboo"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who trains Luke on Dagobah?",
+  "a": "Yoda",
+  "w": [
+   "Obi-Wan Kenobi",
+   "Qui-Gon Jinn",
+   "Mace Windu"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who is Darth Vader's master in the original trilogy?",
+  "a": "Emperor Palpatine",
+  "w": [
+   "Count Dooku",
+   "Darth Maul",
+   "Grand Moff Tarkin"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What beast does Luke fight beneath Jabba's throne room?",
+  "a": "Rancor",
+  "w": [
+   "Sarlacc",
+   "Wampa",
+   "Dianoga"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which creature attacks Luke and drags him to its cave on Hoth?",
+  "a": "Wampa",
+  "w": [
+   "Tauntaun",
+   "Rancor",
+   "Mynock"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What animals do the Rebels ride on Hoth?",
+  "a": "Tauntauns",
+  "w": [
+   "Dewbacks",
+   "Banthas",
+   "Eopies"
+  ],
+  "d": 1
+ },
+ {
+  "q": "On which moon is the Rebel base located in A New Hope?",
+  "a": "Yavin 4",
+  "w": [
+   "Endor",
+   "Hoth",
+   "Dantooine"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which planet does Leia falsely name as the location of the Rebel base?",
+  "a": "Dantooine",
+  "w": [
+   "Yavin 4",
+   "Hoth",
+   "Alderaan"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who fires the shot that destroys the first Death Star?",
+  "a": "Luke Skywalker",
+  "w": [
+   "Han Solo",
+   "Wedge Antilles",
+   "Lando Calrissian"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who pilots the Millennium Falcon in the attack on the second Death Star?",
+  "a": "Lando Calrissian",
+  "w": [
+   "Han Solo",
+   "Chewbacca",
+   "Wedge Antilles"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is Grand Moff Tarkin's first name?",
+  "a": "Wilhuff",
+  "w": [
+   "Orson",
+   "Gial",
+   "Firmus"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who played Grand Moff Tarkin in A New Hope?",
+  "a": "Peter Cushing",
+  "w": [
+   "Christopher Lee",
+   "Alec Guinness",
+   "Ian McDiarmid"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who played Obi-Wan Kenobi in the original trilogy?",
+  "a": "Alec Guinness",
+  "w": [
+   "Peter Cushing",
+   "Ewan McGregor",
+   "Christopher Lee"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who provided the famous voice of Darth Vader?",
+  "a": "James Earl Jones",
+  "w": [
+   "David Prowse",
+   "Morgan Freeman",
+   "Frank Oz"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which bodybuilder wore the Darth Vader suit in the original trilogy?",
+  "a": "David Prowse",
+  "w": [
+   "James Earl Jones",
+   "Peter Mayhew",
+   "Anthony Daniels"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who played Chewbacca in the original trilogy?",
+  "a": "Peter Mayhew",
+  "w": [
+   "Kenny Baker",
+   "Anthony Daniels",
+   "Warwick Davis"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which actor operated R2-D2 from inside in the original films?",
+  "a": "Kenny Baker",
+  "w": [
+   "Peter Mayhew",
+   "Warwick Davis",
+   "Anthony Daniels"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who played C-3PO?",
+  "a": "Anthony Daniels",
+  "w": [
+   "Kenny Baker",
+   "Alan Tudyk",
+   "Frank Oz"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who performed Yoda's puppetry and voice in the original trilogy?",
+  "a": "Frank Oz",
+  "w": [
+   "Jim Henson",
+   "Kenny Baker",
+   "Mel Blanc"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who directed The Empire Strikes Back?",
+  "a": "Irvin Kershner",
+  "w": [
+   "George Lucas",
+   "Richard Marquand",
+   "Steven Spielberg"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who directed Return of the Jedi?",
+  "a": "Richard Marquand",
+  "w": [
+   "Irvin Kershner",
+   "George Lucas",
+   "Ron Howard"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In what year was the original Star Wars released in US theaters?",
+  "a": "1977",
+  "w": [
+   "1975",
+   "1979",
+   "1980"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What fake working title was used to keep Return of the Jedi's production secret?",
+  "a": "Blue Harvest",
+  "w": [
+   "Red Planet",
+   "Desert Moon",
+   "Black Sun"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Ewok first befriends Leia on Endor?",
+  "a": "Wicket",
+  "w": [
+   "Chirpa",
+   "Logray",
+   "Teebo"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who played Wicket the Ewok?",
+  "a": "Warwick Davis",
+  "w": [
+   "Kenny Baker",
+   "Peter Mayhew",
+   "Jack Purvis"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the desert pit that houses the Sarlacc?",
+  "a": "Great Pit of Carkoon",
+  "w": [
+   "Dune Sea Chasm",
+   "Jundland Pit",
+   "Pit of Mos Espa"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What tentacled creature grabs Luke in the Death Star trash compactor?",
+  "a": "Dianoga",
+  "w": [
+   "Rancor",
+   "Exogorth",
+   "Mynock"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What huge creature do Han and Leia unknowingly land inside in an asteroid field?",
+  "a": "A space slug",
+  "w": [
+   "A Sarlacc",
+   "A purrgil",
+   "A krayt dragon"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which bounty hunter delivers the frozen Han Solo to Jabba?",
+  "a": "Boba Fett",
+  "w": [
+   "Bossk",
+   "IG-88",
+   "Dengar"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of Boba Fett's ship in the original trilogy?",
+  "a": "Slave I",
+  "w": [
+   "Hound's Tooth",
+   "Razor Crest",
+   "Outrider"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What model of starfighter does Darth Vader fly at the Battle of Yavin?",
+  "a": "TIE Advanced x1",
+  "w": [
+   "TIE Interceptor",
+   "TIE Defender",
+   "TIE Silencer"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What are the giant four-legged Imperial walkers that attack the Rebel base on Hoth?",
+  "a": "AT-ATs",
+  "w": [
+   "AT-STs",
+   "AT-RTs",
+   "AT-TEs"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which admiral does Vader choke for bringing the fleet out of hyperspace too close to Hoth?",
+  "a": "Admiral Ozzel",
+  "w": [
+   "Admiral Piett",
+   "General Veers",
+   "Admiral Motti"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Imperial general leads the ground assault on Hoth?",
+  "a": "General Veers",
+  "w": [
+   "Admiral Piett",
+   "Moff Jerjerrod",
+   "General Tagge"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Imperial officer oversees construction of the second Death Star?",
+  "a": "Moff Jerjerrod",
+  "w": [
+   "Grand Moff Tarkin",
+   "Admiral Ozzel",
+   "Director Krennic"
+  ],
+  "d": 3
+ },
+ {
+  "q": "When Leia says \"I love you\" before Han is frozen, what does he reply?",
+  "a": "I know.",
+  "w": [
+   "I love you too.",
+   "Laugh it up.",
+   "Never tell me the odds."
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which spaceport town is called a \"wretched hive of scum and villainy\"?",
+  "a": "Mos Eisley",
+  "w": [
+   "Mos Espa",
+   "Anchorhead",
+   "Niima Outpost"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In the original 1977 cut of A New Hope, who fires first in the cantina standoff?",
+  "a": "Han Solo",
+  "w": [
+   "Greedo",
+   "Chewbacca",
+   "Bossk"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the band playing in the Mos Eisley cantina?",
+  "a": "Figrin D'an and the Modal Nodes",
+  "w": [
+   "The Max Rebo Band",
+   "Sy Snootles and the Rebo Trio",
+   "The Bith Brothers"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What color is the milk Luke drinks at the Lars homestead?",
+  "a": "Blue",
+  "w": [
+   "Green",
+   "Pink",
+   "Purple"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of Luke's aunt on Tatooine?",
+  "a": "Beru",
+  "w": [
+   "Shmi",
+   "Jocasta",
+   "Breha"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What was Luke's call sign at the Battle of Yavin?",
+  "a": "Red Five",
+  "w": [
+   "Gold Leader",
+   "Red Leader",
+   "Rogue Two"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What type of starfighter does Luke fly to destroy the first Death Star?",
+  "a": "X-wing",
+  "w": [
+   "Y-wing",
+   "A-wing",
+   "B-wing"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which fish-like Rebel admiral shouts \"It's a trap!\"?",
+  "a": "Admiral Ackbar",
+  "w": [
+   "Admiral Raddus",
+   "Admiral Holdo",
+   "Admiral Piett"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who leads the Rebel pilot briefing before the Battle of Yavin?",
+  "a": "General Dodonna",
+  "w": [
+   "Mon Mothma",
+   "Admiral Ackbar",
+   "General Rieekan"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who commands the Rebel base on Hoth?",
+  "a": "General Rieekan",
+  "w": [
+   "General Dodonna",
+   "General Madine",
+   "General Draven"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who tells the Rebel council that \"many Bothans died\" to bring them the Death Star II plans?",
+  "a": "Mon Mothma",
+  "w": [
+   "Admiral Ackbar",
+   "General Madine",
+   "Leia Organa"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which bounty hunter summoned by Vader is a reptilian Trandoshan?",
+  "a": "Bossk",
+  "w": [
+   "Dengar",
+   "Zuckuss",
+   "4-LOM"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Star Destroyer captain apologizes to Vader for losing the Falcon and is choked?",
+  "a": "Captain Needa",
+  "w": [
+   "Captain Piett",
+   "Admiral Ozzel",
+   "Commander Jerjerrod"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What does Vader cut off during his duel with Luke on Cloud City?",
+  "a": "Luke's right hand",
+  "w": [
+   "Luke's left hand",
+   "Luke's left leg",
+   "Luke's right ear"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Leia disguises herself as which bounty hunter to enter Jabba's palace?",
+  "a": "Boushh",
+  "w": [
+   "Bossk",
+   "Aurra Sing",
+   "Zam Wesell"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What hooded scavengers sell R2-D2 and C-3PO to the Lars family?",
+  "a": "Jawas",
+  "w": [
+   "Tusken Raiders",
+   "Ewoks",
+   "Ugnaughts"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What species are Jabba's pig-faced palace guards?",
+  "a": "Gamorreans",
+  "w": [
+   "Ugnaughts",
+   "Weequays",
+   "Rodians"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What species is the bounty hunter Greedo?",
+  "a": "Rodian",
+  "w": [
+   "Duros",
+   "Twi'lek",
+   "Trandoshan"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of Jabba's Twi'lek majordomo?",
+  "a": "Bib Fortuna",
+  "w": [
+   "Salacious Crumb",
+   "Max Rebo",
+   "Malakili"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of Jabba's cackling little pet creature?",
+  "a": "Salacious Crumb",
+  "w": [
+   "Bib Fortuna",
+   "Babu Frik",
+   "Buboicullaar"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who played Emperor Palpatine in Return of the Jedi and the prequels?",
+  "a": "Ian McDiarmid",
+  "w": [
+   "Christopher Lee",
+   "Peter Cushing",
+   "Terence Stamp"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In Return of the Jedi, who throws the Emperor down a reactor shaft?",
+  "a": "Darth Vader",
+  "w": [
+   "Luke Skywalker",
+   "Leia Organa",
+   "Lando Calrissian"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Han brags that the Falcon made the Kessel Run in less than how many parsecs?",
+  "a": "Twelve",
+  "w": [
+   "Ten",
+   "Fourteen",
+   "Twenty"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the holographic board game Chewbacca plays on the Falcon?",
+  "a": "Dejarik",
+  "w": [
+   "Sabacc",
+   "Pazaak",
+   "Jogan"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In which card game does Lando lose the Millennium Falcon to Han?",
+  "a": "Sabacc",
+  "w": [
+   "Dejarik",
+   "Pazaak",
+   "Pyramid"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Imperial officer does Vader choke for mocking his \"sad devotion to that ancient religion\"?",
+  "a": "Admiral Motti",
+  "w": [
+   "General Tagge",
+   "Admiral Ozzel",
+   "Captain Needa"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which childhood friend of Luke dies during the Death Star trench run?",
+  "a": "Biggs Darklighter",
+  "w": [
+   "Wedge Antilles",
+   "Porkins",
+   "Dak Ralter"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the name of Luke's snowspeeder gunner who is killed on Hoth?",
+  "a": "Dak",
+  "w": [
+   "Biggs",
+   "Hobbie",
+   "Wedge"
+  ],
+  "d": 3
+ },
+ {
+  "q": "How does Leia kill Jabba the Hutt?",
+  "a": "She strangles him with her chain",
+  "w": [
+   "She shoots him with a blaster",
+   "She stabs him with a vibroblade",
+   "She drops him into the Sarlacc"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Boba Fett's first appearance was in an animated segment of which 1978 TV broadcast?",
+  "a": "The Star Wars Holiday Special",
+  "w": [
+   "Droids",
+   "Ewoks",
+   "Caravan of Courage"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In the Star Wars Holiday Special, what is the nickname of Chewbacca's son?",
+  "a": "Lumpy",
+  "w": [
+   "Itchy",
+   "Malla",
+   "Wicket"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In George Lucas's early drafts, what was Luke's surname?",
+  "a": "Starkiller",
+  "w": [
+   "Skyrunner",
+   "Sunrider",
+   "Darklighter"
+  ],
+  "d": 3
+ },
+ {
+  "q": "The original 1977 Star Wars won the Academy Award in which category?",
+  "a": "Best Original Score",
+  "w": [
+   "Best Picture",
+   "Best Director",
+   "Best Actor"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which veteran science-fiction writer received a screenplay credit on The Empire Strikes Back?",
+  "a": "Leigh Brackett",
+  "w": [
+   "Ray Bradbury",
+   "Ursula K. Le Guin",
+   "Isaac Asimov"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who played the unmasked Anakin Skywalker in Return of the Jedi?",
+  "a": "Sebastian Shaw",
+  "w": [
+   "David Prowse",
+   "Bob Anderson",
+   "Peter Cushing"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Han mentions running into a bounty hunter on which planet in The Empire Strikes Back?",
+  "a": "Ord Mantell",
+  "w": [
+   "Corellia",
+   "Kessel",
+   "Nar Shaddaa"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which planet does C-3PO mention as home of the spice mines he fears being sent to?",
+  "a": "Kessel",
+  "w": [
+   "Corellia",
+   "Jakku",
+   "Bespin"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Cloud City floats in the atmosphere of which gas giant?",
+  "a": "Bespin",
+  "w": [
+   "Yavin",
+   "Endor",
+   "Kessel"
+  ],
+  "d": 2
+ },
+ {
+  "q": "According to General Dodonna, how wide is the Death Star's exhaust port target?",
+  "a": "Two meters",
+  "w": [
+   "One meter",
+   "Five meters",
+   "Ten meters"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which droid's motivator blows, leading Uncle Owen to buy R2-D2 instead?",
+  "a": "R5-D4",
+  "w": [
+   "R2-Q5",
+   "R4-P17",
+   "R3-T7"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What kind of farm does Uncle Owen run on Tatooine?",
+  "a": "A moisture farm",
+  "w": [
+   "A bantha ranch",
+   "A spice farm",
+   "A dewback ranch"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Luke says he used to bullseye what animals in his T-16 back home?",
+  "a": "Womp rats",
+  "w": [
+   "Mynocks",
+   "Scurriers",
+   "Banthas"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of Vader's massive flagship in The Empire Strikes Back?",
+  "a": "Executor",
+  "w": [
+   "Devastator",
+   "Finalizer",
+   "Chimaera"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the name of Leia's blockade runner captured at the start of A New Hope?",
+  "a": "Tantive IV",
+  "w": [
+   "Ghost",
+   "Profundity",
+   "Home One"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the name of Admiral Ackbar's flagship at the Battle of Endor?",
+  "a": "Home One",
+  "w": [
+   "Profundity",
+   "Raddus",
+   "Tantive IV"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What species is Lando's copilot Nien Nunb?",
+  "a": "Sullustan",
+  "w": [
+   "Mon Calamari",
+   "Duros",
+   "Rodian"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What species is Admiral Ackbar?",
+  "a": "Mon Calamari",
+  "w": [
+   "Quarren",
+   "Sullustan",
+   "Duros"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who played Wedge Antilles in the original trilogy?",
+  "a": "Denis Lawson",
+  "w": [
+   "Garrick Hagon",
+   "Mark Hamill",
+   "Kenny Baker"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Wedge Antilles actor Denis Lawson is the real-life uncle of which Star Wars star?",
+  "a": "Ewan McGregor",
+  "w": [
+   "Liam Neeson",
+   "Hayden Christensen",
+   "Mark Hamill"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Leia was raised as royalty on which planet?",
+  "a": "Alderaan",
+  "w": [
+   "Naboo",
+   "Corellia",
+   "Chandrila"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of Leia's adoptive mother, Queen of Alderaan?",
+  "a": "Breha Organa",
+  "w": [
+   "Padmé Amidala",
+   "Mon Mothma",
+   "Beru Lars"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What alias does Obi-Wan use while living on Tatooine?",
+  "a": "Ben",
+  "w": [
+   "Owen",
+   "Jinn",
+   "Cliegg"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What substance is Han Solo frozen in?",
+  "a": "Carbonite",
+  "w": [
+   "Beskar",
+   "Durasteel",
+   "Coaxium"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What weapon is Chewbacca famous for carrying?",
+  "a": "A bowcaster",
+  "w": [
+   "A lightsaber",
+   "A vibro-axe",
+   "A thermal detonator"
+  ],
+  "d": 1
+ },
+ {
+  "q": "How old is Yoda when he dies in Return of the Jedi?",
+  "a": "900",
+  "w": [
+   "500",
+   "700",
+   "1,000"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the model of Han Solo's signature blaster pistol?",
+  "a": "DL-44",
+  "w": [
+   "E-11",
+   "DC-15",
+   "EE-3"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which bounty hunter on Vader's bridge is an assassin droid?",
+  "a": "IG-88",
+  "w": [
+   "Bossk",
+   "Dengar",
+   "Zuckuss"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who played young Obi-Wan Kenobi in the prequel trilogy?",
+  "a": "Ewan McGregor",
+  "w": [
+   "Liam Neeson",
+   "Hayden Christensen",
+   "Jude Law"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who played Anakin Skywalker in Attack of the Clones and Revenge of the Sith?",
+  "a": "Hayden Christensen",
+  "w": [
+   "Jake Lloyd",
+   "Sebastian Shaw",
+   "Ewan McGregor"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who played young Anakin in The Phantom Menace?",
+  "a": "Jake Lloyd",
+  "w": [
+   "Haley Joel Osment",
+   "Hayden Christensen",
+   "Ahmed Best"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who played Padmé Amidala in the prequels?",
+  "a": "Natalie Portman",
+  "w": [
+   "Keira Knightley",
+   "Keri Russell",
+   "Felicity Jones"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who played Qui-Gon Jinn?",
+  "a": "Liam Neeson",
+  "w": [
+   "Ewan McGregor",
+   "Samuel L. Jackson",
+   "Christopher Lee"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who played Mace Windu?",
+  "a": "Samuel L. Jackson",
+  "w": [
+   "Laurence Fishburne",
+   "Forest Whitaker",
+   "Ahmed Best"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who played Count Dooku?",
+  "a": "Christopher Lee",
+  "w": [
+   "Peter Cushing",
+   "Ian McDiarmid",
+   "Terence Stamp"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which actor performed Jar Jar Binks?",
+  "a": "Ahmed Best",
+  "w": [
+   "Andy Serkis",
+   "Alan Tudyk",
+   "Warwick Davis"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the clumsy Gungan who befriends Qui-Gon?",
+  "a": "Jar Jar Binks",
+  "w": [
+   "Boss Nass",
+   "Watto",
+   "Sebulba"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who kills Qui-Gon Jinn in The Phantom Menace?",
+  "a": "Darth Maul",
+  "w": [
+   "Count Dooku",
+   "General Grievous",
+   "Darth Vader"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What color is Mace Windu's lightsaber?",
+  "a": "Purple",
+  "w": [
+   "Blue",
+   "Green",
+   "Yellow"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is Padmé Amidala's home planet?",
+  "a": "Naboo",
+  "w": [
+   "Coruscant",
+   "Alderaan",
+   "Chandrila"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What kind of race does young Anakin win on Tatooine?",
+  "a": "A podrace",
+  "w": [
+   "A swoop race",
+   "A speeder bike race",
+   "A starfighter race"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the big podrace Anakin wins in The Phantom Menace?",
+  "a": "Boonta Eve Classic",
+  "w": [
+   "Kessel Run Classic",
+   "Mos Espa Grand Prix",
+   "Dune Sea Derby"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who is Anakin's dirty-playing podracing rival?",
+  "a": "Sebulba",
+  "w": [
+   "Watto",
+   "Gasgano",
+   "Ben Quadinaros"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which junk dealer owns Anakin and his mother as slaves?",
+  "a": "Watto",
+  "w": [
+   "Jabba the Hutt",
+   "Sebulba",
+   "Ziro the Hutt"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of Anakin's mother?",
+  "a": "Shmi",
+  "w": [
+   "Beru",
+   "Jocasta",
+   "Breha"
+  ],
+  "d": 1
+ },
+ {
+  "q": "On which rainy ocean planet is the clone army created?",
+  "a": "Kamino",
+  "w": [
+   "Geonosis",
+   "Kashyyyk",
+   "Utapau"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which bounty hunter was the genetic template for the clone army?",
+  "a": "Jango Fett",
+  "w": [
+   "Boba Fett",
+   "Cad Bane",
+   "Captain Rex"
+  ],
+  "d": 1
+ },
+ {
+  "q": "On which planet does the first battle of the Clone Wars take place?",
+  "a": "Geonosis",
+  "w": [
+   "Kamino",
+   "Christophsis",
+   "Naboo"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On which sinkhole planet does Obi-Wan find General Grievous?",
+  "a": "Utapau",
+  "w": [
+   "Mustafar",
+   "Kashyyyk",
+   "Felucia"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On which volcanic planet do Obi-Wan and Anakin duel in Revenge of the Sith?",
+  "a": "Mustafar",
+  "w": [
+   "Utapau",
+   "Geonosis",
+   "Dathomir"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which order makes the clone troopers turn on the Jedi?",
+  "a": "Order 66",
+  "w": [
+   "Order 99",
+   "Order 1138",
+   "Order 501"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is Count Dooku's Sith name?",
+  "a": "Darth Tyranus",
+  "w": [
+   "Darth Plagueis",
+   "Darth Bane",
+   "Darth Sidious"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Palpatine tells Anakin about \"the tragedy of Darth Plagueis the...\" what?",
+  "a": "Wise",
+  "w": [
+   "Great",
+   "Unseen",
+   "Ancient"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is Palpatine's Sith name?",
+  "a": "Darth Sidious",
+  "w": [
+   "Darth Plagueis",
+   "Darth Tyranus",
+   "Darth Bane"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who cuts off Anakin's arm on Geonosis?",
+  "a": "Count Dooku",
+  "w": [
+   "Jango Fett",
+   "Darth Maul",
+   "General Grievous"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who kills Jango Fett in the Geonosis arena?",
+  "a": "Mace Windu",
+  "w": [
+   "Obi-Wan Kenobi",
+   "Yoda",
+   "Anakin Skywalker"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What does General Grievous collect from the Jedi he has slain?",
+  "a": "Their lightsabers",
+  "w": [
+   "Their robes",
+   "Their braids",
+   "Their holocrons"
+  ],
+  "d": 1
+ },
+ {
+  "q": "How many lightsabers does Grievous wield at once against Obi-Wan on Utapau?",
+  "a": "Four",
+  "w": [
+   "Two",
+   "Three",
+   "Six"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What city-covered planet is the capital of the Galactic Republic?",
+  "a": "Coruscant",
+  "w": [
+   "Naboo",
+   "Corellia",
+   "Chandrila"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who is Supreme Chancellor before Palpatine in The Phantom Menace?",
+  "a": "Finis Valorum",
+  "w": [
+   "Bail Organa",
+   "Mas Amedda",
+   "Mon Mothma"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who is the Trade Federation viceroy who invades Naboo?",
+  "a": "Nute Gunray",
+  "w": [
+   "Rune Haako",
+   "Wat Tambor",
+   "San Hill"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who adopts baby Leia at the end of Revenge of the Sith?",
+  "a": "Bail Organa",
+  "w": [
+   "Owen Lars",
+   "Obi-Wan Kenobi",
+   "Mon Mothma"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who brings baby Luke to Tatooine?",
+  "a": "Obi-Wan Kenobi",
+  "w": [
+   "Yoda",
+   "Bail Organa",
+   "Qui-Gon Jinn"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Where does Yoda go into exile after Revenge of the Sith?",
+  "a": "Dagobah",
+  "w": [
+   "Tatooine",
+   "Ahch-To",
+   "Kashyyyk"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the Wookiee homeworld?",
+  "a": "Kashyyyk",
+  "w": [
+   "Kessel",
+   "Kamino",
+   "Kef Bir"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which handmaiden serves as Padmé's decoy queen in The Phantom Menace?",
+  "a": "Sabé",
+  "w": [
+   "Dormé",
+   "Cordé",
+   "Eirtaé"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which shapeshifting bounty hunter tries to assassinate Padmé in Attack of the Clones?",
+  "a": "Zam Wesell",
+  "w": [
+   "Aurra Sing",
+   "Bossk",
+   "Latts Razzi"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What venomous centipede-like creatures are slipped into Padmé's bedroom?",
+  "a": "Kouhuns",
+  "w": [
+   "Mynocks",
+   "Dianogas",
+   "Ysalamiri"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who is the Kaminoan prime minister who shows Obi-Wan the clone army?",
+  "a": "Lama Su",
+  "w": [
+   "Taun We",
+   "Nala Se",
+   "Wat Tambor"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Jedi Master supposedly ordered the clone army from the Kaminoans?",
+  "a": "Sifo-Dyas",
+  "w": [
+   "Plo Koon",
+   "Yaddle",
+   "Ki-Adi-Mundi"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the name of the underwater Gungan city on Naboo?",
+  "a": "Otoh Gunga",
+  "w": [
+   "Theed",
+   "Keren",
+   "Sundari"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the capital city of Naboo?",
+  "a": "Theed",
+  "w": [
+   "Otoh Gunga",
+   "Keren",
+   "Sundari"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is special about Darth Maul's lightsaber?",
+  "a": "It is double-bladed",
+  "w": [
+   "It has a curved hilt",
+   "It has a crossguard",
+   "It is green"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who physically played Darth Maul in The Phantom Menace?",
+  "a": "Ray Park",
+  "w": [
+   "Sam Witwer",
+   "Ahmed Best",
+   "Daniel Logan"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who voices Darth Maul in The Clone Wars animated series?",
+  "a": "Sam Witwer",
+  "w": [
+   "Ray Park",
+   "Matt Lanter",
+   "Dee Bradley Baker"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who directed The Phantom Menace?",
+  "a": "George Lucas",
+  "w": [
+   "Ron Howard",
+   "Irvin Kershner",
+   "Steven Spielberg"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In what year was The Phantom Menace released?",
+  "a": "1999",
+  "w": [
+   "1997",
+   "2000",
+   "2001"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In what year was Revenge of the Sith released?",
+  "a": "2005",
+  "w": [
+   "2003",
+   "2006",
+   "2007"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What microscopic life forms are linked to Force sensitivity in The Phantom Menace?",
+  "a": "Midi-chlorians",
+  "w": [
+   "Kyber cells",
+   "Mitochlorians",
+   "Force spores"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who is Qui-Gon Jinn's apprentice in The Phantom Menace?",
+  "a": "Obi-Wan Kenobi",
+  "w": [
+   "Anakin Skywalker",
+   "Ki-Adi-Mundi",
+   "Count Dooku"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who was Qui-Gon Jinn's own Jedi master?",
+  "a": "Count Dooku",
+  "w": [
+   "Yoda",
+   "Mace Windu",
+   "Plo Koon"
+  ],
+  "d": 3
+ },
+ {
+  "q": "After his mother dies, Anakin massacres a village of which people?",
+  "a": "Tusken Raiders",
+  "w": [
+   "Jawas",
+   "Gamorreans",
+   "Weequays"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On which planet do Anakin and Padmé secretly marry?",
+  "a": "Naboo",
+  "w": [
+   "Coruscant",
+   "Tatooine",
+   "Alderaan"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who arrives with the clone army to rescue the Jedi on Geonosis?",
+  "a": "Yoda",
+  "w": [
+   "Mace Windu",
+   "Obi-Wan Kenobi",
+   "Ki-Adi-Mundi"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In the Geonosis arena, which cat-like beast attacks Padmé?",
+  "a": "Nexu",
+  "w": [
+   "Rancor",
+   "Wampa",
+   "Varactyl"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What lizard-like creature does Obi-Wan ride on Utapau?",
+  "a": "A varactyl",
+  "w": [
+   "A tauntaun",
+   "A dewback",
+   "A kaadu"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Anakin cuts off whose hand, allowing Palpatine to kill him?",
+  "a": "Mace Windu",
+  "w": [
+   "Ki-Adi-Mundi",
+   "Kit Fisto",
+   "Plo Koon"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Finish Obi-Wan's line: \"It's over, Anakin! I have the...\"",
+  "a": "High ground",
+  "w": [
+   "Upper hand",
+   "Final word",
+   "Better position"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Obi-Wan greets which villain with \"Hello there!\"?",
+  "a": "General Grievous",
+  "w": [
+   "Count Dooku",
+   "Darth Maul",
+   "Jango Fett"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Jedi is on Kashyyyk with the Wookiees when Order 66 is issued?",
+  "a": "Yoda",
+  "w": [
+   "Mace Windu",
+   "Obi-Wan Kenobi",
+   "Aayla Secura"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which blue Twi'lek Jedi is gunned down by clones on Felucia during Order 66?",
+  "a": "Aayla Secura",
+  "w": [
+   "Shaak Ti",
+   "Stass Allie",
+   "Luminara Unduli"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What species is Jedi Master Plo Koon?",
+  "a": "Kel Dor",
+  "w": [
+   "Nautolan",
+   "Togruta",
+   "Zabrak"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What species is Ahsoka Tano?",
+  "a": "Togruta",
+  "w": [
+   "Twi'lek",
+   "Zabrak",
+   "Nautolan"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What species is Darth Maul?",
+  "a": "Zabrak",
+  "w": [
+   "Togruta",
+   "Twi'lek",
+   "Chiss"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What species is Jedi Master Kit Fisto?",
+  "a": "Nautolan",
+  "w": [
+   "Mon Calamari",
+   "Togruta",
+   "Kel Dor"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What species is Jedi Master Ki-Adi-Mundi, known for his tall head?",
+  "a": "Cerean",
+  "w": [
+   "Kel Dor",
+   "Iktotchi",
+   "Chagrian"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On which asteroid medical facility does Padmé give birth to the twins?",
+  "a": "Polis Massa",
+  "w": [
+   "Mustafar",
+   "Naboo",
+   "Alderaan"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What does young Anakin build in his spare time that later becomes famous?",
+  "a": "C-3PO",
+  "w": [
+   "R2-D2",
+   "BB-8",
+   "K-2SO"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who becomes Count Dooku's executioner in Revenge of the Sith?",
+  "a": "Anakin Skywalker",
+  "w": [
+   "Obi-Wan Kenobi",
+   "Mace Windu",
+   "Yoda"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What name does Palpatine give Anakin when he becomes a Sith?",
+  "a": "Darth Vader",
+  "w": [
+   "Darth Tyranus",
+   "Darth Maul",
+   "Darth Plagueis"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In which Senate role is Palpatine serving at the start of The Phantom Menace?",
+  "a": "Senator of Naboo",
+  "w": [
+   "Chancellor",
+   "Viceroy",
+   "Governor of Coruscant"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What are the Separatist rolling droids that curl into balls and have shields?",
+  "a": "Droidekas",
+  "w": [
+   "Super battle droids",
+   "Buzz droids",
+   "Vulture droids"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What do B1 battle droids famously say to acknowledge orders?",
+  "a": "Roger, roger",
+  "w": [
+   "Copy that",
+   "Affirmative, sir",
+   "By your command"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What class is the wedge-shaped Republic Star Destroyer of the Clone Wars era?",
+  "a": "Venator",
+  "w": [
+   "Imperial",
+   "Executor",
+   "Resurgent"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Jedi Master duels Palpatine in the Senate chamber after Mace Windu's death?",
+  "a": "Yoda",
+  "w": [
+   "Obi-Wan Kenobi",
+   "Ki-Adi-Mundi",
+   "Plo Koon"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Complete Padmé's line: \"So this is how liberty dies... with thunderous...\"",
+  "a": "Applause",
+  "w": [
+   "Laughter",
+   "Silence",
+   "Cheering"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which character says \"I don't like sand. It's coarse and rough and irritating\"?",
+  "a": "Anakin Skywalker",
+  "w": [
+   "Obi-Wan Kenobi",
+   "Luke Skywalker",
+   "Padmé Amidala"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who shouts \"Now this is podracing!\"?",
+  "a": "Anakin Skywalker",
+  "w": [
+   "Sebulba",
+   "Watto",
+   "Jar Jar Binks"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who cries \"You were the chosen one!\"?",
+  "a": "Obi-Wan Kenobi",
+  "w": [
+   "Yoda",
+   "Padmé Amidala",
+   "Mace Windu"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who declares \"I am the Senate!\"?",
+  "a": "Palpatine",
+  "w": [
+   "Count Dooku",
+   "Mace Windu",
+   "Bail Organa"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who says \"Who's the more foolish: the fool, or the fool who follows him?\"",
+  "a": "Obi-Wan Kenobi",
+  "w": [
+   "Han Solo",
+   "Qui-Gon Jinn",
+   "Yoda"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who tells Anakin \"Your focus determines your reality\"?",
+  "a": "Qui-Gon Jinn",
+  "w": [
+   "Obi-Wan Kenobi",
+   "Yoda",
+   "Mace Windu"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who directed The Force Awakens?",
+  "a": "J.J. Abrams",
+  "w": [
+   "Rian Johnson",
+   "Colin Trevorrow",
+   "Gareth Edwards"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who wrote and directed The Last Jedi?",
+  "a": "Rian Johnson",
+  "w": [
+   "J.J. Abrams",
+   "Ron Howard",
+   "Gareth Edwards"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who directed The Rise of Skywalker?",
+  "a": "J.J. Abrams",
+  "w": [
+   "Rian Johnson",
+   "Colin Trevorrow",
+   "Jon Favreau"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who plays Rey in the sequel trilogy?",
+  "a": "Daisy Ridley",
+  "w": [
+   "Felicity Jones",
+   "Emilia Clarke",
+   "Gina Carano"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who plays Finn in the sequel trilogy?",
+  "a": "John Boyega",
+  "w": [
+   "Oscar Isaac",
+   "Riz Ahmed",
+   "Diego Luna"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who plays Poe Dameron?",
+  "a": "Oscar Isaac",
+  "w": [
+   "Diego Luna",
+   "Pedro Pascal",
+   "John Boyega"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who plays Kylo Ren?",
+  "a": "Adam Driver",
+  "w": [
+   "Domhnall Gleeson",
+   "Hayden Christensen",
+   "Ben Mendelsohn"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is Kylo Ren's birth name?",
+  "a": "Ben Solo",
+  "w": [
+   "Ben Skywalker",
+   "Jacen Solo",
+   "Anakin Solo"
+  ],
+  "d": 1
+ },
+ {
+  "q": "On which desert planet does Rey live as a scavenger in The Force Awakens?",
+  "a": "Jakku",
+  "w": [
+   "Tatooine",
+   "Ahch-To",
+   "Exegol"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the shape of BB-8's body?",
+  "a": "A ball",
+  "w": [
+   "A cube",
+   "A cylinder",
+   "A pyramid"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who kills Han Solo in The Force Awakens?",
+  "a": "Kylo Ren",
+  "w": [
+   "Snoke",
+   "General Hux",
+   "Captain Phasma"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who is Supreme Leader of the First Order in The Force Awakens?",
+  "a": "Snoke",
+  "w": [
+   "General Hux",
+   "Palpatine",
+   "Kylo Ren"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who plays General Hux?",
+  "a": "Domhnall Gleeson",
+  "w": [
+   "Adam Driver",
+   "Ben Mendelsohn",
+   "Richard E. Grant"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who plays the chrome-armored Captain Phasma?",
+  "a": "Gwendoline Christie",
+  "w": [
+   "Lupita Nyong'o",
+   "Laura Dern",
+   "Kelly Marie Tran"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who performs the motion-capture role of Maz Kanata?",
+  "a": "Lupita Nyong'o",
+  "w": [
+   "Gwendoline Christie",
+   "Thandiwe Newton",
+   "Naomi Ackie"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who performs the motion-capture role of Supreme Leader Snoke?",
+  "a": "Andy Serkis",
+  "w": [
+   "Ahmed Best",
+   "Benicio del Toro",
+   "Domhnall Gleeson"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the First Order's planet-sized superweapon in The Force Awakens?",
+  "a": "Starkiller Base",
+  "w": [
+   "Death Star III",
+   "Sun Crusher",
+   "World Devastator"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which seat of the New Republic does Starkiller Base destroy?",
+  "a": "Hosnian Prime",
+  "w": [
+   "Coruscant",
+   "Chandrila",
+   "D'Qar"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On which planet is the Resistance base in The Force Awakens?",
+  "a": "D'Qar",
+  "w": [
+   "Crait",
+   "Yavin 4",
+   "Ajan Kloss"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On which island planet does Rey find Luke Skywalker?",
+  "a": "Ahch-To",
+  "w": [
+   "Dagobah",
+   "Exegol",
+   "Lothal"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the white salt-covered planet with red soil in The Last Jedi's final battle?",
+  "a": "Crait",
+  "w": [
+   "Hoth",
+   "Scarif",
+   "Jakku"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the casino city Finn and Rose visit in The Last Jedi?",
+  "a": "Canto Bight",
+  "w": [
+   "Cloud City",
+   "Mos Eisley",
+   "Coronet City"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who plays Rose Tico?",
+  "a": "Kelly Marie Tran",
+  "w": [
+   "Naomi Ackie",
+   "Gwendoline Christie",
+   "Daisy Ridley"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who plays Vice Admiral Holdo in The Last Jedi?",
+  "a": "Laura Dern",
+  "w": [
+   "Gwendoline Christie",
+   "Glenn Close",
+   "Tilda Swinton"
+  ],
+  "d": 2
+ },
+ {
+  "q": "How does Vice Admiral Holdo destroy Snoke's flagship?",
+  "a": "By ramming it at lightspeed",
+  "w": [
+   "By detonating its reactor",
+   "With a boarding party's bomb",
+   "With an ion cannon"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of Snoke's massive flagship in The Last Jedi?",
+  "a": "Supremacy",
+  "w": [
+   "Finalizer",
+   "Executor",
+   "Steadfast"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who kills Supreme Leader Snoke?",
+  "a": "Kylo Ren",
+  "w": [
+   "Rey",
+   "Luke Skywalker",
+   "General Hux"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What small, wide-eyed birds live on Ahch-To and stow away on the Falcon?",
+  "a": "Porgs",
+  "w": [
+   "Ewoks",
+   "Fathiers",
+   "Mynocks"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What large sea creatures does Luke milk on Ahch-To?",
+  "a": "Thala-sirens",
+  "w": [
+   "Fathiers",
+   "Banthas",
+   "Nerfs"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What racing animals do Finn and Rose free on Canto Bight?",
+  "a": "Fathiers",
+  "w": [
+   "Varactyls",
+   "Happabores",
+   "Tauntauns"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In The Rise of Skywalker, Rey learns she is the granddaughter of whom?",
+  "a": "Emperor Palpatine",
+  "w": [
+   "Obi-Wan Kenobi",
+   "Luke Skywalker",
+   "Snoke"
+  ],
+  "d": 1
+ },
+ {
+  "q": "On what hidden Sith world does Palpatine reappear in The Rise of Skywalker?",
+  "a": "Exegol",
+  "w": [
+   "Moraband",
+   "Malachor",
+   "Dathomir"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What surname does Rey adopt at the end of The Rise of Skywalker?",
+  "a": "Skywalker",
+  "w": [
+   "Solo",
+   "Kenobi",
+   "Organa"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What was Finn's stormtrooper designation?",
+  "a": "FN-2187",
+  "w": [
+   "TK-421",
+   "FN-2199",
+   "CT-7567"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which stormtrooper is asked \"Why aren't you at your post?\" on the Death Star?",
+  "a": "TK-421",
+  "w": [
+   "FN-2187",
+   "TK-1138",
+   "CT-5555"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who is Poe's old spice-runner acquaintance in a crimson helmet in The Rise of Skywalker?",
+  "a": "Zorii Bliss",
+  "w": [
+   "Jannah",
+   "Rose Tico",
+   "Paige Tico"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who plays Zorii Bliss?",
+  "a": "Keri Russell",
+  "w": [
+   "Laura Dern",
+   "Naomi Ackie",
+   "Thandiwe Newton"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the name of Rose Tico's sister, a bomber gunner?",
+  "a": "Paige",
+  "w": [
+   "Jannah",
+   "Kaydel",
+   "Zorii"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What device does Rey need to navigate to Exegol?",
+  "a": "A Sith wayfinder",
+  "w": [
+   "A holocron",
+   "A kyber compass",
+   "A star map fragment"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which droid has his memory wiped to translate forbidden Sith writing in The Rise of Skywalker?",
+  "a": "C-3PO",
+  "w": [
+   "R2-D2",
+   "BB-8",
+   "D-O"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the tiny droidsmith on Kijimi?",
+  "a": "Babu Frik",
+  "w": [
+   "Salacious Crumb",
+   "Nien Nunb",
+   "Unkar Plutt"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who is the junk boss who trades food rations to Rey on Jakku?",
+  "a": "Unkar Plutt",
+  "w": [
+   "Watto",
+   "Ziro",
+   "Babu Frik"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which legendary actor plays Lor San Tekka in The Force Awakens?",
+  "a": "Max von Sydow",
+  "w": [
+   "Christopher Lee",
+   "Ian McDiarmid",
+   "Bill Nighy"
+  ],
+  "d": 3
+ },
+ {
+  "q": "How does Luke face the First Order on Crait?",
+  "a": "He projects himself through the Force",
+  "w": [
+   "He arrives in an X-wing",
+   "He sends a hologram",
+   "He appears as a Force ghost"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What color is Rey's own lightsaber at the end of The Rise of Skywalker?",
+  "a": "Yellow",
+  "w": [
+   "Blue",
+   "Green",
+   "White"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What design feature makes Kylo Ren's lightsaber distinctive?",
+  "a": "A crossguard",
+  "w": [
+   "Two blades",
+   "A curved hilt",
+   "A whip-like blade"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What does Luke famously toss over his shoulder when Rey offers it in The Last Jedi?",
+  "a": "His old lightsaber",
+  "w": [
+   "A porg",
+   "A holocron",
+   "A Jedi text"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who plays Allegiant General Pryde?",
+  "a": "Richard E. Grant",
+  "w": [
+   "Domhnall Gleeson",
+   "Ben Mendelsohn",
+   "Bill Nighy"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In what year was The Force Awakens released?",
+  "a": "2015",
+  "w": [
+   "2014",
+   "2016",
+   "2017"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which company bought Lucasfilm in 2012?",
+  "a": "Disney",
+  "w": [
+   "Warner Bros.",
+   "Universal",
+   "Sony"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Kylo Ren leads a masked group called the Knights of what?",
+  "a": "Ren",
+  "w": [
+   "Sith",
+   "Mandalore",
+   "Exegol"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who gives Kylo Ren the scar across his face?",
+  "a": "Rey",
+  "w": [
+   "Finn",
+   "Luke Skywalker",
+   "Han Solo"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On which planet is Maz Kanata's castle?",
+  "a": "Takodana",
+  "w": [
+   "D'Qar",
+   "Jakku",
+   "Kijimi"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On which desert planet is the Festival of the Ancestors in The Rise of Skywalker?",
+  "a": "Pasaana",
+  "w": [
+   "Jakku",
+   "Tatooine",
+   "Exegol"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On which ocean moon does Rey find the wreckage of the second Death Star?",
+  "a": "Kef Bir",
+  "w": [
+   "Ahch-To",
+   "Scarif",
+   "Kamino"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On which jungle planet is the Resistance base in The Rise of Skywalker?",
+  "a": "Ajan Kloss",
+  "w": [
+   "D'Qar",
+   "Yavin 4",
+   "Takodana"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who trains Rey in the Jedi ways on Ajan Kloss in The Rise of Skywalker?",
+  "a": "Leia Organa",
+  "w": [
+   "Luke Skywalker",
+   "Maz Kanata",
+   "Lando Calrissian"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who utters the line \"Somehow, Palpatine returned\"?",
+  "a": "Poe Dameron",
+  "w": [
+   "Finn",
+   "Rey",
+   "Lando Calrissian"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who tells Rey \"Let the past die. Kill it, if you have to\"?",
+  "a": "Kylo Ren",
+  "w": [
+   "Snoke",
+   "Luke Skywalker",
+   "Maz Kanata"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who says \"There has been an awakening. Have you felt it?\"",
+  "a": "Snoke",
+  "w": [
+   "Kylo Ren",
+   "Maz Kanata",
+   "Palpatine"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who owns BB-8?",
+  "a": "Poe Dameron",
+  "w": [
+   "Rey",
+   "Finn",
+   "Leia Organa"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What color is Poe Dameron's personal X-wing?",
+  "a": "Black",
+  "w": [
+   "Red",
+   "Blue",
+   "White"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who plays Jyn Erso in Rogue One?",
+  "a": "Felicity Jones",
+  "w": [
+   "Daisy Ridley",
+   "Emilia Clarke",
+   "Keri Russell"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who plays Cassian Andor?",
+  "a": "Diego Luna",
+  "w": [
+   "Oscar Isaac",
+   "Gael García Bernal",
+   "Riz Ahmed"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of the reprogrammed Imperial security droid in Rogue One?",
+  "a": "K-2SO",
+  "w": [
+   "BD-1",
+   "L3-37",
+   "IG-11"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who voices K-2SO?",
+  "a": "Alan Tudyk",
+  "w": [
+   "Anthony Daniels",
+   "Bill Hader",
+   "Jon Favreau"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who plays Director Orson Krennic?",
+  "a": "Ben Mendelsohn",
+  "w": [
+   "Mads Mikkelsen",
+   "Domhnall Gleeson",
+   "Peter Capaldi"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who plays Galen Erso, Jyn's father?",
+  "a": "Mads Mikkelsen",
+  "w": [
+   "Ben Mendelsohn",
+   "Forest Whitaker",
+   "Stellan Skarsgård"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who plays the extremist rebel Saw Gerrera in Rogue One?",
+  "a": "Forest Whitaker",
+  "w": [
+   "Samuel L. Jackson",
+   "Giancarlo Esposito",
+   "Riz Ahmed"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which blind warrior monk chants \"I am one with the Force, and the Force is with me\"?",
+  "a": "Chirrut Îmwe",
+  "w": [
+   "Baze Malbus",
+   "Bodhi Rook",
+   "Saw Gerrera"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who plays Chirrut Îmwe?",
+  "a": "Donnie Yen",
+  "w": [
+   "Jet Li",
+   "Jiang Wen",
+   "Iko Uwais"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the Imperial cargo pilot who defects in Rogue One?",
+  "a": "Bodhi Rook",
+  "w": [
+   "Baze Malbus",
+   "Ruescott Melshi",
+   "Edrio Two Tubes"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On which tropical planet do the rebels steal the Death Star plans?",
+  "a": "Scarif",
+  "w": [
+   "Jedha",
+   "Eadu",
+   "Lah'mu"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which holy moon's city is the Death Star's first target in Rogue One?",
+  "a": "Jedha",
+  "w": [
+   "Scarif",
+   "Eadu",
+   "Ilum"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What did Galen Erso secretly build into the Death Star?",
+  "a": "A fatal reactor weakness",
+  "w": [
+   "A tracking beacon",
+   "A self-destruct code",
+   "A hidden escape pod"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who directed Rogue One?",
+  "a": "Gareth Edwards",
+  "w": [
+   "Ron Howard",
+   "Rian Johnson",
+   "Colin Trevorrow"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Mon Calamari admiral leads the Rebel fleet at Scarif?",
+  "a": "Admiral Raddus",
+  "w": [
+   "Admiral Ackbar",
+   "Admiral Holdo",
+   "Admiral Statura"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What was Galen Erso's nickname for Jyn, also the Death Star plans' file name?",
+  "a": "Stardust",
+  "w": [
+   "Little Star",
+   "Sparrow",
+   "Moonbeam"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Rogue One character says \"Rebellions are built on hope\"?",
+  "a": "Jyn Erso",
+  "w": [
+   "Cassian Andor",
+   "Mon Mothma",
+   "Saw Gerrera"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which droid says \"Congratulations, you are being rescued\"?",
+  "a": "K-2SO",
+  "w": [
+   "C-3PO",
+   "L3-37",
+   "Chopper"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In what year was Rogue One released?",
+  "a": "2016",
+  "w": [
+   "2015",
+   "2017",
+   "2018"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who plays young Han Solo in Solo: A Star Wars Story?",
+  "a": "Alden Ehrenreich",
+  "w": [
+   "Ansel Elgort",
+   "Miles Teller",
+   "Taron Egerton"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who plays young Lando Calrissian in Solo?",
+  "a": "Donald Glover",
+  "w": [
+   "Billy Dee Williams",
+   "John Boyega",
+   "Mahershala Ali"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who is the credited director of Solo: A Star Wars Story?",
+  "a": "Ron Howard",
+  "w": [
+   "Gareth Edwards",
+   "Rian Johnson",
+   "Jon Favreau"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of Lando's outspoken droid co-pilot in Solo?",
+  "a": "L3-37",
+  "w": [
+   "K-2SO",
+   "BD-1",
+   "IG-11"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of Han's childhood love in Solo?",
+  "a": "Qi'ra",
+  "w": [
+   "Val",
+   "Enfys Nest",
+   "Zorii"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who plays Qi'ra in Solo?",
+  "a": "Emilia Clarke",
+  "w": [
+   "Felicity Jones",
+   "Thandiwe Newton",
+   "Keri Russell"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which veteran thief mentors young Han in Solo?",
+  "a": "Tobias Beckett",
+  "w": [
+   "Dryden Vos",
+   "Rio Durant",
+   "Enfys Nest"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who plays Tobias Beckett?",
+  "a": "Woody Harrelson",
+  "w": [
+   "Paul Bettany",
+   "Matthew McConaughey",
+   "Bryan Cranston"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who plays crime boss Dryden Vos in Solo?",
+  "a": "Paul Bettany",
+  "w": [
+   "Woody Harrelson",
+   "Mads Mikkelsen",
+   "Ben Mendelsohn"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who is revealed as the true leader of Crimson Dawn at the end of Solo?",
+  "a": "Darth Maul",
+  "w": [
+   "Count Dooku",
+   "Jabba the Hutt",
+   "Cad Bane"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In Solo, how does Han get the surname \"Solo\"?",
+  "a": "An Imperial recruiter gives it to him",
+  "w": [
+   "It was his father's name",
+   "Chewbacca chooses it",
+   "Lando gives it to him"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What volatile hyperfuel do Han's crew steal from Kessel in Solo?",
+  "a": "Coaxium",
+  "w": [
+   "Tibanna gas",
+   "Kyber",
+   "Beskar"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What giant tentacled monster chases the Falcon through the Maw in Solo?",
+  "a": "Summa-verminoth",
+  "w": [
+   "Exogorth",
+   "Sarlacc",
+   "Zillo Beast"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the name of the masked leader of the Cloud-Riders in Solo?",
+  "a": "Enfys Nest",
+  "w": [
+   "Val",
+   "Qi'ra",
+   "Hondo Ohnaka"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is Han Solo's home planet?",
+  "a": "Corellia",
+  "w": [
+   "Tatooine",
+   "Kessel",
+   "Naboo"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who is Anakin Skywalker's Padawan in The Clone Wars?",
+  "a": "Ahsoka Tano",
+  "w": [
+   "Barriss Offee",
+   "Asajj Ventress",
+   "Sabine Wren"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Captain Rex serves in which famous clone legion?",
+  "a": "501st",
+  "w": [
+   "212th",
+   "327th",
+   "Clone Force 99"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which clone commander serves under Obi-Wan Kenobi?",
+  "a": "Commander Cody",
+  "w": [
+   "Captain Rex",
+   "Commander Wolffe",
+   "Commander Fox"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who is Count Dooku's bald assassin apprentice in The Clone Wars?",
+  "a": "Asajj Ventress",
+  "w": [
+   "Aurra Sing",
+   "Barriss Offee",
+   "Bo-Katan Kryze"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Jedi Padawan secretly bombed the Jedi Temple and framed Ahsoka?",
+  "a": "Barriss Offee",
+  "w": [
+   "Asajj Ventress",
+   "Letta Turmond",
+   "Shaak Ti"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the official designation of the elite clone squad known as the Bad Batch?",
+  "a": "Clone Force 99",
+  "w": [
+   "Domino Squad",
+   "Clone Force 66",
+   "Rancor Battalion"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who voices Ahsoka Tano in the animated series?",
+  "a": "Ashley Eckstein",
+  "w": [
+   "Rosario Dawson",
+   "Tara Strong",
+   "Catherine Taber"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who plays Ahsoka Tano in live action?",
+  "a": "Rosario Dawson",
+  "w": [
+   "Ashley Eckstein",
+   "Zoe Saldaña",
+   "Katee Sackhoff"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who plays Bo-Katan Kryze in live action?",
+  "a": "Katee Sackhoff",
+  "w": [
+   "Ming-Na Wen",
+   "Rosario Dawson",
+   "Gina Carano"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Duchess of Mandalore once shared a romance with Obi-Wan?",
+  "a": "Satine Kryze",
+  "w": [
+   "Bo-Katan Kryze",
+   "Sabine Wren",
+   "Padmé Amidala"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who kills Duchess Satine in front of Obi-Wan?",
+  "a": "Darth Maul",
+  "w": [
+   "Pre Vizsla",
+   "Savage Opress",
+   "Count Dooku"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which brother does Darth Maul team up with in The Clone Wars?",
+  "a": "Savage Opress",
+  "w": [
+   "Gar Saxon",
+   "Cad Bane",
+   "Embo"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the witch clan that Asajj Ventress came from?",
+  "a": "Nightsisters",
+  "w": [
+   "Nightbrothers",
+   "Sith Eternal",
+   "Ones of Mortis"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the home planet of the Nightsisters?",
+  "a": "Dathomir",
+  "w": [
+   "Mustafar",
+   "Moraband",
+   "Malachor"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which blue-skinned bounty hunter in a wide-brimmed hat is a Clone Wars villain?",
+  "a": "Cad Bane",
+  "w": [
+   "Embo",
+   "Boba Fett",
+   "Bossk"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What species is the bounty hunter Cad Bane?",
+  "a": "Duros",
+  "w": [
+   "Rodian",
+   "Chiss",
+   "Pau'an"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Weequay pirate is a recurring rogue in The Clone Wars?",
+  "a": "Hondo Ohnaka",
+  "w": [
+   "Cad Bane",
+   "Ziro the Hutt",
+   "Embo"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who does Ahsoka duel during the Siege of Mandalore?",
+  "a": "Darth Maul",
+  "w": [
+   "Asajj Ventress",
+   "General Grievous",
+   "Savage Opress"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which ARC trooper uncovers the truth about the clones' inhibitor chips?",
+  "a": "Fives",
+  "w": [
+   "Echo",
+   "Hevy",
+   "Hardcase"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Jedi General betrays his own clone troopers on Umbara?",
+  "a": "Pong Krell",
+  "w": [
+   "Quinlan Vos",
+   "Sifo-Dyas",
+   "Ki-Adi-Mundi"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who led the Mandalorian terrorist group Death Watch in The Clone Wars?",
+  "a": "Pre Vizsla",
+  "w": [
+   "Bo-Katan Kryze",
+   "Gar Saxon",
+   "Jango Fett"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who was the supervising director and key creative force behind The Clone Wars?",
+  "a": "Dave Filoni",
+  "w": [
+   "Jon Favreau",
+   "Tony Gilroy",
+   "Rick Famuyiwa"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who pilots the Ghost and later becomes a New Republic general?",
+  "a": "Hera Syndulla",
+  "w": [
+   "Sabine Wren",
+   "Ahsoka Tano",
+   "Mon Mothma"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of Hera's grumpy astromech droid?",
+  "a": "Chopper",
+  "w": [
+   "R5-D4",
+   "Huyang",
+   "Gonk"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which blue-skinned Chiss Grand Admiral is Ahsoka's main foe in the Ahsoka series?",
+  "a": "Thrawn",
+  "w": [
+   "Pryde",
+   "Tarkin",
+   "Sloane"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who plays Grand Admiral Thrawn in the Ahsoka series?",
+  "a": "Lars Mikkelsen",
+  "w": [
+   "Mads Mikkelsen",
+   "Ben Mendelsohn",
+   "Stellan Skarsgård"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who plays Sabine Wren in the Ahsoka series?",
+  "a": "Natasha Liu Bordizzo",
+  "w": [
+   "Ivanna Sakhno",
+   "Mary Elizabeth Winstead",
+   "Diana Lee Inosanto"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who plays Hera Syndulla in the Ahsoka series?",
+  "a": "Mary Elizabeth Winstead",
+  "w": [
+   "Rosario Dawson",
+   "Katee Sackhoff",
+   "Natasha Liu Bordizzo"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who plays the former Jedi Baylan Skoll in Ahsoka?",
+  "a": "Ray Stevenson",
+  "w": [
+   "Lars Mikkelsen",
+   "Clancy Brown",
+   "Temuera Morrison"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of Baylan Skoll's apprentice?",
+  "a": "Shin Hati",
+  "w": [
+   "Morgan Elsbeth",
+   "Sabine Wren",
+   "Barriss Offee"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In Ahsoka, Thrawn has been stranded on which planet in another galaxy?",
+  "a": "Peridea",
+  "w": [
+   "Exegol",
+   "Malachor",
+   "Mortis"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What are the giant space whales that can travel through hyperspace?",
+  "a": "Purrgil",
+  "w": [
+   "Exogorths",
+   "Summa-verminoths",
+   "Thala-sirens"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Nightsister helps bring Thrawn back in the Ahsoka series?",
+  "a": "Morgan Elsbeth",
+  "w": [
+   "Mother Talzin",
+   "Shin Hati",
+   "Asajj Ventress"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the name of the old Jedi training droid who travels with Ahsoka?",
+  "a": "Huyang",
+  "w": [
+   "Chopper",
+   "BD-1",
+   "IG-11"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who voices the droid Huyang?",
+  "a": "David Tennant",
+  "w": [
+   "Alan Tudyk",
+   "Richard Ayoade",
+   "Bill Hader"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What color are Ahsoka's lightsabers in the Ahsoka series?",
+  "a": "White",
+  "w": [
+   "Green",
+   "Blue",
+   "Purple"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who plays Din Djarin, the Mandalorian?",
+  "a": "Pedro Pascal",
+  "w": [
+   "Oscar Isaac",
+   "Diego Luna",
+   "Temuera Morrison"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the real name of the child fans nicknamed \"Baby Yoda\"?",
+  "a": "Grogu",
+  "w": [
+   "Yaddle",
+   "Kuiil",
+   "Rotta"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the name of Din Djarin's gunship in seasons one and two?",
+  "a": "Razor Crest",
+  "w": [
+   "Slave I",
+   "Ghost",
+   "Outrider"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the Mandalorians' signature creed phrase?",
+  "a": "This is the Way",
+  "w": [
+   "I have spoken",
+   "May the Force be with you",
+   "Rebellions are built on hope"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Ugnaught ally of Din Djarin always ends with \"I have spoken\"?",
+  "a": "Kuiil",
+  "w": [
+   "Babu Frik",
+   "Greef Karga",
+   "Peli Motto"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who plays Moff Gideon?",
+  "a": "Giancarlo Esposito",
+  "w": [
+   "Ben Mendelsohn",
+   "Lars Mikkelsen",
+   "Richard E. Grant"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What ancient black-bladed weapon does Moff Gideon wield?",
+  "a": "The Darksaber",
+  "w": [
+   "A crossguard lightsaber",
+   "An electrostaff",
+   "A beskar spear"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What prized metal is Mandalorian armor forged from?",
+  "a": "Beskar",
+  "w": [
+   "Durasteel",
+   "Cortosis",
+   "Phrik"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who voices the reprogrammed assassin droid IG-11?",
+  "a": "Taika Waititi",
+  "w": [
+   "Alan Tudyk",
+   "Jon Favreau",
+   "Bill Burr"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who created The Mandalorian?",
+  "a": "Jon Favreau",
+  "w": [
+   "Dave Filoni",
+   "J.J. Abrams",
+   "Tony Gilroy"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What does Grogu keep sneakily eating that belongs to the Frog Lady?",
+  "a": "Her eggs",
+  "w": [
+   "Her cookies",
+   "Her nuts",
+   "Her blue milk"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who arrives to take Grogu for Jedi training at the end of Mandalorian season two?",
+  "a": "Luke Skywalker",
+  "w": [
+   "Ahsoka Tano",
+   "Yoda",
+   "Obi-Wan Kenobi"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which former Rebel shock trooper allies with Din Djarin, played by Gina Carano?",
+  "a": "Cara Dune",
+  "w": [
+   "Fennec Shand",
+   "Bo-Katan Kryze",
+   "Koska Reeves"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who plays Bounty Hunters' Guild leader Greef Karga?",
+  "a": "Carl Weathers",
+  "w": [
+   "Giancarlo Esposito",
+   "Bill Burr",
+   "Nick Nolte"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On which forested planet does Din Djarin first find Ahsoka Tano?",
+  "a": "Corvus",
+  "w": [
+   "Lothal",
+   "Nevarro",
+   "Tython"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On which planet does Grogu use a seeing stone to reach out through the Force?",
+  "a": "Tython",
+  "w": [
+   "Ilum",
+   "Ossus",
+   "Corvus"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Bill Burr plays which ex-Imperial sharpshooter in The Mandalorian?",
+  "a": "Migs Mayfeld",
+  "w": [
+   "Greef Karga",
+   "Cobb Vanth",
+   "Paz Vizsla"
+  ],
+  "d": 2
+ },
+ {
+  "q": "About how old is Grogu in The Mandalorian?",
+  "a": "50",
+  "w": [
+   "9",
+   "200",
+   "900"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What ship does Din Djarin fly after the Razor Crest is destroyed?",
+  "a": "A modified Naboo N-1 starfighter",
+  "w": [
+   "A TIE fighter",
+   "An X-wing",
+   "Slave I"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What horned beast does Din fight on Arvala-7 to get an egg?",
+  "a": "A mudhorn",
+  "w": [
+   "A krayt dragon",
+   "A rancor",
+   "A reek"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What giant beast do Din and the people of Mos Pelgo hunt on Tatooine?",
+  "a": "A krayt dragon",
+  "w": [
+   "A sarlacc",
+   "A rancor",
+   "A wampa"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who plays Mos Pelgo marshal Cobb Vanth?",
+  "a": "Timothy Olyphant",
+  "w": [
+   "Carl Weathers",
+   "Bill Burr",
+   "Walton Goggins"
+  ],
+  "d": 2
+ },
+ {
+  "q": "After his adoption, what full name does Grogu take?",
+  "a": "Din Grogu",
+  "w": [
+   "Grogu Djarin",
+   "Grogu Kryze",
+   "Djarin the Younger"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the creature on the Mandalorian skull symbol?",
+  "a": "A mythosaur",
+  "w": [
+   "A krayt dragon",
+   "A rancor",
+   "A wampa"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the official name of the Rebel Alliance's phoenix-like emblem?",
+  "a": "Starbird",
+  "w": [
+   "Phoenix Crest",
+   "Rebel Sun",
+   "Alliance Wing"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who plays Boba Fett in The Mandalorian and The Book of Boba Fett?",
+  "a": "Temuera Morrison",
+  "w": [
+   "Daniel Logan",
+   "Pedro Pascal",
+   "Jeremy Bulloch"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who plays the assassin Fennec Shand?",
+  "a": "Ming-Na Wen",
+  "w": [
+   "Katee Sackhoff",
+   "Gina Carano",
+   "Rosario Dawson"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which creature's pit did Boba Fett escape before his return?",
+  "a": "The Sarlacc",
+  "w": [
+   "The Rancor",
+   "The Dianoga",
+   "The Krayt dragon"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In The Book of Boba Fett, which desert people take Boba in and teach him their ways?",
+  "a": "Tusken Raiders",
+  "w": [
+   "Jawas",
+   "Ewoks",
+   "Ugnaughts"
+  ],
+  "d": 2
+ },
+ {
+  "q": "In The Book of Boba Fett, Boba claims Jabba's old throne in which city?",
+  "a": "Mos Espa",
+  "w": [
+   "Mos Eisley",
+   "Mos Pelgo",
+   "Anchorhead"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which blue-skinned gunslinger is hired by the Pykes to face Boba Fett?",
+  "a": "Cad Bane",
+  "w": [
+   "Embo",
+   "Bossk",
+   "Aurra Sing"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who played Boba Fett in The Empire Strikes Back and Return of the Jedi?",
+  "a": "Jeremy Bulloch",
+  "w": [
+   "Temuera Morrison",
+   "Daniel Logan",
+   "Kenny Baker"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who created the series Andor?",
+  "a": "Tony Gilroy",
+  "w": [
+   "Dave Filoni",
+   "Jon Favreau",
+   "Rian Johnson"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On which salvage-yard planet does Cassian live at the start of Andor?",
+  "a": "Ferrix",
+  "w": [
+   "Kenari",
+   "Aldhani",
+   "Lothal"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On which planet was Cassian Andor born?",
+  "a": "Kenari",
+  "w": [
+   "Ferrix",
+   "Corellia",
+   "Jedha"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who plays the rebel antiques dealer Luthen Rael in Andor?",
+  "a": "Stellan Skarsgård",
+  "w": [
+   "Mads Mikkelsen",
+   "Forest Whitaker",
+   "Ben Mendelsohn"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who plays Mon Mothma in Rogue One and Andor?",
+  "a": "Genevieve O'Reilly",
+  "w": [
+   "Caroline Blakiston",
+   "Fiona Shaw",
+   "Denise Gough"
+  ],
+  "d": 3
+ },
+ {
+  "q": "On which ocean planet is the Imperial prison factory in Andor season one?",
+  "a": "Narkina 5",
+  "w": [
+   "Kessel",
+   "Wobani",
+   "Scarif"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who plays the prison floor manager Kino Loy, who shouts \"One way out!\"?",
+  "a": "Andy Serkis",
+  "w": [
+   "Stellan Skarsgård",
+   "Kyle Soller",
+   "Ben Mendelsohn"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On which planet do rebels rob an Imperial payroll vault in Andor season one?",
+  "a": "Aldhani",
+  "w": [
+   "Ferrix",
+   "Kenari",
+   "Coruscant"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which ambitious ISB supervisor hunts the rebels in Andor?",
+  "a": "Dedra Meero",
+  "w": [
+   "Syril Karn",
+   "Vel Sartha",
+   "Maarva Andor"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of the Andor family's old, loyal droid?",
+  "a": "B2EMO",
+  "w": [
+   "K-2SO",
+   "Chopper",
+   "BD-1"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who is the corporate security deputy inspector obsessed with catching Cassian?",
+  "a": "Syril Karn",
+  "w": [
+   "Luthen Rael",
+   "Kino Loy",
+   "Davo Sculdun"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who plays Syril Karn in Andor?",
+  "a": "Kyle Soller",
+  "w": [
+   "Adria Arjona",
+   "Faye Marsay",
+   "Denise Gough"
+  ],
+  "d": 3
+ },
+ {
+  "q": "In Andor season two, a massacre on which planet pushes Mon Mothma to denounce the Emperor?",
+  "a": "Ghorman",
+  "w": [
+   "Alderaan",
+   "Ferrix",
+   "Chandrila"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What is the subtitle of Star Wars: Episode IV?",
+  "a": "A New Hope",
+  "w": [
+   "The Phantom Menace",
+   "Return of the Jedi",
+   "The Force Awakens"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which Star Wars film is Episode V?",
+  "a": "The Empire Strikes Back",
+  "w": [
+   "A New Hope",
+   "Return of the Jedi",
+   "Revenge of the Sith"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the subtitle of Episode I?",
+  "a": "The Phantom Menace",
+  "w": [
+   "Attack of the Clones",
+   "A New Hope",
+   "The Force Awakens"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What is the subtitle of Episode VIII?",
+  "a": "The Last Jedi",
+  "w": [
+   "The Force Awakens",
+   "The Rise of Skywalker",
+   "Return of the Jedi"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What visual effects company did George Lucas found to make Star Wars?",
+  "a": "Industrial Light & Magic",
+  "w": [
+   "Weta Digital",
+   "Framestore",
+   "Digital Domain"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Which sound designer created the lightsaber hum and R2-D2's voice?",
+  "a": "Ben Burtt",
+  "w": [
+   "Walter Murch",
+   "Gary Rydstrom",
+   "Skywalker Sound"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What date do fans celebrate as Star Wars Day?",
+  "a": "May 4",
+  "w": [
+   "May 25",
+   "December 18",
+   "July 4"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Finish the opening line: \"A long time ago in a galaxy far, far...\"",
+  "a": "Away",
+  "w": [
+   "Beyond",
+   "Gone",
+   "Afar"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Which Japanese filmmaker's The Hidden Fortress influenced A New Hope?",
+  "a": "Akira Kurosawa",
+  "w": [
+   "Hayao Miyazaki",
+   "Yasujirō Ozu",
+   "Ishirō Honda"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What crystals power a lightsaber?",
+  "a": "Kyber crystals",
+  "w": [
+   "Beskar crystals",
+   "Adegan pearls",
+   "Coaxium shards"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On which icy planet did Jedi younglings traditionally gather lightsaber crystals?",
+  "a": "Ilum",
+  "w": [
+   "Hoth",
+   "Crait",
+   "Orto Plutonia"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Finish Yoda's line: \"Do. Or do not. There is no...\"",
+  "a": "Try",
+  "w": [
+   "Fear",
+   "Fail",
+   "Doubt"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who says \"I find your lack of faith disturbing\"?",
+  "a": "Darth Vader",
+  "w": [
+   "Emperor Palpatine",
+   "Grand Moff Tarkin",
+   "Kylo Ren"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who says \"Never tell me the odds!\"?",
+  "a": "Han Solo",
+  "w": [
+   "Lando Calrissian",
+   "Poe Dameron",
+   "Luke Skywalker"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who pleads \"Help me, Obi-Wan Kenobi. You're my only hope\"?",
+  "a": "Leia Organa",
+  "w": [
+   "Padmé Amidala",
+   "Luke Skywalker",
+   "Mon Mothma"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Han says \"Laugh it up, fuzzball\" to whom?",
+  "a": "Chewbacca",
+  "w": [
+   "R2-D2",
+   "Wicket",
+   "Lando Calrissian"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who says \"Chewie, we're home\" in The Force Awakens?",
+  "a": "Han Solo",
+  "w": [
+   "Rey",
+   "Finn",
+   "Leia Organa"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who cackles \"Unlimited power!\" while attacking Mace Windu?",
+  "a": "Palpatine",
+  "w": [
+   "Count Dooku",
+   "Darth Vader",
+   "General Grievous"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who says \"Wars not make one great\"?",
+  "a": "Yoda",
+  "w": [
+   "Obi-Wan Kenobi",
+   "Qui-Gon Jinn",
+   "Maz Kanata"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who tells Luke \"Luminous beings are we, not this crude matter\"?",
+  "a": "Yoda",
+  "w": [
+   "Obi-Wan Kenobi",
+   "Anakin Skywalker",
+   "Qui-Gon Jinn"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who asks Luke \"Aren't you a little short for a stormtrooper?\"",
+  "a": "Leia Organa",
+  "w": [
+   "Han Solo",
+   "Grand Moff Tarkin",
+   "C-3PO"
+  ],
+  "d": 1
+ },
+ {
+  "q": "Who yells \"Into the garbage chute, flyboy!\"?",
+  "a": "Leia Organa",
+  "w": [
+   "Luke Skywalker",
+   "Han Solo",
+   "Chewbacca"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who nervously radios \"Uh, everything's under control. Situation normal\"?",
+  "a": "Han Solo",
+  "w": [
+   "Luke Skywalker",
+   "Lando Calrissian",
+   "C-3PO"
+  ],
+  "d": 2
+ },
+ {
+  "q": "Who says \"These aren't the droids you're looking for\"?",
+  "a": "Obi-Wan Kenobi",
+  "w": [
+   "Luke Skywalker",
+   "Yoda",
+   "Qui-Gon Jinn"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What does \"TIE\" in TIE fighter stand for?",
+  "a": "Twin Ion Engine",
+  "w": [
+   "Tactical Imperial Escort",
+   "Turbo Ion Exhaust",
+   "Triple Interceptor Engine"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What does AT-AT stand for?",
+  "a": "All Terrain Armored Transport",
+  "w": [
+   "All Terrain Attack Tank",
+   "Armored Tactical Assault Transport",
+   "All Terrain Assault Trooper"
+  ],
+  "d": 2
+ },
+ {
+  "q": "On which moon does Luke and Leia's speeder bike chase take place?",
+  "a": "Endor",
+  "w": [
+   "Yavin 4",
+   "Jedha",
+   "Kef Bir"
+  ],
+  "d": 1
+ },
+ {
+  "q": "What model is Luke's landspeeder in A New Hope?",
+  "a": "X-34",
+  "w": [
+   "T-16",
+   "T-47",
+   "V-35"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What model is the Rebel snowspeeder used on Hoth?",
+  "a": "T-47",
+  "w": [
+   "X-34",
+   "T-16",
+   "V-wing"
+  ],
+  "d": 2
+ },
+ {
+  "q": "What is the name of Grand Admiral Thrawn's Star Destroyer flagship?",
+  "a": "Chimaera",
+  "w": [
+   "Executor",
+   "Supremacy",
+   "Steadfast"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Which Jedi rank comes after Knight?",
+  "a": "Master",
+  "w": [
+   "Padawan",
+   "Youngling",
+   "Grand Inquisitor"
+  ],
+  "d": 1
+ },
+ {
+  "q": "In the Obi-Wan Kenobi series, what is the Inquisitor Reva's title?",
+  "a": "Third Sister",
+  "w": [
+   "Second Sister",
+   "Fifth Brother",
+   "Grand Inquisitor"
+  ],
+  "d": 3
+ },
+ {
+  "q": "Who plays Reva in the Obi-Wan Kenobi series?",
+  "a": "Moses Ingram",
+  "w": [
+   "Kelly Marie Tran",
+   "Naomi Ackie",
+   "Lupita Nyong'o"
+  ],
+  "d": 3
+ },
+ {
+  "q": "What species is the Grand Inquisitor?",
+  "a": "Pau'an",
+  "w": [
+   "Duros",
+   "Chiss",
+   "Zabrak"
+  ],
+  "d": 3
+ }
+]
