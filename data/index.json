@@ -176,5 +176,10 @@
    "icon": "\ud83d\udd00",
    "count": 5066
   }
+ ],
+ "games": [
+  "closest",
+  "spectrum",
+  "twenty"
  ]
 }

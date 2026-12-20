@@ -1,0 +1,989 @@
+[
+ {
+  "q": "How tall is Mount Everest, in feet?",
+  "a": 29032,
+  "unit": "feet",
+  "note": "That's the 2020 China–Nepal survey figure; it rises a few millimeters a year."
+ },
+ {
+  "q": "How tall is Denali in Alaska, in feet?",
+  "a": 20310,
+  "unit": "feet",
+  "note": "It's the tallest peak in North America."
+ },
+ {
+  "q": "How tall is Mount Whitney, the highest peak in the lower 48 states, in feet?",
+  "a": 14505,
+  "unit": "feet",
+  "note": "Death Valley, the lowest point in North America, is less than 90 miles away."
+ },
+ {
+  "q": "How tall is Mount Kilimanjaro, in feet?",
+  "a": 19341,
+  "unit": "feet",
+  "note": "It's the tallest freestanding mountain in the world."
+ },
+ {
+  "q": "How tall is Mount Fuji, in feet?",
+  "a": 12388,
+  "unit": "feet",
+  "note": "It last erupted in 1707."
+ },
+ {
+  "q": "How tall is Aconcagua, the highest mountain in South America, in feet?",
+  "a": 22838,
+  "unit": "feet",
+  "note": "It's the tallest mountain outside Asia."
+ },
+ {
+  "q": "What is the elevation of Britton Hill, Florida's highest point, in feet?",
+  "a": 345,
+  "unit": "feet",
+  "note": "It's the lowest state high point in the US."
+ },
+ {
+  "q": "What is the elevation of Badwater Basin in Death Valley, in feet?",
+  "a": -282,
+  "unit": "feet",
+  "note": "It's the lowest point in North America: 282 feet below sea level."
+ },
+ {
+  "q": "What's the hottest air temperature ever recorded on Earth, in Death Valley in 1913, in °F?",
+  "a": 134,
+  "unit": "°F",
+  "note": "It was recorded at Furnace Creek on July 10, 1913."
+ },
+ {
+  "q": "What's the coldest temperature ever recorded in the US, in Alaska in 1971, in °F?",
+  "a": -80,
+  "unit": "°F",
+  "note": "It was recorded at Prospect Creek, north of Fairbanks."
+ },
+ {
+  "q": "In 1934, Mount Washington in New Hampshire recorded a wind gust of how many mph?",
+  "a": 231,
+  "unit": "mph",
+  "note": "For 62 years it was the fastest wind gust ever measured on Earth."
+ },
+ {
+  "q": "Roughly how long is the Mississippi River, in miles?",
+  "a": 2340,
+  "unit": "miles",
+  "note": "A raindrop that falls in its source lake takes about 90 days to reach the Gulf."
+ },
+ {
+  "q": "Roughly how long is the Nile River, in miles?",
+  "a": 4130,
+  "unit": "miles",
+  "note": "It's usually ranked the longest river in the world, with the Amazon close behind."
+ },
+ {
+  "q": "How many river miles long is the Grand Canyon?",
+  "a": 277,
+  "unit": "miles",
+  "note": "In places it's more than a mile deep."
+ },
+ {
+  "q": "Roughly how many square miles is Lake Superior?",
+  "a": 31700,
+  "unit": "sq miles",
+  "note": "It's the largest freshwater lake in the world by surface area."
+ },
+ {
+  "q": "How deep is Lake Baikal in Siberia, in feet?",
+  "a": 5387,
+  "unit": "feet",
+  "note": "It's the deepest lake on Earth and holds about a fifth of the world's unfrozen fresh surface water."
+ },
+ {
+  "q": "How deep is Crater Lake in Oregon, in feet?",
+  "a": 1943,
+  "unit": "feet",
+  "note": "It's the deepest lake in the US and formed in a collapsed volcano."
+ },
+ {
+  "q": "Roughly how deep is the deepest point of the ocean, in feet?",
+  "a": 36000,
+  "unit": "feet",
+  "note": "The Challenger Deep in the Mariana Trench is just under 36,000 feet deep."
+ },
+ {
+  "q": "How tall is Angel Falls in Venezuela, the world's tallest waterfall, in feet?",
+  "a": 3212,
+  "unit": "feet",
+  "note": "That's nearly 20 times taller than Niagara Falls."
+ },
+ {
+  "q": "About how many miles long is the US–Canada border?",
+  "a": 5525,
+  "unit": "miles",
+  "note": "It's the longest international border in the world."
+ },
+ {
+  "q": "How many US states border Canada?",
+  "a": 13,
+  "unit": "",
+  "note": "Two of them, Ohio and Pennsylvania, share only a water border in Lake Erie."
+ },
+ {
+  "q": "How many US states border Mexico?",
+  "a": 4,
+  "unit": "",
+  "note": "They are California, Arizona, New Mexico and Texas."
+ },
+ {
+  "q": "How many US state capitals are named after presidents?",
+  "a": 4,
+  "unit": "",
+  "note": "Jackson, Jefferson City, Lincoln and Madison."
+ },
+ {
+  "q": "How many counties does Texas have?",
+  "a": 254,
+  "unit": "",
+  "note": "It's the most of any state."
+ },
+ {
+  "q": "How many countries are in Africa?",
+  "a": 54,
+  "unit": "",
+  "note": "It has more countries than any other continent."
+ },
+ {
+  "q": "How many countries are in South America?",
+  "a": 12,
+  "unit": "",
+  "note": "French Guiana is also there, but it's part of France."
+ },
+ {
+  "q": "How many countries border China?",
+  "a": 14,
+  "unit": "",
+  "note": "China ties Russia for the most neighboring countries."
+ },
+ {
+  "q": "How many member countries does the United Nations have?",
+  "a": 193,
+  "unit": "",
+  "note": "South Sudan was the most recent to join, in 2011."
+ },
+ {
+  "q": "How many time zones does Russia span?",
+  "a": 11,
+  "unit": "",
+  "note": "When it's dawn in the west, it's evening in the far east."
+ },
+ {
+  "q": "Roughly how many islands make up the Philippines?",
+  "a": 7641,
+  "unit": "",
+  "note": "A 2016 survey found hundreds of islands nobody had counted before."
+ },
+ {
+  "q": "Roughly how many square miles is Alaska?",
+  "a": 665000,
+  "unit": "sq miles",
+  "note": "You could fit Texas inside it more than twice."
+ },
+ {
+  "q": "Roughly how many square miles is Greenland?",
+  "a": 836000,
+  "unit": "sq miles",
+  "note": "It's the world's largest island that isn't a continent."
+ },
+ {
+  "q": "About how many miles of general coastline does Alaska have?",
+  "a": 6640,
+  "unit": "miles",
+  "note": "That's more than all the other US states combined."
+ },
+ {
+  "q": "How many miles wide is the Bering Strait between Russia and Alaska?",
+  "a": 51,
+  "unit": "miles",
+  "note": "There are two islands in the middle, and they're less than 3 miles apart."
+ },
+ {
+  "q": "How many miles is it from Key West to Cuba?",
+  "a": 90,
+  "unit": "miles",
+  "note": "Key West is closer to Havana than it is to Miami."
+ },
+ {
+  "q": "How many miles long was the original Route 66?",
+  "a": 2448,
+  "unit": "miles",
+  "note": "It ran from Chicago to Santa Monica."
+ },
+ {
+  "q": "A 2012 Chinese survey measured the Great Wall, with all its branches, at how many miles?",
+  "a": 13171,
+  "unit": "miles",
+  "note": "That's more than half of the way around the Earth."
+ },
+ {
+  "q": "What is the elevation of Santa Fe, the highest US state capital, in feet?",
+  "a": 7199,
+  "unit": "feet",
+  "note": "Water there boils a full 13 degrees cooler than at sea level."
+ },
+ {
+  "q": "What is the elevation of Salt Lake City, in feet?",
+  "a": 4226,
+  "unit": "feet",
+  "note": "That's more than 2,000 feet higher than Las Vegas."
+ },
+ {
+  "q": "What is the elevation of Boise, Idaho, in feet?",
+  "a": 2730,
+  "unit": "feet",
+  "note": "It sits at the edge of the Rocky Mountain foothills."
+ },
+ {
+  "q": "What is the elevation of Las Vegas, in feet?",
+  "a": 2001,
+  "unit": "feet",
+  "note": "It's high desert, which is why its winter nights can drop below freezing."
+ },
+ {
+  "q": "How tall is the Hoover Dam, in feet?",
+  "a": 726,
+  "unit": "feet",
+  "note": "There's enough concrete in it to pave a two-lane highway from San Francisco to New York."
+ },
+ {
+  "q": "How tall is the Statue of Liberty from the ground to the tip of the torch, in feet?",
+  "a": 305,
+  "unit": "feet",
+  "note": "Her index finger alone is 8 feet long."
+ },
+ {
+  "q": "How tall is the Washington Monument, in feet?",
+  "a": 555,
+  "unit": "feet",
+  "note": "The stone changes color about a third of the way up, where construction stopped during the Civil War."
+ },
+ {
+  "q": "How tall is the Gateway Arch in St. Louis, in feet?",
+  "a": 630,
+  "unit": "feet",
+  "note": "It's exactly as wide as it is tall."
+ },
+ {
+  "q": "How tall is the Empire State Building to its roof, in feet?",
+  "a": 1250,
+  "unit": "feet",
+  "note": "Its antenna brings the total height to 1,454 feet."
+ },
+ {
+  "q": "How tall is the Burj Khalifa in Dubai, in feet?",
+  "a": 2717,
+  "unit": "feet",
+  "note": "It has 163 floors."
+ },
+ {
+  "q": "How tall was the Great Pyramid of Giza when it was built, in feet?",
+  "a": 481,
+  "unit": "feet",
+  "note": "It was the tallest human-made structure for nearly 4,000 years."
+ },
+ {
+  "q": "How long is the Golden Gate Bridge's main span, in feet?",
+  "a": 4200,
+  "unit": "feet",
+  "note": "When it opened in 1937, it was the longest suspension span in the world."
+ },
+ {
+  "q": "About how tall is each president's face on Mount Rushmore, in feet?",
+  "a": 60,
+  "unit": "feet",
+  "note": "About 90% of the carving was done with dynamite."
+ },
+ {
+  "q": "Mount St. Helens' 1980 eruption knocked roughly how many feet off its summit?",
+  "a": 1300,
+  "unit": "feet",
+  "note": "It went from 9,677 feet down to 8,363."
+ },
+ {
+  "q": "Earth's circumference at the equator is about how many miles?",
+  "a": 24901,
+  "unit": "miles",
+  "note": "If you could drive it at 60 mph without stopping, it would take about 17 days."
+ },
+ {
+  "q": "Roughly what percent of Earth's surface is covered by water?",
+  "a": 71,
+  "unit": "%",
+  "note": "About 97% of that water is salty ocean water."
+ },
+ {
+  "q": "The 1900 US census counted roughly how many million people?",
+  "a": 76,
+  "unit": "million",
+  "note": "Today it's more than four times as many."
+ },
+ {
+  "q": "The first US census in 1790 counted roughly how many million people?",
+  "a": 3.9,
+  "unit": "million",
+  "note": "Today more people than that live in the Chicago area alone."
+ },
+ {
+  "q": "In what year did Utah become a state?",
+  "a": 1896,
+  "unit": "",
+  "note": "It was the 45th state."
+ },
+ {
+  "q": "In what year did Idaho become a state?",
+  "a": 1890,
+  "unit": "",
+  "note": "It was the 43rd state."
+ },
+ {
+  "q": "In what year did Nevada become a state?",
+  "a": 1864,
+  "unit": "",
+  "note": "It joined during the Civil War, which is why its nickname is the Battle Born State."
+ },
+ {
+  "q": "In what year did Hawaii become a state?",
+  "a": 1959,
+  "unit": "",
+  "note": "Alaska joined earlier the same year."
+ },
+ {
+  "q": "In what year did Yellowstone become the world's first national park?",
+  "a": 1872,
+  "unit": "",
+  "note": "President Ulysses S. Grant signed it into law."
+ },
+ {
+  "q": "Roughly how fast can a cheetah run, in mph?",
+  "a": 70,
+  "unit": "mph",
+  "note": "It can only keep up that speed for about 30 seconds."
+ },
+ {
+  "q": "How fast can a peregrine falcon go in a dive, in mph?",
+  "a": 240,
+  "unit": "mph",
+  "note": "That makes it the fastest animal on Earth."
+ },
+ {
+  "q": "How fast can a pronghorn run, in mph?",
+  "a": 55,
+  "unit": "mph",
+  "note": "It's the fastest land animal in North America."
+ },
+ {
+  "q": "Roughly how fast was Usain Bolt going at his top speed during his 2009 100-meter world record?",
+  "a": 28,
+  "unit": "mph",
+  "note": "His peak was about 27.8 mph."
+ },
+ {
+  "q": "Up to how long can a blue whale grow, in feet?",
+  "a": 100,
+  "unit": "feet",
+  "note": "It's the largest animal that has ever lived, dinosaurs included."
+ },
+ {
+  "q": "Roughly how many pounds does a blue whale's heart weigh?",
+  "a": 400,
+  "unit": "pounds",
+  "note": "A small child could crawl through its biggest arteries."
+ },
+ {
+  "q": "Up to how tall can a giraffe grow, in feet?",
+  "a": 18,
+  "unit": "feet",
+  "note": "Its legs alone are about 6 feet long."
+ },
+ {
+  "q": "How many bones are in a giraffe's neck?",
+  "a": 7,
+  "unit": "",
+  "note": "That's the same number as in a human neck. Each one is just much longer."
+ },
+ {
+  "q": "Roughly how many months is an elephant pregnant?",
+  "a": 22,
+  "unit": "months",
+  "note": "That's the longest pregnancy of any land mammal."
+ },
+ {
+  "q": "Roughly how many pounds can a large African bull elephant weigh?",
+  "a": 13000,
+  "unit": "pounds",
+  "note": "That's about as much as three cars."
+ },
+ {
+  "q": "How many hearts does an octopus have?",
+  "a": 3,
+  "unit": "",
+  "note": "Its blood is blue."
+ },
+ {
+  "q": "How many hearts does an earthworm have?",
+  "a": 5,
+  "unit": "",
+  "note": "Technically they're five pairs of blood-pumping arches."
+ },
+ {
+  "q": "How many eyes does a honeybee have?",
+  "a": 5,
+  "unit": "",
+  "note": "It has two big compound eyes and three tiny ones on top of its head."
+ },
+ {
+  "q": "How many compartments does a cow's stomach have?",
+  "a": 4,
+  "unit": "",
+  "note": "Cows chew their food twice."
+ },
+ {
+  "q": "How many teeth does an adult dog have?",
+  "a": 42,
+  "unit": "",
+  "note": "Puppies have 28 baby teeth."
+ },
+ {
+  "q": "How many teeth does an adult cat have?",
+  "a": 30,
+  "unit": "",
+  "note": "Kittens have 26 baby teeth."
+ },
+ {
+  "q": "How many degrees can an owl turn its head?",
+  "a": 270,
+  "unit": "degrees",
+  "note": "Its eyes can't move in their sockets, so it turns its head instead."
+ },
+ {
+  "q": "Up to how many times a minute can a hummingbird's heart beat?",
+  "a": 1200,
+  "unit": "beats per minute",
+  "note": "A resting human heart beats about 60 to 100 times a minute."
+ },
+ {
+  "q": "Roughly how many eggs can a good laying hen lay in a year?",
+  "a": 300,
+  "unit": "eggs",
+  "note": "Wild junglefowl, the chicken's ancestor, lay only about a dozen a year."
+ },
+ {
+  "q": "Roughly how many pounds does an ostrich egg weigh?",
+  "a": 3,
+  "unit": "pounds",
+  "note": "That's about as much as two dozen chicken eggs."
+ },
+ {
+  "q": "Up to roughly how many feet can a wandering albatross's wingspan reach?",
+  "a": 11,
+  "unit": "feet",
+  "note": "It's the largest wingspan of any living bird."
+ },
+ {
+  "q": "Up to how many miles do monarch butterflies migrate each fall?",
+  "a": 3000,
+  "unit": "miles",
+  "note": "No single butterfly makes the full round trip. It takes several generations."
+ },
+ {
+  "q": "A 2010 study found Arctic terns fly roughly how many miles in one year's migration?",
+  "a": 44000,
+  "unit": "miles",
+  "note": "Over its lifetime, a tern can fly the distance to the Moon and back three times."
+ },
+ {
+  "q": "How many gallons of water can a thirsty camel drink in about 13 minutes?",
+  "a": 30,
+  "unit": "gallons",
+  "note": "Its hump stores fat, not water."
+ },
+ {
+  "q": "Roughly how many inches across is a giant squid's eye?",
+  "a": 10,
+  "unit": "inches",
+  "note": "That's about the size of a dinner plate."
+ },
+ {
+  "q": "Up to how many hairs per square inch does a sea otter's fur have?",
+  "a": 1000000,
+  "unit": "hairs",
+  "note": "It's the densest fur of any animal. Unlike most marine mammals, otters have no blubber."
+ },
+ {
+  "q": "How tall is Hyperion, the tallest known living tree, in feet?",
+  "a": 380,
+  "unit": "feet",
+  "note": "It's a coast redwood in Redwood National Park, and visiting it is off-limits."
+ },
+ {
+  "q": "Roughly how many years old is Methuselah, a bristlecone pine in California?",
+  "a": 4850,
+  "unit": "years",
+  "note": "It sprouted before the Great Pyramid was built."
+ },
+ {
+  "q": "Up to how many inches can some bamboo grow in a single day?",
+  "a": 35,
+  "unit": "inches",
+  "note": "Bamboo is a giant grass, not a tree."
+ },
+ {
+  "q": "What's the average distance from Earth to the Moon, in miles?",
+  "a": 238900,
+  "unit": "miles",
+  "note": "The Moon is drifting away from Earth by about 1.5 inches a year."
+ },
+ {
+  "q": "About how many million miles is Earth from the Sun?",
+  "a": 93,
+  "unit": "million miles",
+  "note": "This distance is called one astronomical unit."
+ },
+ {
+  "q": "How fast does light travel, in miles per second?",
+  "a": 186282,
+  "unit": "miles per second",
+  "note": "At that speed it could go around the Earth about 7.5 times in one second."
+ },
+ {
+  "q": "Sunlight takes about how many minutes to reach Earth?",
+  "a": 8,
+  "unit": "minutes",
+  "note": "That means you always see the Sun as it was about 8 minutes ago."
+ },
+ {
+  "q": "About how many billion miles is Pluto from the Sun, on average?",
+  "a": 3.7,
+  "unit": "billion miles",
+  "note": "Sunlight takes about five and a half hours to get there."
+ },
+ {
+  "q": "How many moons does Mars have?",
+  "a": 2,
+  "unit": "",
+  "note": "They're called Phobos and Deimos, which mean fear and dread."
+ },
+ {
+  "q": "How many Earth days is one year on Mars?",
+  "a": 687,
+  "unit": "days",
+  "note": "That's almost two Earth years."
+ },
+ {
+  "q": "How many Earth days is one year on Mercury?",
+  "a": 88,
+  "unit": "days"
+ },
+ {
+  "q": "How many Earth days does one day on Venus last?",
+  "a": 243,
+  "unit": "days",
+  "note": "A day on Venus is longer than its year, which is 225 days."
+ },
+ {
+  "q": "Roughly how many hours is one day on Jupiter?",
+  "a": 10,
+  "unit": "hours",
+  "note": "It's the fastest-spinning planet in the solar system."
+ },
+ {
+  "q": "How many Earth years does Neptune take to orbit the Sun?",
+  "a": 165,
+  "unit": "years",
+  "note": "It has completed only one orbit since it was discovered in 1846."
+ },
+ {
+  "q": "Uranus is tipped over on its side. By how many degrees is it tilted?",
+  "a": 98,
+  "unit": "degrees",
+  "note": "It basically rolls around the Sun like a ball."
+ },
+ {
+  "q": "How many degrees is Earth's axis tilted?",
+  "a": 23.5,
+  "unit": "degrees",
+  "note": "That tilt is what gives us seasons."
+ },
+ {
+  "q": "Roughly how hot is the surface of the Sun, in °F?",
+  "a": 10000,
+  "unit": "°F",
+  "note": "Its corona, the outer atmosphere, is millions of degrees hotter."
+ },
+ {
+  "q": "Roughly how hot is the surface of Venus, in °F?",
+  "a": 900,
+  "unit": "°F",
+  "note": "It's hot enough to melt lead, and it's hotter than Mercury."
+ },
+ {
+  "q": "Roughly how hot is Earth's inner core, in °F?",
+  "a": 10800,
+  "unit": "°F",
+  "note": "That's about as hot as the surface of the Sun."
+ },
+ {
+  "q": "Roughly how hot is a bolt of lightning, in °F?",
+  "a": 50000,
+  "unit": "°F",
+  "note": "That's about five times hotter than the surface of the Sun."
+ },
+ {
+  "q": "What is absolute zero, rounded to the nearest degree, in °F?",
+  "a": -460,
+  "unit": "°F",
+  "note": "Nothing can get colder."
+ },
+ {
+  "q": "At what temperature are Fahrenheit and Celsius exactly equal?",
+  "a": -40,
+  "unit": "degrees"
+ },
+ {
+  "q": "Roughly what temperature does water boil at in Denver, in °F?",
+  "a": 202,
+  "unit": "°F",
+  "note": "That's why pasta takes longer to cook at high altitude."
+ },
+ {
+  "q": "Roughly what percent of Earth's gravity does the Moon have?",
+  "a": 17,
+  "unit": "%",
+  "note": "A 60-pound kid would weigh about 10 pounds on the Moon."
+ },
+ {
+  "q": "How many people walked on the Moon during the Apollo program?",
+  "a": 12,
+  "unit": "",
+  "note": "All of them walked on the Moon between 1969 and 1972."
+ },
+ {
+  "q": "How many Apollo missions landed on the Moon?",
+  "a": 6,
+  "unit": "",
+  "note": "Apollo 13 had to turn back after an explosion."
+ },
+ {
+  "q": "In what year did Apollo 11 land on the Moon?",
+  "a": 1969,
+  "unit": "",
+  "note": "The landing was on July 20."
+ },
+ {
+  "q": "In what year was Voyager 1 launched?",
+  "a": 1977,
+  "unit": "",
+  "note": "It's now the farthest human-made object from Earth."
+ },
+ {
+  "q": "About how many years does Halley's Comet take to come back around?",
+  "a": 76,
+  "unit": "years",
+  "note": "It will next be visible in 2061."
+ },
+ {
+  "q": "Roughly how many billion years old is the universe?",
+  "a": 13.8,
+  "unit": "billion years"
+ },
+ {
+  "q": "Roughly how many billion years old is Earth?",
+  "a": 4.5,
+  "unit": "billion years"
+ },
+ {
+  "q": "How many elements are on the periodic table?",
+  "a": 118,
+  "unit": "",
+  "note": "The last four were officially named in 2016."
+ },
+ {
+  "q": "What is the atomic number of gold?",
+  "a": 79,
+  "unit": "",
+  "note": "Its symbol, Au, comes from aurum, the Latin word for gold."
+ },
+ {
+  "q": "How fast does sound travel at sea level, roughly, in mph?",
+  "a": 767,
+  "unit": "mph",
+  "note": "That's about one mile every 5 seconds."
+ },
+ {
+  "q": "Roughly how many miles above Earth does the International Space Station orbit?",
+  "a": 250,
+  "unit": "miles",
+  "note": "That's about the distance from Las Vegas to Los Angeles."
+ },
+ {
+  "q": "About how many times a day does the ISS orbit Earth?",
+  "a": 16,
+  "unit": "",
+  "note": "Astronauts see about 16 sunrises a day."
+ },
+ {
+  "q": "Space officially begins at the Kármán line. How many miles up is that?",
+  "a": 62,
+  "unit": "miles",
+  "note": "That's about 100 kilometers."
+ },
+ {
+  "q": "About how many feet tall is Olympus Mons on Mars, the tallest volcano in the solar system?",
+  "a": 72000,
+  "unit": "feet",
+  "note": "That's about two and a half times as tall as Everest."
+ },
+ {
+  "q": "Proxima Centauri, the nearest star after the Sun, is about how many light-years away?",
+  "a": 4.2,
+  "unit": "light-years"
+ },
+ {
+  "q": "Roughly how many miles across is the Moon?",
+  "a": 2159,
+  "unit": "miles",
+  "note": "That's about the distance from Los Angeles to Chicago."
+ },
+ {
+  "q": "Roughly how many million miles was Mars from Earth at its closest approach in 2003?",
+  "a": 34.6,
+  "unit": "million miles",
+  "note": "That was the closest Mars had come in about 60,000 years."
+ },
+ {
+  "q": "The deepest hole ever dug, Russia's Kola Superdeep Borehole, is how many feet deep?",
+  "a": 40230,
+  "unit": "feet",
+  "note": "It's only about 9 inches wide."
+ },
+ {
+  "q": "How many bones are in the adult human body?",
+  "a": 206,
+  "unit": "",
+  "note": "Babies are born with about 300. Some of them fuse together as they grow."
+ },
+ {
+  "q": "How many bones are in one human foot?",
+  "a": 26,
+  "unit": ""
+ },
+ {
+  "q": "How many vertebrae are in the human spine, including the fused ones?",
+  "a": 33,
+  "unit": ""
+ },
+ {
+  "q": "How many teeth does a typical adult have, including wisdom teeth?",
+  "a": 32,
+  "unit": ""
+ },
+ {
+  "q": "How many chromosomes do humans normally have?",
+  "a": 46,
+  "unit": ""
+ },
+ {
+  "q": "Roughly how many times does your heart beat in a day?",
+  "a": 100000,
+  "unit": "beats"
+ },
+ {
+  "q": "Roughly how many quarts of blood are in an adult's body?",
+  "a": 5,
+  "unit": "quarts"
+ },
+ {
+  "q": "Roughly what percent of the adult human body is water?",
+  "a": 60,
+  "unit": "%"
+ },
+ {
+  "q": "Laid end to end, an adult's blood vessels would stretch roughly how many miles?",
+  "a": 60000,
+  "unit": "miles",
+  "note": "That's more than twice around the Earth."
+ },
+ {
+  "q": "About how many days does a red blood cell live?",
+  "a": 120,
+  "unit": "days"
+ },
+ {
+  "q": "Roughly how many billion neurons are in the human brain?",
+  "a": 86,
+  "unit": "billion"
+ },
+ {
+  "q": "Roughly how many pounds does an adult human brain weigh?",
+  "a": 3,
+  "unit": "pounds",
+  "note": "It uses about 20% of the body's energy."
+ },
+ {
+  "q": "Roughly how long is the adult small intestine, in feet?",
+  "a": 20,
+  "unit": "feet"
+ },
+ {
+  "q": "Roughly how long is the adult large intestine, in feet?",
+  "a": 5,
+  "unit": "feet",
+  "note": "It's called 'large' because it's wider, not because it's longer."
+ },
+ {
+  "q": "Roughly how many square feet of skin does an adult have?",
+  "a": 20,
+  "unit": "sq feet",
+  "note": "Skin is your largest organ."
+ },
+ {
+  "q": "Roughly how many hairs are on a typical human head?",
+  "a": 100000,
+  "unit": "hairs",
+  "note": "Blondes tend to have the most."
+ },
+ {
+  "q": "Robert Wadlow, the tallest person on record, was how many inches tall?",
+  "a": 107,
+  "unit": "inches",
+  "note": "That's 8 feet 11 inches."
+ },
+ {
+  "q": "What's the average height of an American adult man, in inches?",
+  "a": 69,
+  "unit": "inches",
+  "note": "That's 5 feet 9 inches."
+ },
+ {
+  "q": "How many calories are in one gram of fat?",
+  "a": 9,
+  "unit": "calories"
+ },
+ {
+  "q": "How many cups are in a gallon?",
+  "a": 16,
+  "unit": ""
+ },
+ {
+  "q": "Roughly how many kernels are on an average ear of corn?",
+  "a": 800,
+  "unit": "kernels",
+  "note": "The number of rows is almost always even."
+ },
+ {
+  "q": "How many rows of kernels does an average ear of corn have?",
+  "a": 16,
+  "unit": "rows"
+ },
+ {
+  "q": "Roughly how many seeds are on the outside of a strawberry?",
+  "a": 200,
+  "unit": "seeds"
+ },
+ {
+  "q": "Roughly how many varieties of apples are grown around the world?",
+  "a": 7500,
+  "unit": "varieties"
+ },
+ {
+  "q": "Roughly how many peanuts go into a 12-ounce jar of peanut butter?",
+  "a": 540,
+  "unit": "peanuts",
+  "note": "Peanuts aren't true nuts. They're legumes."
+ },
+ {
+  "q": "Roughly how many gallons of maple sap does it take to make one gallon of syrup?",
+  "a": 40,
+  "unit": "gallons"
+ },
+ {
+  "q": "Honeybees visit roughly how many million flowers to make one pound of honey?",
+  "a": 2,
+  "unit": "million"
+ },
+ {
+  "q": "Roughly what percent of a watermelon is water?",
+  "a": 92,
+  "unit": "%"
+ },
+ {
+  "q": "Roughly how many pounds of milk does it take to make one pound of cheese?",
+  "a": 10,
+  "unit": "pounds"
+ },
+ {
+  "q": "To what internal temperature should chicken be cooked to be safe, in °F?",
+  "a": 165,
+  "unit": "°F"
+ },
+ {
+  "q": "Roughly how many calories are in one teaspoon of sugar?",
+  "a": 16,
+  "unit": "calories"
+ },
+ {
+  "q": "How many grams of sugar are in a 12-ounce can of Coca-Cola?",
+  "a": 39,
+  "unit": "grams",
+  "note": "That's almost 10 teaspoons."
+ },
+ {
+  "q": "In what year was Coca-Cola invented?",
+  "a": 1886,
+  "unit": "",
+  "note": "It was invented by a pharmacist in Atlanta."
+ },
+ {
+  "q": "Roughly how many milligrams of caffeine are in an 8-ounce cup of brewed coffee?",
+  "a": 95,
+  "unit": "mg"
+ },
+ {
+  "q": "Roughly how many calories are in a medium apple?",
+  "a": 95,
+  "unit": "calories"
+ },
+ {
+  "q": "How many flavors did Baskin-Robbins famously advertise, one for each day of the month?",
+  "a": 31,
+  "unit": "flavors"
+ },
+ {
+  "q": "What number is on every bottle of Heinz ketchup?",
+  "a": 57,
+  "unit": "",
+  "note": "The founder just liked the number. There were never exactly 57 varieties."
+ },
+ {
+  "q": "How many herbs and spices are in KFC's secret recipe?",
+  "a": 11,
+  "unit": ""
+ },
+ {
+  "q": "In what year was the Oreo cookie first sold?",
+  "a": 1912,
+  "unit": ""
+ },
+ {
+  "q": "In what year were Twinkies invented?",
+  "a": 1930,
+  "unit": "",
+  "note": "The original filling was banana cream."
+ },
+ {
+  "q": "In what year was the Hershey's milk chocolate bar first sold?",
+  "a": 1900,
+  "unit": ""
+ },
+ {
+  "q": "In what year was the chocolate chip cookie invented at the Toll House Inn?",
+  "a": 1938,
+  "unit": ""
+ }
+]

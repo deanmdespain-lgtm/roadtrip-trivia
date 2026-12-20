@@ -10,7 +10,7 @@ Sources
 
 Each output file data/<cat>.json is a list of [id, question, answer, [wrong...], difficulty].
 """
-import argparse, glob, hashlib, html, json, os, random, re
+import sys, argparse, glob, hashlib, html, json, os, random, re
 
 # app category id -> (display name, group, icon)
 CATS = {
@@ -185,6 +185,7 @@ def main():
         src = re.sub(r'const CACHE = "rtt-[^"]*";', f'const CACHE = "rtt-{digest.hexdigest()[:10]}";', src)
         open(sw, "w").write(src)
     print(json.dumps(stats), "total", total)
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import build_games; sys.argv = [sys.argv[0], "--out", a.out]; build_games.main()
     for c in index: print(f'  {c["name"]:<26}{c["count"]:>6}')
 
 if __name__ == "__main__":

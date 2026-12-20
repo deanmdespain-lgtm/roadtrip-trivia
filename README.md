@@ -1,6 +1,6 @@
 # Road Trip Trivia
 
-Offline pass-and-play trivia for long drives. Tens of thousands of questions, no account, no ads, no signal needed.
+Offline pass-and-play trivia and party games for long drives. Tens of thousands of questions, no account, no ads, no signal needed.
 
 ## Install on your phone
 
@@ -14,6 +14,7 @@ Play from the home-screen icon. On iPhone that also keeps your question history 
 
 - **Head to head:** take turns. Miss one, and the next player can steal it for half points.
 - **Category draft:** your opponent picks your category from three.
+- **3 strikes:** take turns with no steals. Every miss is a strike, three and you're out. Most right answers wins, and your best run is saved.
 - **Mile marker marathon:** an endless game you can pause and pick up later.
 - **Reading:** the phone reads questions aloud (so the driver never has to look), or a player reads them.
 - **Answers:** tap from multiple choice, or play open answer: say it, reveal, and mark who got it.
@@ -22,14 +23,27 @@ Play from the home-screen icon. On iPhone that also keeps your question history 
 
 Points: easy 100, medium 200, hard 300. A steal is worth half.
 
+## More games
+
+- **Money Ladder:** 15 multiple-choice questions, getting harder, from $100 to $1,000,000, with safe levels at $1,000 and $32,000. Lifelines: 50:50, Ask the car, Swap. Walk away any time. Each player gets a climb.
+- **The Banker:** 26 cases from 1¢ to $1,000,000. Keep one, open the rest a few at a time, and take the banker's offer or keep going. Each player plays a game; biggest take-home wins.
+- **Closest Wins:** a question with a number for an answer. Closest guess scores, and within 5% is a 2-point bullseye.
+- **Spectrum:** a team game. The clue giver secretly sees a spot on a scale like Underrated ↔ Overrated and names something that sits there; the guesser places the needle.
+- **20 Questions:** one player gets a secret (animal, person, character, place, thing, food or movie) and the others get 20 yes-or-no questions, with hints if stuck.
+
+These are original games in familiar formats and aren't affiliated with any TV show.
+
 ## Project layout
 
 ```
 index.html, style.css, app.js   the game (plain JS, no build step)
 sw.js                           service worker that stores everything for offline use
 data/                           question packs, one JSON file per category
+data/games/                     decks for Closest Wins, Spectrum and 20 Questions
 packs/                          original themed packs written for this project
+packs/games/                    source decks for the party games
 tools/build_data.py             builds data/ from the sources
+tools/build_games.py            checks the party-game decks and writes data/games/ (build_data.py runs it too)
 ```
 
 Each question in `data/<category>.json` is `[id, question, answer, [wrong answers], difficulty]`.
@@ -53,7 +67,7 @@ Questions come from:
 
 - [Open Trivia DB](https://opentdb.com), CC BY-SA 4.0
 - [OpenTriviaQA](https://github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0
-- Original themed packs in `packs/` (Star Wars, Marvel, Harry Potter, Disney and Pixar, other fandoms, pop culture, USA road trip, Mountain West), written for this project
+- Original party-game decks in `packs/games/` and original themed packs in `packs/` (Star Wars, Marvel, Harry Potter, Disney and Pixar, other fandoms, pop culture, USA road trip, Mountain West), written for this project
 
 Questions were cleaned up and filtered, with duplicates removed. The question data is shared under
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The code is MIT licensed (see `LICENSE`).

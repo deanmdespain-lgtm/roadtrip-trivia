@@ -2,15 +2,17 @@
 (() => {
 "use strict";
 
-const VERSION = "1.0.0";
+const VERSION = "1.1.0";
 const COLORS = ["#4ea1ff", "#ff7eb6", "#ffc53d", "#3ecf8e", "#b18cff", "#ff8a4c"];
 const POINTS = { 1: 100, 2: 200, 3: 300 };
 const DIFF_NAME = { 1: "easy", 2: "medium", 3: "hard" };
 const MODES = {
   h2h: { name: "Head to head", desc: "Take turns. Miss one and the next player can steal it for half points." },
   draft: { name: "Category draft", desc: "Before each turn, your opponent picks your category from three." },
+  strikes: { name: "3 strikes", desc: "Take turns, no steals. Every miss is a strike. Three strikes and you're out. Most right answers wins." },
   marathon: { name: "Mile marker marathon", desc: "No end. Play the whole drive, pause any time, pick it back up later." },
 };
+const endless = m => m === "marathon" || m === "strikes";
 
 /* ---------- storage ---------- */
 const store = {
@@ -66,7 +68,7 @@ let mountedView = null, mountedIdx = null;
 function mount(...nodes) {
   const y = window.scrollY;
   $app.replaceChildren(...nodes.flat(Infinity).filter(Boolean));
-  const idx = game ? game.idx : null;
+  const idx = view.startsWith("g-") ? (pg ? `${pg.turn}.${pg.round}.${pg.data && pg.data.step}` : null) : game ? game.idx : null;
   window.scrollTo(0, view === mountedView && idx === mountedIdx ? y : 0);
   mountedView = view; mountedIdx = idx;
 }
@@ -171,7 +173,7 @@ async function keepAwake(on) {
   } catch { /* not allowed right now */ }
 }
 document.addEventListener("visibilitychange", () => {
-  if (document.visibilityState === "visible" && view === "play") keepAwake(true);
+  if (document.visibilityState === "visible" && (view === "play" || view === "g-play")) keepAwake(true);
 });
 
 /* ---------- timer ---------- */
@@ -198,7 +200,7 @@ function defaultSetup() {
     mode: "h2h", perPlayer: 10, cats: INDEX.categories.map(c => c.id),
   };
 }
-function totalQuestions() { return game.mode === "marathon" ? Infinity : game.perPlayer * game.players.length; }
+function totalQuestions() { return endless(game.mode) ? Infinity : game.perPlayer * game.players.length; }
 function curPlayer() { return game.players[game.turn]; }
 function nextIdx(i) { return (i + 1) % game.players.length; }
 
@@ -206,7 +208,7 @@ async function startGame() {
   store.set("setup", setup);
   game = {
     mode: setup.mode, perPlayer: setup.perPlayer, cats: setup.cats.filter(c => CAT[c]),
-    players: setup.players.map(p => ({ name: p.name.trim() || "Player", color: p.color, score: 0, right: 0, asked: 0, cats: {} })),
+    players: setup.players.map(p => ({ name: p.name.trim() || "Player", color: p.color, score: 0, right: 0, asked: 0, cats: {}, strikes: 0, out: false })),
     idx: 0, turn: 0, current: null, started: Date.now(),
   };
   keepAwake(true);
@@ -216,7 +218,12 @@ async function nextQuestion(first) {
   stopSpeaking(); stopTimer();
   if (!first) game.idx++;
   if (game.idx >= totalQuestions()) return endGame();
-  game.turn = game.idx % game.players.length;
+  if (game.mode === "strikes") {
+    if (game.players.every(p => p.out)) return endGame();
+    let t = first ? 0 : nextIdx(game.turn);
+    while (game.players[t].out) t = nextIdx(t);
+    game.turn = t;
+  } else game.turn = game.idx % game.players.length;
   if (game.mode === "draft" && game.players.length > 1) {
     const opts = shuffle(game.cats.slice()).slice(0, Math.min(3, game.cats.length));
     game.current = { phase: "draft", draftOptions: opts };
@@ -256,6 +263,7 @@ function record(p, cat, ok) {
   store.set("stats", stats);
 }
 function award(p, pts) {
+  if (game.mode === "strikes") { p.score++; return; }
   p.score += pts;
   const sp = stats.players[p.name.toLowerCase()];
   if (sp) { sp.points = (sp.points || 0) + pts; store.set("stats", stats); }
@@ -279,7 +287,7 @@ function answer(option) {
 }
 function canSteal() {
   const c = game.current;
-  return settings.steals && game.players.length > 1 && !(settings.answerStyle === "choices" && c.options.length < 3);
+  return settings.steals && game.mode !== "strikes" && game.players.length > 1 && !(settings.answerStyle === "choices" && c.options.length < 3);
 }
 function missed() {
   const cur = game.current;
@@ -301,6 +309,15 @@ function timeUp() {
 function finish(result, who) {
   const cur = game.current;
   cur.phase = "done"; cur.result = result; cur.revealed = true;
+  if (game.mode === "strikes") {
+    const p = curPlayer();
+    if (result === "wrong") { p.strikes++; cur.strike = p.strikes; if (p.strikes >= 3) p.out = true; }
+    saveGame(); render();
+    if (result === "right") speak(`Correct! That's ${p.score} for ${p.name}.`);
+    else if (p.out) speak(`Three strikes. ${p.name} is out with ${p.score}. The answer was ${cur.a}.`);
+    else speak(`Strike ${p.strikes === 1 ? "one" : "two"}. The answer is ${cur.a}.`);
+    return;
+  }
   saveGame(); render();
   if (result === "right") speak(`Correct! ${POINTS[cur.d]} points for ${who.name}.`);
   else if (result === "stolen") speak(`Stolen! ${who.name} gets ${POINTS[cur.d] / 2}.`);
@@ -316,7 +333,8 @@ function endGame() {
     const sp = stats.players[p.name.toLowerCase()];
     if (!sp) continue;
     sp.games++;
-    if (winners.length === 1 && winners[0] === p) sp.wins++;
+    if (winners.length === 1 && winners[0] === p && game.players.length > 1) sp.wins++;
+    if (game.mode === "strikes") sp.bestRun = Math.max(sp.bestRun || 0, p.score);
   }
   store.set("stats", stats);
   game.over = { winners: winners.map(w => w.name), ranked: ranked.map(p => p.name) };
@@ -324,31 +342,39 @@ function endGame() {
   game = null; saveGame();
   lastGame = finished;
   go("end");
-  if (winners.length === 1) speak(`${winners[0].name} wins with ${fmt(top)} points!`);
+  if (finished.mode === "strikes" && finished.players.length === 1) speak(`Run over. ${fmt(top)} right.`);
+  else if (winners.length === 1) speak(`${winners[0].name} wins with ${fmt(top)} ${finished.mode === "strikes" ? "right" : "points"}!`);
   else speak("It's a tie!");
 }
 let lastGame = null;
 
 /* ---------- views ---------- */
+function tile(icon, name, sub, onclick) {
+  return h("button", { class: "tile", onclick }, h("div", { class: "ti" }, icon), h("div", { class: "tn" }, name), h("div", { class: "td" }, sub));
+}
 function vHome() {
-  const playable = INDEX.total;
+  const newTrivia = mode => { if (!setup) setup = defaultSetup(); setup.mode = mode; go("setup"); };
   return [
-    h("div", { class: "row" }, h("h1", { class: "grow" }, "Road trip trivia"),
+    h("div", { class: "row" }, h("h1", { class: "grow" }, "Road trip games"),
       h("button", { class: "small icon ghost", "aria-label": "Settings", onclick: () => go("settings") }, "⚙️")),
-    h("div", { class: "hero stack" },
-      h("div", { class: "big" }, fmt(playable)),
-      h("div", { class: "muted" }, `questions in ${INDEX.categories.length} categories · ${fmt(totalSeen())} played so far`),
-      h("div", { class: "muted small", id: "offline-status" }, "Checking offline status…")),
+    h("div", { class: "muted small", id: "offline-status" }, "Checking offline status…"),
     flash ? h("div", { class: "banner" }, flash) : null,
     game ? h("button", { class: "primary", onclick: () => { keepAwake(true); go("play"); if (game.current?.phase === "ask") startTimer(); } },
-      `Continue game · ${game.players.map(p => p.name + " " + fmt(p.score)).join(" – ")}`) : null,
-    h("button", { class: game ? "" : "primary", onclick: () => { if (!setup) setup = defaultSetup(); go("setup"); } }, "New game"),
+      `▶ Continue trivia · ${game.players.map(p => p.name + " " + fmt(p.score)).join(" – ")}`) : null,
+    pg && pg.data ? h("button", { class: "primary", onclick: () => { keepAwake(true); go("g-play"); } },
+      `▶ Continue ${GAMES[pg.id].name} · ${pg.id === "spectrum" ? "team " + pg.team : pg.players.map(p => p.name + " " + (pg.id === "ladder" || pg.id === "banker" ? money(p.score) : p.score)).join(" – ")}`) : null,
+    h("h3", null, `Trivia · ${fmt(INDEX.total)} questions · ${fmt(totalSeen())} played`),
+    h("div", { class: "tiles" },
+      tile("🧠", "Trivia", "Head to head, draft or marathon", () => newTrivia(setup && setup.mode !== "strikes" ? setup.mode : "h2h")),
+      tile("⚾", "3 Strikes", "How long can you last?", () => newTrivia("strikes")),
+      tile(GAMES.ladder.icon, GAMES.ladder.name, GAMES.ladder.short, () => openParty("ladder"))),
+    h("h3", null, "Party games"),
+    h("div", { class: "tiles" }, ["closest", "spectrum", "twenty", "banker"].map(id => tile(GAMES[id].icon, GAMES[id].name, GAMES[id].short, () => openParty(id)))),
     h("div", { class: "row" },
       h("button", { class: "grow", onclick: () => go("stats") }, "📊 Stats"),
       h("button", { class: "grow", onclick: () => go("settings") }, "⚙️ Settings")),
-    h("div", { class: "spacer" }),
     h("p", { class: "muted small center" },
-      `Reading: ${settings.reading === "aloud" ? "phone reads aloud" : "players read"} · Answers: ${settings.answerStyle === "choices" ? "multiple choice" : "open answer"}`),
+      `Reading: ${settings.reading === "aloud" ? "phone reads aloud" : "players read"} · Trivia answers: ${settings.answerStyle === "choices" ? "multiple choice" : "open answer"}`),
   ];
 }
 
@@ -378,7 +404,7 @@ function vSetup() {
     h("div", { class: "stack" }, Object.entries(MODES).map(([id, m]) =>
       h("button", { "aria-pressed": String(s.mode === id), style: "text-align:left", onclick: () => { s.mode = id; render(); } },
         h("div", null, m.name), h("div", { class: "small", style: "font-weight:400; opacity:.8; margin-top:2px" }, m.desc)))),
-    s.mode !== "marathon" ? [h("h3", null, "Questions per player"),
+    !endless(s.mode) ? [h("h3", null, "Questions per player"),
       seg([[5, "5"], [10, "10"], [15, "15"], [20, "20"], [30, "30"]], s.perPlayer, v => { s.perPlayer = v; render(); })] : null,
     h("div", { class: "row" }, h("h3", { class: "grow" }, `Categories · ${on.size} of ${INDEX.categories.length}`),
       h("button", { class: "small ghost", onclick: () => { s.cats = INDEX.categories.map(c => c.id); render(); } }, "All"),
@@ -405,9 +431,11 @@ function vSetup() {
 
 function vScores() {
   return h("div", { class: "scores" }, game.players.map((p, i) =>
-    h("div", { class: "score" + (i === game.turn ? " turn" : ""), style: `--pc:${p.color}` },
+    h("div", { class: "score" + (i === game.turn ? " turn" : "") + (p.out ? " out" : ""), style: `--pc:${p.color}` },
       h("div", { class: "name" }, h("span", { class: "dot", style: `background:${p.color}` }), p.name),
-      h("div", { class: "pts" }, fmt(p.score)))));
+      h("div", { class: "pts" }, fmt(p.score), game.mode === "strikes" ? h("span", { class: "unit" }, " right") : null),
+      game.mode === "strikes" ? h("div", { class: "strikes" }, [0, 1, 2].map(i => h("span", { class: i < p.strikes ? "on" : "" }, "✗")),
+        p.out ? h("span", { class: "outtag" }, "OUT") : null) : null)));
 }
 
 function vPlay() {
@@ -416,8 +444,8 @@ function vPlay() {
   const total = totalQuestions();
   const menu = h("button", { class: "small ghost", onclick: () => { stopSpeaking(); stopTimer(); keepAwake(false); go("home"); } }, "‹ Pause");
   const endBtn = h("button", { class: "small ghost", onclick: () => { if (confirm("End this game now?")) endGame(); } }, "End");
-  const header = topbar(game.mode === "marathon" ? `Question ${game.idx + 1}` : `Question ${game.idx + 1} of ${total}`, menu, endBtn);
-  const prog = game.mode === "marathon" ? null :
+  const header = topbar(endless(game.mode) ? `Question ${game.idx + 1}` : `Question ${game.idx + 1} of ${total}`, menu, endBtn);
+  const prog = endless(game.mode) ? null :
     h("div", { class: "progress" }, h("div", { style: `width:${Math.round(game.idx / total * 100)}%` }));
 
   if (cur.phase === "draft") {
@@ -435,7 +463,7 @@ function vPlay() {
     h("span", { class: "turnpill", style: `background:${cur.phase === "steal" ? game.players[cur.stealer].color : p.color}` },
       cur.phase === "steal" ? `${game.players[cur.stealer].name} steals` : `${p.name}'s turn`),
     h("span", { class: "pill" }, CAT[cur.cat].icon + " " + CAT[cur.cat].name),
-    h("span", { class: "pill" }, `${DIFF_NAME[cur.d]} · ${POINTS[cur.d]}`),
+    h("span", { class: "pill" }, game.mode === "strikes" ? DIFF_NAME[cur.d] : `${DIFF_NAME[cur.d]} · ${POINTS[cur.d]}`),
     h("span", { class: "spacer" }),
     settings.timer && cur.phase === "ask" ? h("span", { class: "timer", id: "timer" }, settings.timer + "s") : null);
 
@@ -466,7 +494,9 @@ function vPlay() {
       h("div", { class: "feedback bad" }, (cur.timedOut ? "Time's up. " : "Not quite. ") + `${s.name}, steal for ${POINTS[cur.d] / 2}?`),
       settings.answerStyle === "choices" ? h("button", { class: "small ghost", onclick: () => finish("wrong") }, "No steal, show answer") : null);
   } else if (cur.phase === "done") {
-    const msg = cur.result === "right" ? `Correct! +${POINTS[cur.d]} for ${p.name}`
+    const msg = game.mode === "strikes"
+      ? cur.result === "right" ? `Correct! ${p.score} for ${p.name}` : `${p.out ? `Three strikes, ${p.name} is out with ${p.score}` : `Strike ${cur.strike}`} · Answer: ${cur.a}`
+      : cur.result === "right" ? `Correct! +${POINTS[cur.d]} for ${p.name}`
       : cur.result === "stolen" ? `Stolen! +${POINTS[cur.d] / 2} for ${game.players[cur.stealer].name}`
       : `Answer: ${cur.a}`;
     feedback = h("div", { class: "feedback " + (cur.result === "wrong" ? "bad" : "good") }, msg);
@@ -476,7 +506,7 @@ function vPlay() {
     hideQuestion(cur.id); e.target.textContent = "Hidden. You won't see it again."; e.target.disabled = true;
   } }, "🚩 Wrong or outdated? Hide this question") : null;
   const next = cur.phase === "done" ? h("div", { class: "footer-actions" },
-    h("button", { class: "primary", onclick: () => nextQuestion() }, game.idx + 1 >= total ? "See results" : "Next question")) : null;
+    h("button", { class: "primary", onclick: () => nextQuestion() }, game.idx + 1 >= total || (game.mode === "strikes" && game.players.every(x => x.out)) ? "See results" : "Next question")) : null;
 
   return [header, prog, vScores(), flash ? h("div", { class: "banner" }, flash) : null, meta, qText, tools, body, feedback, hideBtn, next];
 }
@@ -493,9 +523,9 @@ function vOpenAnswer(cur, p) {
   return h("div", { class: "stack" },
     h("div", { class: "answerbox" }, cur.a),
     h("p", { class: "center muted" }, cur.timedOut ? "Time's up. Who had it?" : "Who got it?"),
-    cur.timedOut || cur.phase === "steal" ? null : h("button", { class: "primary", onclick: () => judge("right") }, `✓ ${p.name} got it · +${POINTS[cur.d]}`),
+    cur.timedOut || cur.phase === "steal" ? null : h("button", { class: "primary", onclick: () => judge("right") }, game.mode === "strikes" ? `✓ ${p.name} got it` : `✓ ${p.name} got it · +${POINTS[cur.d]}`),
     steal ? h("button", { onclick: () => judge("stolen") }, `⚡ ${steal.name} stole it · +${POINTS[cur.d] / 2}`) : null,
-    h("button", { class: "ghost", onclick: () => judge("wrong") }, "✗ Nobody"));
+    h("button", { class: "ghost", onclick: () => judge("wrong") }, game.mode === "strikes" ? "✗ Missed it · strike" : "✗ Nobody"));
 }
 function reveal() {
   const cur = game.current;
@@ -523,12 +553,14 @@ function vEnd() {
     const e = Object.entries(p.cats).filter(([, v]) => v[1] >= 2).sort((a, b) => b[1][0] / b[1][1] - a[1][0] / a[1][1] || b[1][1] - a[1][1])[0];
     return e ? `${CAT[e[0]].icon} ${CAT[e[0]].name} ${e[1][0]}/${e[1][1]}` : "—";
   };
+  const solo = g.players.length === 1, unit = g.mode === "strikes" ? " right" : "";
   return [
-    h("div", { class: "confetti" }, w.length === 1 ? "🏆" : "🤝"),
-    h("div", { class: "winner" }, w.length === 1 ? `${w[0]} wins!` : "It's a tie!"),
+    h("div", { class: "confetti" }, solo ? "🏁" : w.length === 1 ? "🏆" : "🤝"),
+    h("div", { class: "winner" }, solo ? `${fmt(g.players[0].score)}${unit || " points"}` : w.length === 1 ? `${w[0]} wins!` : "It's a tie!"),
+    g.mode === "strikes" ? h("p", { class: "muted center" }, "3 strikes · best runs: " + g.players.map(p => `${p.name} ${fmt((stats.players[p.name.toLowerCase()] || {}).bestRun || p.score)}`).join(" · ")) : null,
     h("div", { class: "card list" }, ranked.map(p => h("div", null,
       h("span", null, h("span", { class: "dot", style: `background:${p.color}; margin-right:8px` }), p.name),
-      h("strong", null, fmt(p.score))))),
+      h("strong", null, fmt(p.score) + unit)))),
     h("h3", null, "This game"),
     h("div", { class: "card list" }, ranked.map(p => h("div", null,
       h("span", null, p.name), h("span", { class: "muted" }, `${p.right}/${p.asked} right` + (p.steals ? ` · ${p.steals} steal${p.steals > 1 ? "s" : ""}` : "") + ` · best: ${best(p)}`)))),
@@ -544,13 +576,16 @@ function vStats() {
   return [
     topbar("Stats", backBtn()),
     h("h3", null, `Lifetime · ${fmt(stats.games)} games`),
+    h("h3", null, "🧠 Trivia"),
     players.length ? h("div", { class: "card list" }, players.map(p => {
       const best = Object.entries(p.cats).filter(([c, v]) => v[1] >= 5 && CAT[c]).sort((a, b) => b[1][0] / b[1][1] - a[1][0] / a[1][1])[0];
       return h("div", { style: "flex-direction:column; align-items:stretch; gap:2px" },
         h("div", { class: "row" }, h("strong", { class: "grow" }, p.name), h("span", null, `${p.wins} wins`)),
         h("div", { class: "muted small" }, `${fmt(p.points || 0)} points · ${p.asked ? Math.round(p.right / p.asked * 100) : 0}% right (${fmt(p.right)}/${fmt(p.asked)})` +
-          (best ? ` · best: ${CAT[best[0]].name} ${Math.round(best[1][0] / best[1][1] * 100)}%` : "")));
+          (best ? ` · best: ${CAT[best[0]].name} ${Math.round(best[1][0] / best[1][1] * 100)}%` : "") +
+          (p.bestRun ? ` · 3-strike best: ${p.bestRun}` : "")));
     })) : h("p", { class: "muted" }, "Play a game and your rivalry shows up here."),
+    vPartyStats(),
     h("h3", null, `Questions played · ${fmt(totalSeen())} of ${fmt(INDEX.total)}`),
     h("p", { class: "muted small" }, "New games pull unplayed questions first. A category starts over on its own once you've seen all of it."),
     h("div", { class: "card list" }, cats.map(c => h("div", null,
@@ -608,14 +643,14 @@ function vSettings() {
       h("div", { class: "setting" },
         h("div", { class: "label" }, "Question history"),
         h("div", { class: "muted small" }, `${fmt(totalSeen())} questions played. Reset to make every question fair game again.`),
-        h("button", { onclick: () => { if (confirm("Forget every question you've played?")) { for (const k in seen) delete seen[k]; saveSeen(); flash = "Question history cleared."; go("home"); } } }, "Reset question history")),
+        h("button", { onclick: () => { if (confirm("Forget every question you've played?")) { for (const k in seen) delete seen[k]; saveSeen(); store.del("gseen"); flash = "Question history cleared."; go("home"); } } }, "Reset question history")),
       hidden.size ? h("div", { class: "setting" },
         h("div", { class: "label" }, "Hidden questions"),
         h("div", { class: "muted small" }, `${fmt(hidden.size)} questions you flagged are hidden.`),
         h("button", { onclick: () => { hidden.clear(); store.set("hidden", []); render(); } }, "Show them again")) : null,
       h("div", { class: "setting" },
         h("div", { class: "label" }, "Stats"),
-        h("button", { onclick: () => { if (confirm("Erase all wins and stats?")) { stats = { games: 0, players: {} }; store.set("stats", stats); flash = "Stats cleared."; go("home"); } } }, "Reset stats")),
+        h("button", { onclick: () => { if (confirm("Erase all wins and stats?")) { stats = { games: 0, players: {} }; store.set("stats", stats); pstats = {}; store.set("pstats", pstats); flash = "Stats cleared."; go("home"); } } }, "Reset stats")),
       h("div", { class: "setting" },
         h("div", { class: "label" }, "Offline"),
         h("div", { class: "muted small", id: "offline-status" }, "Checking…"))),
@@ -624,8 +659,521 @@ function vSettings() {
   ];
 }
 
+/* ================= party games ================= */
+const GAMES = {
+  closest: { name: "Closest Wins", icon: "🎯", short: "Guess the number", min: 2, rounds: [5, 10, 15, 20], def: 10, roundLabel: "Rounds",
+    how: ["The phone asks a question with a number for an answer.", "Everyone says a guess out loud, then types it in (or skip typing and pick the winner yourselves).", "Closest guess gets 1 point. Within 5% of the real answer is a bullseye: 2 points."] },
+  spectrum: { name: "Spectrum", icon: "🌈", short: "Find the hidden spot", min: 2, rounds: [5, 8, 10, 15], def: 8, roundLabel: "Rounds",
+    how: ["You play as a team and try to beat your best score.", "The clue giver secretly sees a target on a scale like Underrated ↔ Overrated and says one thing that sits there (say, \"pineapple pizza\").", "The guesser slides the needle to where they think it is. Dead on is 4 points, close is 3 or 2.", "Clue giver swaps every round. The passenger works the slider when the driver guesses."] },
+  twenty: { name: "20 Questions", icon: "❓", short: "Yes or no, 20 tries", min: 2, rounds: [2, 4, 6, 10], def: 4, roundLabel: "Rounds",
+    how: ["One player holds the phone and sees a secret: an animal, person, character, place, thing, food or movie.", "Everyone else asks yes-or-no questions. Tap +1 for each one.", "Get it in N questions and you earn 21 − N points. Stump them all 20 and the holder gets 10.", "Hints are there if you're stuck. Each one costs a question."] },
+  ladder: { name: "Money Ladder", icon: "💰", short: "Climb to $1,000,000", min: 1,
+    how: ["15 multiple-choice questions, getting harder, from $100 up to $1,000,000.", "Clear $1,000 and $32,000 and that money is safe. Miss a question and you fall back to your last safe level.", "Walk away any time and keep what you've won.", "One time each: 50:50 removes two wrong answers, Ask the car lets you ask everyone, Swap trades the question for a new one.", "Each player gets a climb. Most money wins."] },
+  banker: { name: "The Banker", icon: "💼", short: "Beat the banker's offer", min: 1,
+    how: ["26 cases hide amounts from 1¢ to $1,000,000. Pick one to keep.", "Open the other cases a few at a time. After each round the banker offers to buy your case.", "Take the offer, or keep going and hope your case is big. At the end you can keep your case or swap it.", "Each player plays a game. Biggest take-home wins."] },
+};
+const LADDER = [100, 200, 300, 500, 1000, 2000, 4000, 8000, 16000, 32000, 64000, 125000, 250000, 500000, 1000000];
+const CASE_VALUES = [0.01, 1, 5, 10, 25, 50, 75, 100, 200, 300, 400, 500, 750, 1000, 5000, 10000, 25000, 50000, 75000, 100000, 200000, 300000, 400000, 500000, 750000, 1000000];
+const OPEN_PER = [6, 5, 4, 3, 2, 1, 1, 1, 1];
+const BANK_FACTOR = [0.18, 0.28, 0.38, 0.48, 0.6, 0.72, 0.82, 0.9, 0.97];
+const TWENTY_ARTICLE = { "Animal": "an animal", "Famous person": "a famous person", "Fictional character": "a fictional character", "Place": "a place", "Thing": "a thing", "Food": "a food", "Movie": "a movie" };
+
+let pg = store.get("pg", null);          // the party game in progress
+let gsetup = null, lastParty = null;
+let pstats = store.get("pstats", {});
+function savePg() { if (pg) store.set("pg", pg); else store.del("pg"); }
+function money(n) { return n === 0 ? "$0" : n < 1 ? "1¢" : "$" + Math.round(n).toLocaleString(); }
+function numFmt(n, unit) { return unit === "year" ? String(n) : Number(n).toLocaleString(undefined, { maximumFractionDigits: 2 }); }
+function withUnit(n, unit) { return unit && unit !== "year" ? `${numFmt(n, unit)} ${unit}` : numFmt(n, unit); }
+function others(i) { return pg.players.filter((_, j) => j !== i); }
+function names(list) { return list.map(p => p.name).join(" & "); }
+
+const GDATA = {};
+async function loadDeck(id) {
+  if (!GDATA[id]) GDATA[id] = await (await fetch("data/games/" + id + ".json")).json();
+  return GDATA[id];
+}
+const deckKey = { closest: x => x.q, spectrum: x => x.join("|"), twenty: x => x.w };
+async function drawDeck(id) {
+  const deck = await loadDeck(id);
+  const all = store.get("gseen", {});
+  const s = new Set(all[id] || []);
+  let fresh = deck.filter(x => !s.has(deckKey[id](x)));
+  if (!fresh.length) { s.clear(); fresh = deck; flash = `You've played every ${GAMES[id].name} card. Shuffling the deck.`; }
+  const x = pick(fresh);
+  s.add(deckKey[id](x)); all[id] = [...s]; store.set("gseen", all);
+  return x;
+}
+// A four-choice trivia question for the Money Ladder, by difficulty, with the same no-repeat memory as trivia.
+async function drawChoiceQ(d) {
+  for (let tries = 0; tries < 8; tries++) {
+    const cat = pick(INDEX.categories).id;
+    const pool = (await loadCat(cat)).filter(q => !hidden.has(q[0]) && q[3].length === 3);
+    const byD = pool.filter(q => q[4] === d);
+    const use = byD.length >= 15 ? byD : pool;
+    const s = seen[cat] || (seen[cat] = new Set());
+    const fresh = use.filter(q => !s.has(q[0]));
+    if (!fresh.length) continue;
+    const q = pick(fresh);
+    s.add(q[0]); saveSeen();
+    return { id: q[0], cat, q: q[1], a: q[2], options: shuffle([q[2], ...q[3]]), d: q[4] };
+  }
+  for (const k in seen) seen[k].clear();
+  return drawChoiceQ(d);
+}
+
+/* ---------- flow ---------- */
+function openParty(id) { gsetup = { id, rounds: GAMES[id].def }; if (!setup) setup = defaultSetup(); go("g-setup"); }
+async function startParty(id, rounds) {
+  store.set("setup", setup);
+  const players = setup.players.map(p => ({ name: p.name.trim(), color: p.color, score: 0 }));
+  pg = { id, players, round: 0, rounds: GAMES[id].rounds ? rounds : players.length, team: 0, data: null };
+  keepAwake(true);
+  await ROUND[id]();
+}
+function nextRound() {
+  stopSpeaking();
+  pg.round++;
+  if (pg.round >= pg.rounds) return endParty();
+  ROUND[pg.id]();
+}
+function partyTurn() { return pg.players[pg.round % pg.players.length]; }
+const ROUND = {
+  async closest() {
+    const x = await drawDeck("closest");
+    pg.data = { x, guesses: pg.players.map(() => ""), phase: "ask", won: [], bull: false };
+    savePg(); go("g-play"); speak(x.q);
+  },
+  async spectrum() {
+    const pair = await drawDeck("spectrum");
+    pg.data = { pair, target: 4 + Math.floor(Math.random() * 93), guess: 50, phase: "pass" };
+    savePg(); go("g-play");
+    speak(`${partyTurn().name}, you give the clue this round. Everyone else, don't look at the phone.`);
+  },
+  async twenty() {
+    pg.data = { phase: "pass", item: null, asked: 0, hints: 0 };
+    savePg(); go("g-play");
+    speak(`Pass the phone to ${partyTurn().name}. Only ${partyTurn().name} looks.`);
+  },
+  async ladder() {
+    pg.data = { step: 0, life: { fifty: true, ask: true, swap: true }, won: 0 };
+    await ladderQuestion();
+  },
+  async banker() {
+    pg.data = { cases: shuffle(CASE_VALUES.slice()), mine: null, opened: [], r: 0, left: OPEN_PER[0], phase: "pick", offers: [], deal: null, last: null };
+    savePg(); go("g-play");
+    speak(`${partyTurn().name}, pick your case. One of these 26 holds a million dollars.`);
+  },
+};
+function endParty() {
+  stopSpeaking(); keepAwake(false);
+  const g = pg;
+  const rec = pstats[g.id] || (pstats[g.id] = {});
+  if (g.id === "spectrum") {
+    g.played = g.round + (g.data && g.data.phase === "reveal" ? 1 : 0);
+    const k = names(g.players).toLowerCase();
+    const r = rec[k] || (rec[k] = { name: names(g.players), games: 0, wins: 0, best: 0 });
+    g.prevBest = r.best;
+    r.games++; r.best = Math.max(r.best, g.team);
+    speak(`Final score ${g.team}.` + (g.team > g.prevBest && g.prevBest ? " New best!" : ""));
+  } else {
+    const top = Math.max(...g.players.map(p => p.score));
+    const winners = g.players.filter(p => p.score === top);
+    g.winners = winners.map(p => p.name);
+    for (const p of g.players) {
+      const k = p.name.toLowerCase();
+      const r = rec[k] || (rec[k] = { name: p.name, games: 0, wins: 0, best: 0 });
+      r.name = p.name; r.games++; r.best = Math.max(r.best, p.score);
+      if (winners.length === 1 && winners[0] === p && g.players.length > 1) r.wins++;
+    }
+    const isMoney = g.id === "ladder" || g.id === "banker";
+    if (g.players.length === 1) speak(`You finish with ${isMoney ? money(top) : top + " points"}.`);
+    else speak(winners.length === 1 ? `${winners[0].name} wins with ${isMoney ? money(top) : top + " points"}!` : "It's a tie!");
+  }
+  store.set("pstats", pstats);
+  lastParty = g; pg = null; savePg();
+  go("g-end");
+}
+
+/* ---------- closest wins ---------- */
+function closestAward(won) {
+  const d = pg.data;
+  d.won = won;
+  const a = d.x.a;
+  d.bull = won.length > 0 && d.parsed && won.every(i => d.parsed[i] != null && (a === 0 ? d.parsed[i] === 0 : Math.abs(d.parsed[i] - a) <= Math.abs(a) * 0.05));
+  for (const i of won) pg.players[i].score += d.bull ? 2 : 1;
+  d.phase = "reveal"; savePg(); render();
+  const who = won.length === 0 ? "No points this time." : won.length === pg.players.length && won.length > 1 ? "It's a tie, everyone scores." : `${names(won.map(i => pg.players[i]))} ${won.length > 1 ? "take" : "takes"} it.`;
+  speak(`The answer is ${withUnit(a, d.x.unit)}. ${who}${d.bull ? " Bullseye!" : ""}`);
+}
+function closestReveal() {
+  const d = pg.data;
+  d.parsed = d.guesses.map(v => { const s = String(v).replace(/[^0-9.\-]/g, ""); const n = parseFloat(s); return s && isFinite(n) ? n : null; });
+  if (d.parsed.every(v => v != null)) {
+    const diffs = d.parsed.map(v => Math.abs(v - d.x.a));
+    const m = Math.min(...diffs);
+    return closestAward(diffs.map((x, i) => x === m ? i : -1).filter(i => i >= 0));
+  }
+  d.phase = "judge"; savePg(); render();
+  speak(`The answer is ${withUnit(d.x.a, d.x.unit)}. Who was closer?`);
+}
+function vClosest() {
+  const d = pg.data, x = d.x;
+  const out = [h("div", { class: "question" }, x.q),
+    h("div", { class: "row" }, h("button", { class: "small", onclick: () => speak(x.q, true) }, "🔊 Read it"))];
+  if (d.phase === "ask") {
+    out.push(h("p", { class: "muted small" }, "Say your guesses out loud, then type them in. Or leave them blank and pick the winner after the reveal."),
+      h("div", { class: "stack" }, pg.players.map((p, i) => h("div", { class: "player-row" },
+        h("span", { class: "dot", style: `background:${p.color}` }), h("div", { style: "min-width:84px" }, p.name),
+        h("input", { type: "text", inputmode: "decimal", placeholder: x.unit === "year" ? "Year" : "Guess" + (x.unit ? ` (${x.unit})` : ""),
+          value: d.guesses[i], "aria-label": `${p.name}'s guess`, oninput: e => { d.guesses[i] = e.target.value; savePg(); } })))),
+      h("div", { class: "footer-actions" }, h("button", { class: "primary", onclick: closestReveal }, "Reveal answer")));
+  } else {
+    out.push(h("div", { class: "answerbox" }, withUnit(x.a, x.unit)), x.note ? h("p", { class: "muted center" }, x.note) : null);
+    if (d.phase === "judge") {
+      out.push(h("p", { class: "center" }, "Who was closer?"),
+        pg.players.map((p, i) => h("button", { onclick: () => closestAward([i]) }, `🎯 ${p.name}`)),
+        h("button", { class: "ghost", onclick: () => closestAward(pg.players.map((_, i) => i)) }, "🤝 Tie"));
+    } else {
+      out.push(d.parsed && d.parsed.some(v => v != null) ? h("div", { class: "card list" }, pg.players.map((p, i) => h("div", null,
+        h("span", null, h("span", { class: "dot", style: `background:${p.color}; margin-right:8px` }), p.name),
+        h("span", { class: "muted" }, d.parsed && d.parsed[i] != null
+          ? `${numFmt(d.parsed[i], x.unit)} · ${d.parsed[i] === x.a ? "exact!" : "off by " + numFmt(Math.round(Math.abs(d.parsed[i] - x.a) * 100) / 100, x.unit === "year" ? "" : x.unit)}` : "—")))) : null,
+        h("div", { class: "feedback good" }, d.won.length ? `${names(d.won.map(i => pg.players[i]))} +${d.bull ? 2 : 1}${d.bull ? " · bullseye!" : ""}` : "No points"),
+        nextBtn());
+    }
+  }
+  return out;
+}
+
+/* ---------- spectrum ---------- */
+function scaleEl(pair, target, guess) {
+  const band = (w, cls) => {
+    const l = Math.max(0, target - w), r = Math.min(100, target + w);
+    return h("div", { class: "band " + cls, style: `left:${l}%; width:${r - l}%` });
+  };
+  return h("div", { class: "scalewrap" },
+    h("div", { class: "ends" }, h("span", null, pair[0]), h("span", null, pair[1])),
+    h("div", { class: "scale" },
+      target != null ? [band(14, "b2"), band(8, "b3"), band(3, "b4")] : null,
+      guess != null ? h("div", { class: "needle", id: "needle", style: `left:${guess}%` }) : null));
+}
+function spectrumPoints(d) { const x = Math.abs(d.guess - d.target); return x <= 3 ? 4 : x <= 8 ? 3 : x <= 14 ? 2 : 0; }
+function vSpectrum() {
+  const d = pg.data, giver = partyTurn(), guessers = others(pg.players.indexOf(giver));
+  if (d.phase === "pass") return [
+    h("h2", null, `${giver.name} gives the clue`), h("p", { class: "muted" }, `${names(guessers)}, look away.`),
+    scaleEl(d.pair, null, null),
+    h("div", { class: "footer-actions" }, h("button", { class: "primary", onclick: () => { d.phase = "peek"; savePg(); render(); } }, `I'm ${giver.name}. Show me the target`))];
+  if (d.phase === "peek") return [
+    h("h2", null, "Your target"), h("p", { class: "muted" }, "Think of one thing that sits right in the bright middle, and say it out loud."),
+    scaleEl(d.pair, d.target, null),
+    h("div", { class: "footer-actions" }, h("button", { class: "primary", onclick: () => { d.phase = "guess"; savePg(); render(); speak(`${names(guessers)}, where does it go between ${d.pair[0]} and ${d.pair[1]}?`); } }, "Hide it. I said my clue"))];
+  if (d.phase === "guess") return [
+    h("h2", null, `${names(guessers)}, place the needle`), h("p", { class: "muted" }, "Talk it out, then lock it in."),
+    scaleEl(d.pair, null, d.guess),
+    h("input", { type: "range", min: "0", max: "100", step: "1", value: String(d.guess), class: "bigrange", "aria-label": "Your guess",
+      oninput: e => { d.guess = Number(e.target.value); const n = document.getElementById("needle"); if (n) n.style.left = d.guess + "%"; },
+      onchange: () => savePg() }),
+    h("div", { class: "footer-actions" }, h("button", { class: "primary", onclick: () => {
+      d.pts = spectrumPoints(d); pg.team += d.pts; d.phase = "reveal"; savePg(); render();
+      speak(d.pts === 4 ? "Bullseye! Four points." : d.pts ? `${d.pts} points.` : "Missed it. No points.");
+    } }, "Lock it in"))];
+  return [
+    h("h2", null, d.pts === 4 ? "Bullseye! 🎯" : d.pts ? `${d.pts} points` : "No points"),
+    scaleEl(d.pair, d.target, d.guess),
+    h("p", { class: "muted center" }, `Team score: ${pg.team} of ${(pg.round + 1) * 4} possible`),
+    nextBtn()];
+}
+
+/* ---------- 20 questions ---------- */
+function vTwenty() {
+  const d = pg.data, holder = partyTurn(), hi = pg.players.indexOf(holder), guessers = others(hi);
+  if (d.phase === "pass") return [
+    h("h2", null, `${holder.name} holds the secret`), h("p", { class: "muted" }, `Hand the phone to ${holder.name}. ${names(guessers)}, no peeking.`),
+    h("div", { class: "spacer" }),
+    h("div", { class: "footer-actions" },
+      h("button", { class: "primary", onclick: async () => { d.item = await drawDeck("twenty"); d.phase = "secret"; savePg(); render(); } }, "Show me a secret"),
+      h("button", { onclick: () => { d.item = null; d.phase = "asking"; savePg(); render(); speak(`${holder.name} is thinking of something. Start asking.`); } }, "I'll think of my own"))];
+  if (d.phase === "secret") return [
+    h("p", { class: "muted center" }, "Only you see this"),
+    h("div", { class: "secret" }, h("div", { class: "muted" }, d.item.c), h("div", { class: "word" }, d.item.w)),
+    h("p", { class: "muted small" }, "Answer only yes or no. Hints for later, if they get stuck:"),
+    h("ol", { class: "hints" }, d.item.h.map(t => h("li", null, t))),
+    h("div", { class: "footer-actions" }, h("button", { class: "primary", onclick: () => {
+      d.phase = "asking"; savePg(); render();
+      speak(`${names(guessers)}, ${holder.name} is thinking of ${TWENTY_ARTICLE[d.item.c] || "something"}. Start asking.`);
+    } }, "Got it. Start asking"))];
+  if (d.phase === "asking") {
+    const left = 20 - d.asked;
+    return [
+      h("div", { class: "row" }, h("span", { class: "pill" }, d.item ? "It's " + (TWENTY_ARTICLE[d.item.c] || d.item.c) : `${holder.name}'s own pick`), h("span", { class: "spacer" }),
+        d.item ? h("button", { class: "small ghost", onclick: () => { d.peek = !d.peek; render(); } }, d.peek ? d.item.w : "Peek 👀") : null),
+      h("div", { class: "counter" }, h("div", { class: "n" }, String(d.asked)), h("div", { class: "muted" }, `of 20 questions · ${left} left`)),
+      h("div", { class: "dots20" }, Array.from({ length: 20 }, (_, i) => h("span", { class: i < d.asked ? "on" : "" }))),
+      d.hints ? h("div", { class: "banner" }, d.item.h.slice(0, d.hints).map((t, i) => h("div", null, `Hint ${i + 1}: ${t}`))) : null,
+      left <= 0 ? h("div", { class: "feedback bad" }, "That's 20. Final guess!") : null,
+      h("div", { class: "row" },
+        h("button", { class: "primary grow", disabled: left <= 0, onclick: () => { d.asked++; savePg(); render(); if (20 - d.asked === 5) speak("Five questions left."); } }, "+1 question"),
+        h("button", { class: "icon", "aria-label": "Undo", disabled: d.asked === 0, onclick: () => { d.asked--; savePg(); render(); } }, "↺")),
+      d.item && d.hints < 3 && left > 0 ? h("button", { class: "small", onclick: () => { d.hints++; d.asked++; savePg(); render(); speak("Hint. " + d.item.h[d.hints - 1]); } }, "💡 Give a hint (costs a question)") : null,
+      h("div", { class: "footer-actions" },
+        guessers.map(g => h("button", { onclick: () => twentyDone(pg.players.indexOf(g)) }, `🎉 ${g.name} got it`)),
+        h("button", { class: "ghost", onclick: () => twentyDone(-1) }, "😵 Stumped. Reveal it"))];
+  }
+  const pts = d.winner >= 0 ? Math.max(1, 21 - Math.max(1, d.asked)) : 10;
+  return [
+    h("div", { class: "secret" }, h("div", { class: "muted" }, d.item ? d.item.c : "Secret"), h("div", { class: "word" }, d.item ? d.item.w : "🤐")),
+    h("div", { class: "feedback good" }, d.winner >= 0 ? `${pg.players[d.winner].name} got it in ${Math.max(1, d.asked)} · +${pts}` : `${holder.name} stumped everyone · +10`),
+    nextBtn()];
+}
+function twentyDone(winner) {
+  const d = pg.data, holder = partyTurn();
+  d.winner = winner; d.phase = "done";
+  const n = Math.max(1, d.asked);
+  if (winner >= 0) pg.players[winner].score += Math.max(1, 21 - n);
+  else holder.score += 10;
+  savePg(); render();
+  speak(winner >= 0 ? `${pg.players[winner].name} got it in ${n}!` : `Stumped! It was ${d.item ? d.item.w : "a secret"}. ${holder.name} gets 10.`);
+}
+
+/* ---------- money ladder ---------- */
+function ladderSafe(step) { return step >= 10 ? LADDER[9] : step >= 5 ? LADDER[4] : 0; }
+function ladderSpeech() {
+  const d = pg.data, c = d.cur;
+  return `For ${money(LADDER[d.step])}. ${c.q} ` + c.options.map((o, i) => d.removed.includes(o) ? "" : `${"ABCD"[i]}. ${o}.`).join(" ");
+}
+async function ladderQuestion() {
+  const d = pg.data;
+  d.cur = await drawChoiceQ(d.step < 5 ? 1 : d.step < 10 ? 2 : 3);
+  d.removed = []; d.sel = null; d.phase = "ask"; d.asking = false;
+  savePg(); go("g-play"); speak(ladderSpeech());
+}
+function ladderLock() {
+  const d = pg.data, p = partyTurn();
+  if (d.sel === d.cur.a) {
+    d.step++;
+    if (d.step >= LADDER.length) { d.won = LADDER[LADDER.length - 1]; d.phase = "won"; p.score = d.won; speak(`Correct! ${p.name}, you just won a million dollars!`); }
+    else { d.phase = "right"; speak(`Correct! You have ${money(LADDER[d.step - 1])}.` + ([5, 10].includes(d.step) ? " That money is safe." : "")); }
+  } else {
+    d.won = ladderSafe(d.step); d.phase = "wrong"; p.score = d.won;
+    speak(`Sorry. The answer was ${d.cur.a}. You leave with ${money(d.won)}.`);
+  }
+  savePg(); render();
+}
+function vLadder() {
+  const d = pg.data, p = partyTurn(), c = d.cur;
+  const have = d.step > 0 ? LADDER[d.step - 1] : 0;
+  const climbDone = ["wrong", "walked", "won"].includes(d.phase);
+  const ladder = h("details", { class: "ladder" }, h("summary", null, `Question ${Math.min(d.step + 1, 15)} of 15 · playing for ${money(LADDER[Math.min(d.step, 14)])} · safe: ${money(ladderSafe(d.step))}`),
+    h("div", { class: "rungs" }, LADDER.map((v, i) => [i, v]).reverse().map(([i, v]) =>
+      h("div", { class: (i === d.step && !climbDone ? "cur " : "") + (i < d.step ? "done " : "") + (i === 4 || i === 9 || i === 14 ? "safe" : "") }, h("span", null, i + 1), h("span", null, money(v))))));
+  if (d.phase === "right") return [ladder,
+    h("div", { class: "feedback good" }, `Correct! ${p.name} has ${money(have)}`),
+    [5, 10].includes(d.step) ? h("p", { class: "center muted" }, `${money(have)} is locked in. You can't leave with less.`) : null,
+    h("div", { class: "footer-actions" }, h("button", { class: "primary", onclick: ladderQuestion }, `Next question · for ${money(LADDER[d.step])}`))];
+  const opts = h("div", { class: "choices" }, c.options.map((o, i) => {
+    let cls = "choice";
+    if (d.removed.includes(o)) cls += " gone";
+    if (climbDone && o === c.a) cls += " right";
+    else if (climbDone && o === d.sel) cls += " wrong";
+    else if (o === d.sel) cls += " sel";
+    return h("button", { class: cls, disabled: climbDone || d.removed.includes(o), onclick: () => { d.sel = o; d.phase = "confirm"; savePg(); render(); } },
+      h("span", { class: "letter" }, "ABCD"[i]), d.removed.includes(o) ? "" : o);
+  }));
+  const out = [ladder, h("div", { class: "qmeta" }, h("span", { class: "turnpill", style: `background:${p.color}` }, p.name), h("span", { class: "pill" }, CAT[c.cat].icon + " " + CAT[c.cat].name)),
+    h("div", { class: "question" + (c.q.length > 150 ? " long" : "") }, c.q),
+    h("div", { class: "row" }, h("button", { class: "small", onclick: () => speak(ladderSpeech(), true) }, "🔊 Read it")), opts];
+  if (d.phase === "ask") {
+    const others_ = others(pg.players.indexOf(p));
+    out.push(d.asking ? h("div", { class: "banner" }, `Ask ${others_.length ? names(others_) : "the car"}. What do they think?`) : null,
+      h("div", { class: "lifelines" },
+        h("button", { class: "small", disabled: !d.life.fifty, onclick: () => {
+          d.life.fifty = false;
+          d.removed = shuffle(c.options.filter(o => o !== c.a)).slice(0, 2);
+          savePg(); render(); speak("Two wrong answers are gone. " + c.options.filter(o => !d.removed.includes(o)).join(", or "));
+        } }, "50:50"),
+        h("button", { class: "small", disabled: !d.life.ask, onclick: () => { d.life.ask = false; d.asking = true; savePg(); render(); speak(`Ask ${others_.length ? names(others_) : "the car"}.`); } }, "📣 Ask the car"),
+        h("button", { class: "small", disabled: !d.life.swap, onclick: () => { d.life.swap = false; ladderQuestion(); } }, "🔄 Swap")),
+      have > 0 && h("button", { class: "ghost", onclick: () => {
+        if (!confirm(`Walk away with ${money(have)}?`)) return;
+        d.won = have; p.score = have; d.phase = "walked"; savePg(); render();
+        speak(`${p.name} walks away with ${money(have)}. The answer was ${c.a}.`);
+      } }, `Walk away with ${money(have)}`));
+  } else if (d.phase === "confirm") {
+    out.push(h("div", { class: "footer-actions" },
+      h("button", { class: "primary", onclick: ladderLock }, `Lock in ${"ABCD"[c.options.indexOf(d.sel)]}`),
+      h("button", { class: "ghost", onclick: () => { d.sel = null; d.phase = "ask"; savePg(); render(); } }, "Let me think")));
+  } else {
+    out.push(h("div", { class: "feedback " + (d.phase === "wrong" ? "bad" : "good") },
+      d.phase === "won" ? `🏆 ${p.name} wins $1,000,000!` : d.phase === "walked" ? `${p.name} walks away with ${money(d.won)}` : `Wrong. ${p.name} leaves with ${money(d.won)}`),
+      d.phase !== "won" ? h("p", { class: "muted center" }, `Answer: ${c.a}`) : null,
+      nextBtn(pg.round + 1 < pg.rounds ? `Next climb: ${pg.players[pg.round + 1].name}` : null));
+  }
+  return out;
+}
+
+/* ---------- the banker ---------- */
+function niceRound(n) { const step = n >= 100000 ? 1000 : n >= 10000 ? 500 : n >= 1000 ? 50 : n >= 100 ? 5 : 1; return Math.max(1, Math.round(n / step) * step); }
+function bankerRemaining(d) { return d.cases.map((v, i) => i).filter(i => !d.opened.includes(i)); }
+function bankerOpen(i) {
+  const d = pg.data, p = partyTurn();
+  if (d.phase === "pick") {
+    d.mine = i; d.phase = "open"; savePg(); render();
+    return speak(`Case ${i + 1} is yours. Open ${d.left} cases.`);
+  }
+  if (d.phase !== "open" || i === d.mine || d.opened.includes(i)) return;
+  d.opened.push(i); d.last = i; d.left--;
+  const v = d.cases[i];
+  if (d.left > 0) { savePg(); render(); return speak(`${money(v)}.`); }
+  const rem = bankerRemaining(d).map(j => d.cases[j]);
+  const ev = rem.reduce((a, b) => a + b, 0) / rem.length;
+  d.offer = niceRound(ev * BANK_FACTOR[d.r] * (0.93 + Math.random() * 0.14));
+  d.offers.push(d.offer); d.phase = "offer";
+  savePg(); render();
+  speak(`${money(v)}. The phone rings. The banker offers ${p.name} ${money(d.offer)}.`);
+}
+function bankerFinish(amount, how) {
+  const d = pg.data, p = partyTurn();
+  d.phase = "done"; d.how = how; p.score = amount; d.won = amount;
+  savePg(); render();
+  speak(how === "deal" ? `${p.name} takes ${money(amount)}. Case ${d.mine + 1} had ${money(d.cases[d.mine])}.` : `${p.name}'s case has ${money(amount)}!`);
+}
+function vBanker() {
+  const d = pg.data, p = partyTurn();
+  const goneVals = new Set(d.opened.map(i => d.cases[i]));
+  const sorted = CASE_VALUES.slice();
+  const board = h("div", { class: "board" }, [sorted.slice(0, 13), sorted.slice(13)].map(col =>
+    h("div", null, col.map(v => h("div", { class: (goneVals.has(v) ? "gone " : "") + (v >= 100000 ? "hi" : "") }, money(v))))));
+  const grid = h("div", { class: "cases" }, d.cases.map((v, i) => {
+    const opened = d.opened.includes(i), mine = i === d.mine;
+    return h("button", { class: "case" + (mine ? " mine" : "") + (opened ? " open" : "") + (i === d.last ? " last" : ""),
+      disabled: opened || mine || !["pick", "open"].includes(d.phase), onclick: () => bankerOpen(i) },
+      opened ? money(v) : String(i + 1));
+  }));
+  const head = h("div", { class: "qmeta" }, h("span", { class: "turnpill", style: `background:${p.color}` }, p.name),
+    d.mine != null ? h("span", { class: "pill" }, `💼 Your case: ${d.mine + 1}`) : null,
+    d.offers.length ? h("span", { class: "pill" }, "Offers: " + d.offers.map(money).join(" · ")) : null);
+  const lastMsg = d.last != null ? h("div", { class: "feedback " + (d.cases[d.last] >= 100000 ? "bad" : "good") }, `Case ${d.last + 1}: ${money(d.cases[d.last])}`) : null;
+  if (d.phase === "pick") return [head, h("h2", null, "Pick your case"), h("p", { class: "muted" }, "It's yours to keep until the end, unless you sell it."), grid, board];
+  if (d.phase === "open") return [head, lastMsg, h("h2", null, `Open ${d.left} more case${d.left > 1 ? "s" : ""}`), grid, board];
+  if (d.phase === "offer") return [head, lastMsg,
+    h("div", { class: "offer" }, h("div", { class: "muted" }, "📞 The banker offers"), h("div", { class: "amt" }, money(d.offer))),
+    board,
+    h("div", { class: "footer-actions" },
+      h("button", { class: "primary", onclick: () => bankerFinish(d.offer, "deal") }, `Take ${money(d.offer)}`),
+      h("button", { onclick: () => {
+        d.r++; d.last = null;
+        if (d.r >= OPEN_PER.length) { d.phase = "final"; savePg(); render(); return speak("Two cases left. Keep yours, or swap?"); }
+        d.left = OPEN_PER[d.r]; d.phase = "open"; savePg(); render(); speak(`No deal. Open ${d.left} case${d.left > 1 ? "s" : ""}.`);
+      } }, "No deal · keep playing"))];
+  if (d.phase === "final") {
+    const other = bankerRemaining(d).find(i => i !== d.mine);
+    return [head, h("h2", null, "Last two cases"), h("p", { class: "muted" }, `One has ${money(d.cases[d.mine] < d.cases[other] ? d.cases[d.mine] : d.cases[other])}, the other ${money(Math.max(d.cases[d.mine], d.cases[other]))}.`), board,
+      h("div", { class: "footer-actions" },
+        h("button", { class: "primary", onclick: () => { d.swapped = false; bankerFinish(d.cases[d.mine], "case"); } }, `Keep case ${d.mine + 1}`),
+        h("button", { onclick: () => { d.swapped = true; d.mine = other; bankerFinish(d.cases[other], "case"); } }, `Swap for case ${other + 1}`))];
+  }
+  const mineVal = d.cases[d.mine];
+  const verdict = d.how === "deal" ? (d.won >= mineVal ? `Good deal. Case ${d.mine + 1} only had ${money(mineVal)}.` : `Ouch. Case ${d.mine + 1} had ${money(mineVal)}.`) : `Case ${d.mine + 1} had ${money(mineVal)}.`;
+  return [head, h("div", { class: "offer" }, h("div", { class: "muted" }, `${p.name} takes home`), h("div", { class: "amt" }, money(d.won))),
+    h("p", { class: "center" }, verdict),
+    nextBtn(pg.round + 1 < pg.rounds ? `Next up: ${pg.players[pg.round + 1].name}` : null)];
+}
+
+/* ---------- party views ---------- */
+function nextBtn(label) {
+  return h("div", { class: "footer-actions" }, h("button", { class: "primary", onclick: nextRound }, label || (pg.round + 1 >= pg.rounds ? "See results" : "Next round")));
+}
+function playersEditor(s, err) {
+  return h("div", { class: "stack" }, s.players.map((p, i) => h("div", { class: "player-row" },
+    h("button", { class: "colorbtn", style: `background:${p.color}`, "aria-label": "Change color",
+      onclick: () => { p.color = COLORS[(COLORS.indexOf(p.color) + 1) % COLORS.length]; render(); } }),
+    h("input", { type: "text", value: p.name, maxlength: "16", "aria-label": `Player ${i + 1} name`,
+      oninput: e => { p.name = e.target.value; if (err) err.textContent = ""; } }),
+    s.players.length > 1 ? h("button", { class: "small icon ghost", "aria-label": "Remove player",
+      onclick: () => { s.players.splice(i, 1); render(); } }, "✕") : null)),
+    s.players.length < 6 ? h("button", { class: "small", onclick: () => {
+      s.players.push({ name: "Player " + (s.players.length + 1), color: COLORS.find(c => !s.players.some(p => p.color === c)) || COLORS[0] }); render();
+    } }, "+ Add player") : null);
+}
+function playersError(s, min) {
+  if (s.players.length < min) return `This game needs at least ${min} players.`;
+  if (s.players.some(p => !p.name.trim())) return "Give every player a name.";
+  const n = s.players.map(p => p.name.trim().toLowerCase());
+  if (new Set(n).size !== n.length) return "Each player needs a different name.";
+  return "";
+}
+function vGSetup() {
+  const G = GAMES[gsetup.id];
+  const err = h("div", { class: "small", style: "color: var(--bad)" });
+  return [
+    topbar(G.icon + " " + G.name, backBtn()),
+    h("div", { class: "card" }, h("ul", { class: "how" }, G.how.map(t => h("li", null, t)))),
+    h("h3", null, "Players"), playersEditor(setup, err),
+    G.rounds ? [h("h3", null, G.roundLabel), seg(G.rounds.map(r => [r, String(r)]), gsetup.rounds, v => { gsetup.rounds = v; render(); })] : null,
+    h("div", { class: "footer-actions" }, err, h("button", { class: "primary", onclick: () => {
+      const e = playersError(setup, G.min);
+      if (e) { err.textContent = e; return; }
+      if (pg && pg.data && !confirm(`Starting this ends your paused ${GAMES[pg.id].name} game. Go ahead?`)) return;
+      flash = ""; startParty(gsetup.id, gsetup.rounds);
+    } }, "Start")),
+  ];
+}
+function vGPlay() {
+  if (!pg || !pg.data) return vHome();
+  const G = GAMES[pg.id];
+  const pause = h("button", { class: "small ghost", onclick: () => { stopSpeaking(); keepAwake(false); go("home"); } }, "‹ Pause");
+  const end = h("button", { class: "small ghost", onclick: () => { if (confirm("End this game now?")) endParty(); } }, "End");
+  const one = pg.id === "ladder" || pg.id === "banker";
+  const title = one ? `${G.icon} ${partyTurn().name}'s ${pg.id === "ladder" ? "climb" : "game"}` : `${G.icon} Round ${pg.round + 1} of ${pg.rounds}`;
+  const isMoney = one;
+  const scores = pg.id === "spectrum"
+    ? h("div", { class: "scores" }, h("div", { class: "score" }, h("div", { class: "name" }, "Team " + names(pg.players)), h("div", { class: "pts" }, String(pg.team))))
+    : pg.players.length > 1 || !one ? h("div", { class: "scores" }, pg.players.map((p, i) => h("div", { class: "score" + (one && i === pg.round ? " turn" : ""), style: `--pc:${p.color}` },
+        h("div", { class: "name" }, h("span", { class: "dot", style: `background:${p.color}` }), p.name),
+        h("div", { class: "pts" }, isMoney ? (i < pg.round || (i === pg.round && ["done", "wrong", "walked", "won"].includes(pg.data.phase)) ? money(p.score) : i === pg.round ? "…" : "–") : fmt(p.score))))) : null;
+  const body = { closest: vClosest, spectrum: vSpectrum, twenty: vTwenty, ladder: vLadder, banker: vBanker }[pg.id]();
+  return [topbar(title, pause, end), !one ? h("div", { class: "progress" }, h("div", { style: `width:${Math.round(pg.round / pg.rounds * 100)}%` })) : null,
+    scores, flash ? h("div", { class: "banner" }, flash) : null, body];
+}
+function vGEnd() {
+  const g = lastParty;
+  if (!g) return vHome();
+  const G = GAMES[g.id];
+  const isMoney = g.id === "ladder" || g.id === "banker";
+  const show = n => isMoney ? money(n) : fmt(n);
+  const again = h("button", { class: "primary", onclick: () => startParty(g.id, g.rounds) }, "Play again");
+  const home = h("button", { onclick: () => go("home") }, "Home");
+  if (g.id === "spectrum") {
+    const max = g.played * 4;
+    return [h("div", { class: "confetti" }, g.team > (g.prevBest || 0) ? "🌈" : "🙂"),
+      h("div", { class: "winner" }, `${g.team} of ${max}`),
+      h("p", { class: "center muted" }, g.prevBest && g.team > g.prevBest ? `New team best! Old best: ${g.prevBest}.` : g.prevBest ? `Team best: ${g.prevBest}` : "Your first game. That's the score to beat."),
+      h("div", { class: "spacer" }), again, home];
+  }
+  const ranked = g.players.slice().sort((a, b) => b.score - a.score);
+  const rec = pstats[g.id] || {};
+  return [
+    h("div", { class: "confetti" }, g.players.length === 1 ? G.icon : g.winners.length === 1 ? "🏆" : "🤝"),
+    h("div", { class: "winner" }, g.players.length === 1 ? show(g.players[0].score) : g.winners.length === 1 ? `${g.winners[0]} wins!` : "It's a tie!"),
+    h("div", { class: "card list" }, ranked.map(p => h("div", null,
+      h("span", null, h("span", { class: "dot", style: `background:${p.color}; margin-right:8px` }), p.name),
+      h("span", null, h("strong", null, show(p.score)), h("span", { class: "muted small" }, `  best ${show((rec[p.name.toLowerCase()] || {}).best || p.score)}`))))),
+    h("div", { class: "spacer" }), again, home];
+}
+function vPartyStats() {
+  const blocks = Object.entries(GAMES).filter(([id]) => pstats[id] && Object.keys(pstats[id]).length).map(([id, G]) => {
+    const isMoney = id === "ladder" || id === "banker";
+    const rows = Object.values(pstats[id]).sort((a, b) => b.wins - a.wins || b.best - a.best);
+    return [h("h3", null, `${G.icon} ${G.name}`), h("div", { class: "card list" }, rows.map(r => h("div", null,
+      h("span", null, r.name), h("span", { class: "muted" }, (id === "spectrum" ? "" : `${r.wins} wins · `) + `best ${isMoney ? money(r.best) : fmt(r.best)} · ${r.games} played`))))];
+  });
+  return blocks;
+}
+
 function render() {
-  const views = { home: vHome, setup: vSetup, play: vPlay, end: vEnd, stats: vStats, settings: vSettings };
+  const views = { home: vHome, setup: vSetup, play: vPlay, end: vEnd, stats: vStats, settings: vSettings, "g-setup": vGSetup, "g-play": vGPlay, "g-end": vGEnd };
   mount((views[view] || vHome)());
   if (view !== "play") stopTimer();
   updateOfflineStatus();
@@ -642,9 +1190,10 @@ async function updateOfflineStatus() {
     for (const k of keys) {
       const c = await caches.open(k);
       for (const cat of INDEX.categories) if (await c.match("data/" + cat.id + ".json")) have++;
+      for (const g of INDEX.games || []) if (await c.match("data/games/" + g + ".json")) have++;
     }
-    const all = INDEX.categories.length;
-    el.textContent = have >= all ? "✓ Saved for offline play. Airplane mode is fine." : `Saving for offline… ${have}/${all} packs`;
+    const all = INDEX.categories.length + (INDEX.games || []).length;
+    el.textContent = have >= all ? "✓ All games saved for offline play. Airplane mode is fine." : `Saving for offline… ${have}/${all} packs`;
     if (have < all) setTimeout(updateOfflineStatus, 1500);
   } catch { el.textContent = ""; }
 }
@@ -656,6 +1205,7 @@ async function boot() {
   catch { mount(h("h1", null, "Road trip trivia"), h("p", null, "Couldn't load the questions. Open the app once with a connection so it can save them.")); return; }
   if (!setup) setup = defaultSetup();
   if (game && !game.current) game = null;
+  if (pg && !pg.data) { pg = null; savePg(); }
   render();
   if (synth && synth.onvoiceschanged !== undefined) synth.onvoiceschanged = () => { if (view === "settings") render(); };
   if ("serviceWorker" in navigator) {

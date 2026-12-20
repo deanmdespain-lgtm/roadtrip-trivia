@@ -1,0 +1,986 @@
+[
+ {
+  "q": "In what year was the Declaration of Independence signed?",
+  "a": 1776,
+  "unit": "year",
+  "note": "It was adopted on July 4, 1776."
+ },
+ {
+  "q": "In what year did Columbus first reach the Americas?",
+  "a": 1492,
+  "unit": "year",
+  "note": "He landed in the Bahamas in October 1492."
+ },
+ {
+  "q": "In what year did the Titanic sink?",
+  "a": 1912,
+  "unit": "year",
+  "note": "It sank on its maiden voyage in April 1912."
+ },
+ {
+  "q": "About how many minutes did it take the Titanic to sink after hitting the iceberg?",
+  "a": 160,
+  "unit": "minutes",
+  "note": "Roughly 2 hours and 40 minutes."
+ },
+ {
+  "q": "In what year did Apollo 11 land on the Moon?",
+  "a": 1969,
+  "unit": "year",
+  "note": "Neil Armstrong stepped out on July 20, 1969."
+ },
+ {
+  "q": "To the nearest day, how many days long was the Apollo 11 mission?",
+  "a": 8,
+  "unit": "days",
+  "note": "Launch to splashdown took just over 8 days."
+ },
+ {
+  "q": "In what year did the Berlin Wall fall?",
+  "a": 1989,
+  "unit": "year",
+  "note": "It opened on November 9, 1989."
+ },
+ {
+  "q": "How many years did the Berlin Wall stand?",
+  "a": 28,
+  "unit": "years",
+  "note": "It went up in 1961 and fell in 1989."
+ },
+ {
+  "q": "In what year did World War II end?",
+  "a": 1945,
+  "unit": "year",
+  "note": "Japan formally surrendered in September 1945."
+ },
+ {
+  "q": "In what year did World War I begin?",
+  "a": 1914,
+  "unit": "year",
+  "note": "It started in the summer of 1914."
+ },
+ {
+  "q": "How many years did the Hundred Years' War actually last?",
+  "a": 116,
+  "unit": "years",
+  "note": "It ran from 1337 to 1453 despite the name."
+ },
+ {
+  "q": "In what year was the Magna Carta sealed?",
+  "a": 1215,
+  "unit": "year",
+  "note": "King John agreed to it at Runnymede."
+ },
+ {
+  "q": "In what year did the U.S. Civil War begin?",
+  "a": 1861,
+  "unit": "year",
+  "note": "It began with the attack on Fort Sumter."
+ },
+ {
+  "q": "In what year was the Battle of Hastings?",
+  "a": 1066,
+  "unit": "year",
+  "note": "William the Conqueror won the English throne."
+ },
+ {
+  "q": "In what year did Lincoln give the Gettysburg Address?",
+  "a": 1863,
+  "unit": "year",
+  "note": "It took only about two minutes to deliver."
+ },
+ {
+  "q": "How many signers are on the Declaration of Independence?",
+  "a": 56,
+  "unit": "",
+  "note": "John Hancock's signature is famously the largest."
+ },
+ {
+  "q": "How many U.S. presidents have been assassinated in office?",
+  "a": 4,
+  "unit": "",
+  "note": "Lincoln, Garfield, McKinley, and Kennedy."
+ },
+ {
+  "q": "In what year was the 19th Amendment, giving women the vote, ratified?",
+  "a": 1920,
+  "unit": "year",
+  "note": "Tennessee cast the deciding ratification vote."
+ },
+ {
+  "q": "In what year was the attack on Pearl Harbor?",
+  "a": 1941,
+  "unit": "year",
+  "note": "It happened on December 7, 1941."
+ },
+ {
+  "q": "How tall is the Statue of Liberty from heel to torch, in feet?",
+  "a": 151,
+  "unit": "feet",
+  "note": "With its pedestal it stands about 305 feet."
+ },
+ {
+  "q": "In what year was gold discovered at Sutter's Mill, sparking the California Gold Rush?",
+  "a": 1848,
+  "unit": "year",
+  "note": "The rush of '49ers followed the next year."
+ },
+ {
+  "q": "In what year was the Empire State Building completed?",
+  "a": 1931,
+  "unit": "year",
+  "note": "It was built in just over a year."
+ },
+ {
+  "q": "In what year did Alaska become a state?",
+  "a": 1959,
+  "unit": "year",
+  "note": "Hawaii followed later that same year."
+ },
+ {
+  "q": "In what year did Mount St. Helens erupt?",
+  "a": 1980,
+  "unit": "year",
+  "note": "The blast took about 1,300 feet off the top."
+ },
+ {
+  "q": "In what year did the Golden Gate Bridge open?",
+  "a": 1937,
+  "unit": "year",
+  "note": "It was the longest suspension span in the world then."
+ },
+ {
+  "q": "In what year was the Eiffel Tower completed?",
+  "a": 1889,
+  "unit": "year",
+  "note": "It was built for the 1889 World's Fair in Paris."
+ },
+ {
+  "q": "In what year was Mount Rushmore completed?",
+  "a": 1941,
+  "unit": "year",
+  "note": "Work took about 14 years."
+ },
+ {
+  "q": "How many years did Queen Elizabeth II reign?",
+  "a": 70,
+  "unit": "years",
+  "note": "She took the throne in 1952 and reigned until 2022."
+ },
+ {
+  "q": "How many feet apart are the bases in Major League Baseball?",
+  "a": 90,
+  "unit": "feet",
+  "note": "That 90-foot distance makes close plays at first so tight."
+ },
+ {
+  "q": "How far is the pitcher's mound from home plate, in feet?",
+  "a": 60.5,
+  "unit": "feet",
+  "note": "It's 60 feet, 6 inches."
+ },
+ {
+  "q": "How many stitches are on an official MLB baseball?",
+  "a": 108,
+  "unit": "",
+  "note": "They are all double stitches, sewn by hand."
+ },
+ {
+  "q": "How many career home runs did Babe Ruth hit?",
+  "a": 714,
+  "unit": "",
+  "note": "That record stood until 1974."
+ },
+ {
+  "q": "How many career home runs did Hank Aaron hit?",
+  "a": 755,
+  "unit": "",
+  "note": "He passed Babe Ruth's 714 in 1974."
+ },
+ {
+  "q": "How many consecutive games did Lou Gehrig play?",
+  "a": 2130,
+  "unit": "games",
+  "note": "Cal Ripken Jr. broke the streak in 1995."
+ },
+ {
+  "q": "How many career wins did pitcher Cy Young have?",
+  "a": 511,
+  "unit": "",
+  "note": "Baseball's top pitching award is named after him."
+ },
+ {
+  "q": "In what year did Jackie Robinson break MLB's color barrier?",
+  "a": 1947,
+  "unit": "year",
+  "note": "Every MLB team has retired his number 42."
+ },
+ {
+  "q": "How high is a basketball hoop, in feet?",
+  "a": 10,
+  "unit": "feet",
+  "note": "It has been 10 feet since James Naismith's peach baskets."
+ },
+ {
+  "q": "How many points did Wilt Chamberlain score in his record single game?",
+  "a": 100,
+  "unit": "points",
+  "note": "He did it on March 2, 1962."
+ },
+ {
+  "q": "How long is an NFL field including both end zones, in yards?",
+  "a": 120,
+  "unit": "yards",
+  "note": "100 yards plus two 10-yard end zones."
+ },
+ {
+  "q": "How wide is an NFL football field, in feet?",
+  "a": 160,
+  "unit": "feet",
+  "note": "That's 53 and one-third yards."
+ },
+ {
+  "q": "In what year was the first Super Bowl played?",
+  "a": 1967,
+  "unit": "year",
+  "note": "The Green Bay Packers won it."
+ },
+ {
+  "q": "How long is a marathon, in miles?",
+  "a": 26.2,
+  "unit": "miles",
+  "note": "The odd distance dates to the 1908 London Olympics."
+ },
+ {
+  "q": "How wide is a regulation soccer goal, in feet?",
+  "a": 24,
+  "unit": "feet",
+  "note": "It's 8 feet tall and 8 yards wide."
+ },
+ {
+  "q": "What is the diameter of a hockey puck, in inches?",
+  "a": 3,
+  "unit": "inches",
+  "note": "It's one inch thick, and pucks are frozen before games."
+ },
+ {
+  "q": "What is the diameter of a golf hole, in inches? (decimals allowed)",
+  "a": 4.25,
+  "unit": "inches",
+  "note": "It has been 4.25 inches since 1891."
+ },
+ {
+  "q": "What is the highest possible score in ten-pin bowling?",
+  "a": 300,
+  "unit": "points",
+  "note": "That takes 12 strikes in a row."
+ },
+ {
+  "q": "How long is a bowling lane from the foul line to the head pin, in feet?",
+  "a": 60,
+  "unit": "feet",
+  "note": "Exactly 60 feet."
+ },
+ {
+  "q": "How high off the floor is the center of a dartboard, in inches?",
+  "a": 68,
+  "unit": "inches",
+  "note": "That's 5 feet, 8 inches."
+ },
+ {
+  "q": "What is the most points you can score with one dart?",
+  "a": 60,
+  "unit": "points",
+  "note": "A triple 20 beats the bullseye's 50."
+ },
+ {
+  "q": "In what year were the first modern Olympic Games held?",
+  "a": 1896,
+  "unit": "year",
+  "note": "They were held in Athens, Greece."
+ },
+ {
+  "q": "How many Olympic gold medals did Michael Phelps win in his career?",
+  "a": 23,
+  "unit": "",
+  "note": "He won 28 Olympic medals in all."
+ },
+ {
+  "q": "How long is the Kentucky Derby, in miles? (decimals allowed)",
+  "a": 1.25,
+  "unit": "miles",
+  "note": "It's often called the most exciting two minutes in sports."
+ },
+ {
+  "q": "How many laps is the Indianapolis 500?",
+  "a": 200,
+  "unit": "laps",
+  "note": "200 laps on a 2.5-mile oval makes 500 miles."
+ },
+ {
+  "q": "How far is the NBA three-point line at the top of the arc, in feet? (decimals allowed)",
+  "a": 23.75,
+  "unit": "feet",
+  "note": "That's 23 feet, 9 inches; it's 22 feet in the corners."
+ },
+ {
+  "q": "How many books are in the main Harry Potter series?",
+  "a": 7,
+  "unit": "",
+  "note": "The first was published in 1997."
+ },
+ {
+  "q": "In what year was the first Harry Potter book published?",
+  "a": 1997,
+  "unit": "year",
+  "note": "It was published in the UK by Bloomsbury."
+ },
+ {
+  "q": "In what year was the original Star Wars released?",
+  "a": 1977,
+  "unit": "year",
+  "note": "It was later retitled 'A New Hope.'"
+ },
+ {
+  "q": "In what year was Toy Story released?",
+  "a": 1995,
+  "unit": "year",
+  "note": "It was the first fully computer-animated feature film."
+ },
+ {
+  "q": "In what year was Disney's Snow White and the Seven Dwarfs released?",
+  "a": 1937,
+  "unit": "year",
+  "note": "It was Disney's first full-length animated feature."
+ },
+ {
+  "q": "In what year was The Wizard of Oz movie released?",
+  "a": 1939,
+  "unit": "year",
+  "note": "Dorothy's ruby slippers were silver in the book."
+ },
+ {
+  "q": "In what year was Jurassic Park released?",
+  "a": 1993,
+  "unit": "year",
+  "note": "It was directed by Steven Spielberg."
+ },
+ {
+  "q": "In what year was Disney's The Lion King released?",
+  "a": 1994,
+  "unit": "year",
+  "note": "It was the top-grossing film of 1994."
+ },
+ {
+  "q": "In what year was Disney's Frozen released?",
+  "a": 2013,
+  "unit": "year",
+  "note": "'Let It Go' won the Oscar for Best Original Song."
+ },
+ {
+  "q": "In what year was E.T. the Extra-Terrestrial released?",
+  "a": 1982,
+  "unit": "year",
+  "note": "Reese's Pieces sales jumped after the movie."
+ },
+ {
+  "q": "In what year was Jaws released?",
+  "a": 1975,
+  "unit": "year",
+  "note": "It is often called the first summer blockbuster."
+ },
+ {
+  "q": "How fast, in mph, must the DeLorean go to time travel in Back to the Future?",
+  "a": 88,
+  "unit": "mph",
+  "note": "Great Scott!"
+ },
+ {
+  "q": "How many Oscars did The Lord of the Rings: The Return of the King win?",
+  "a": 11,
+  "unit": "",
+  "note": "It won every award it was nominated for."
+ },
+ {
+  "q": "How long is the theatrical cut of The Return of the King, in minutes?",
+  "a": 201,
+  "unit": "minutes",
+  "note": "The extended edition runs over four hours."
+ },
+ {
+  "q": "How long is Avengers: Endgame, in minutes?",
+  "a": 181,
+  "unit": "minutes",
+  "note": "Just over three hours."
+ },
+ {
+  "q": "In The Lord of the Rings poem, how many Rings of Power are there in total?",
+  "a": 20,
+  "unit": "",
+  "note": "Three for Elves, seven for Dwarves, nine for Men, and the One Ring."
+ },
+ {
+  "q": "How many seasons of Friends were there?",
+  "a": 10,
+  "unit": "seasons",
+  "note": "It ran from 1994 to 2004."
+ },
+ {
+  "q": "How many episodes of Friends were made?",
+  "a": 236,
+  "unit": "episodes",
+  "note": "The finale aired in May 2004."
+ },
+ {
+  "q": "How many episodes of Breaking Bad were made?",
+  "a": 62,
+  "unit": "episodes",
+  "note": "It ran for five seasons."
+ },
+ {
+  "q": "How many episodes of the original Star Trek series aired?",
+  "a": 79,
+  "unit": "episodes",
+  "note": "Three seasons from 1966 to 1969."
+ },
+ {
+  "q": "How many seasons did M*A*S*H run?",
+  "a": 11,
+  "unit": "seasons",
+  "note": "The show lasted far longer than the Korean War itself."
+ },
+ {
+  "q": "How many Dalmatians are in the title of the Disney classic?",
+  "a": 101,
+  "unit": "",
+  "note": "The book was by Dodie Smith."
+ },
+ {
+  "q": "In what year did Mickey Mouse debut in Steamboat Willie?",
+  "a": 1928,
+  "unit": "year",
+  "note": "It was one of the first cartoons with synchronized sound."
+ },
+ {
+  "q": "In what year did Sesame Street premiere?",
+  "a": 1969,
+  "unit": "year",
+  "note": "Big Bird was there from day one."
+ },
+ {
+  "q": "In what year did MTV launch?",
+  "a": 1981,
+  "unit": "year",
+  "note": "The first video was 'Video Killed the Radio Star.'"
+ },
+ {
+  "q": "In what year did the Beatles first appear on The Ed Sullivan Show?",
+  "a": 1964,
+  "unit": "year",
+  "note": "About 73 million Americans watched."
+ },
+ {
+  "q": "How many No. 1 hits did the Beatles have on the U.S. Billboard Hot 100?",
+  "a": 20,
+  "unit": "",
+  "note": "That's still the most by any act."
+ },
+ {
+  "q": "In what year was Michael Jackson's album Thriller released?",
+  "a": 1982,
+  "unit": "year",
+  "note": "It is the best-selling album of all time."
+ },
+ {
+  "q": "How many keys are on a standard piano?",
+  "a": 88,
+  "unit": "keys",
+  "note": "52 white keys and 36 black keys."
+ },
+ {
+  "q": "In what year was Pac-Man released?",
+  "a": 1980,
+  "unit": "year",
+  "note": "It was released in Japan first."
+ },
+ {
+  "q": "In what year was Super Mario Bros. first released in Japan?",
+  "a": 1985,
+  "unit": "year",
+  "note": "It came to the NES in North America that same year."
+ },
+ {
+  "q": "How many colored squares are on a standard Rubik's Cube?",
+  "a": 54,
+  "unit": "",
+  "note": "Nine on each of six faces."
+ },
+ {
+  "q": "How many ridges are on the edge of a U.S. quarter?",
+  "a": 119,
+  "unit": "",
+  "note": "A dime has 118."
+ },
+ {
+  "q": "About how many grams does a U.S. dollar bill weigh?",
+  "a": 1,
+  "unit": "grams",
+  "note": "So a pound of dollar bills is about 454 bills."
+ },
+ {
+  "q": "How much does Boardwalk cost in classic Monopoly?",
+  "a": 400,
+  "unit": "dollars",
+  "note": "It's the most expensive property on the board."
+ },
+ {
+  "q": "How much money does each player start with in classic Monopoly?",
+  "a": 1500,
+  "unit": "dollars",
+  "note": "Many families play with house rules for Free Parking."
+ },
+ {
+  "q": "How many spaces are on a Monopoly board?",
+  "a": 40,
+  "unit": "spaces",
+  "note": "Including Go, Jail, Free Parking, and Go to Jail."
+ },
+ {
+  "q": "How many tiles are in a standard English Scrabble set?",
+  "a": 100,
+  "unit": "tiles",
+  "note": "Including two blank tiles."
+ },
+ {
+  "q": "How many total dots are on a standard six-sided die?",
+  "a": 21,
+  "unit": "dots",
+  "note": "Opposite sides always add up to 7."
+ },
+ {
+  "q": "How many total dots are in a standard double-six domino set?",
+  "a": 168,
+  "unit": "dots",
+  "note": "The set has 28 tiles."
+ },
+ {
+  "q": "How many squares are on a chessboard?",
+  "a": 64,
+  "unit": "squares",
+  "note": "An 8-by-8 grid."
+ },
+ {
+  "q": "How many bones are in the adult human body?",
+  "a": 206,
+  "unit": "bones",
+  "note": "Babies are born with around 300."
+ },
+ {
+  "q": "How many hearts does an octopus have?",
+  "a": 3,
+  "unit": "",
+  "note": "Its blood is blue, too."
+ },
+ {
+  "q": "How many eyes does a honeybee have?",
+  "a": 5,
+  "unit": "",
+  "note": "Two big compound eyes plus three small ones on top."
+ },
+ {
+  "q": "How many fluid ounces are in a gallon?",
+  "a": 128,
+  "unit": "ounces",
+  "note": "Four quarts of 32 ounces each."
+ },
+ {
+  "q": "How many feet are in a mile?",
+  "a": 5280,
+  "unit": "feet",
+  "note": "Easy to remember as 'five tomatoes.'"
+ },
+ {
+  "q": "How many hours are in a week?",
+  "a": 168,
+  "unit": "hours",
+  "note": "24 times 7."
+ },
+ {
+  "q": "How many minutes are in a week?",
+  "a": 10080,
+  "unit": "minutes",
+  "note": "168 hours times 60."
+ },
+ {
+  "q": "How many seconds are in a day?",
+  "a": 86400,
+  "unit": "seconds",
+  "note": "24 times 60 times 60."
+ },
+ {
+  "q": "At sea level, water boils at what temperature in Fahrenheit?",
+  "a": 212,
+  "unit": "°F",
+  "note": "It's 100 degrees Celsius."
+ },
+ {
+  "q": "How many time zones cover the contiguous 48 U.S. states?",
+  "a": 4,
+  "unit": "",
+  "note": "Eastern, Central, Mountain, and Pacific."
+ },
+ {
+  "q": "How many voting members are in the U.S. House of Representatives?",
+  "a": 435,
+  "unit": "",
+  "note": "That number has been fixed since 1913."
+ },
+ {
+  "q": "What is the minimum age to be U.S. president?",
+  "a": 35,
+  "unit": "years",
+  "note": "Theodore Roosevelt was the youngest at 42."
+ },
+ {
+  "q": "In what year did the Wright brothers make their first powered flight?",
+  "a": 1903,
+  "unit": "year",
+  "note": "It happened at Kitty Hawk, North Carolina."
+ },
+ {
+  "q": "How many seconds did the Wright brothers' first flight last?",
+  "a": 12,
+  "unit": "seconds",
+  "note": "It covered about 120 feet."
+ },
+ {
+  "q": "How many years passed between the Wright brothers' first flight and the Moon landing?",
+  "a": 66,
+  "unit": "years",
+  "note": "1903 to 1969."
+ },
+ {
+  "q": "In what year did Alexander Graham Bell patent the telephone?",
+  "a": 1876,
+  "unit": "year",
+  "note": "His first words were to his assistant, Mr. Watson."
+ },
+ {
+  "q": "In what year did Edison demonstrate his practical light bulb?",
+  "a": 1879,
+  "unit": "year",
+  "note": "Its carbon filament lasted over 13 hours."
+ },
+ {
+  "q": "In what year was the first iPhone released?",
+  "a": 2007,
+  "unit": "year",
+  "note": "Steve Jobs introduced it in January 2007."
+ },
+ {
+  "q": "In what year did Ford introduce the Model T?",
+  "a": 1908,
+  "unit": "year",
+  "note": "It made cars affordable for ordinary families."
+ },
+ {
+  "q": "About how many million Model T cars were built?",
+  "a": 15,
+  "unit": "million",
+  "note": "Production ended in 1927."
+ },
+ {
+  "q": "In what year did Alexander Fleming discover penicillin?",
+  "a": 1928,
+  "unit": "year",
+  "note": "He noticed mold killing bacteria in a petri dish."
+ },
+ {
+  "q": "In what year was the first Morse code telegraph message sent from Washington to Baltimore?",
+  "a": 1844,
+  "unit": "year",
+  "note": "It read 'What hath God wrought.'"
+ },
+ {
+  "q": "In what year was the Salk polio vaccine announced as safe and effective?",
+  "a": 1955,
+  "unit": "year",
+  "note": "Salk did not patent it."
+ },
+ {
+  "q": "In what year did Apple release the first Macintosh?",
+  "a": 1984,
+  "unit": "year",
+  "note": "It debuted with a famous Super Bowl ad."
+ },
+ {
+  "q": "In what year was Google founded?",
+  "a": 1998,
+  "unit": "year",
+  "note": "It started in a garage in Menlo Park."
+ },
+ {
+  "q": "In what year was YouTube founded?",
+  "a": 2005,
+  "unit": "year",
+  "note": "The first video was filmed at the San Diego Zoo."
+ },
+ {
+  "q": "In what year did Facebook launch?",
+  "a": 2004,
+  "unit": "year",
+  "note": "It started for Harvard students only."
+ },
+ {
+  "q": "In what year was the first email sent?",
+  "a": 1971,
+  "unit": "year",
+  "note": "Ray Tomlinson picked the @ symbol for addresses."
+ },
+ {
+  "q": "In what year was the first text message sent?",
+  "a": 1992,
+  "unit": "year",
+  "note": "It said 'Merry Christmas.'"
+ },
+ {
+  "q": "In what year was the Golden Spike driven at Promontory Summit?",
+  "a": 1869,
+  "unit": "year",
+  "note": "It joined the first transcontinental railroad."
+ },
+ {
+  "q": "On what day of May 1869 was the Golden Spike driven?",
+  "a": 10,
+  "unit": "",
+  "note": "May 10, 1869."
+ },
+ {
+  "q": "What number was the Union Pacific locomotive at the Golden Spike ceremony?",
+  "a": 119,
+  "unit": "",
+  "note": "It met the Central Pacific's engine Jupiter."
+ },
+ {
+  "q": "In what year did President Lincoln sign the Pacific Railway Act?",
+  "a": 1862,
+  "unit": "year",
+  "note": "It authorized the transcontinental railroad."
+ },
+ {
+  "q": "In what year did the Central Pacific break ground in Sacramento?",
+  "a": 1863,
+  "unit": "year",
+  "note": "Then it had to blast through the Sierra Nevada."
+ },
+ {
+  "q": "In what year was the transcontinental telegraph completed, joining in Salt Lake City?",
+  "a": 1861,
+  "unit": "year",
+  "note": "It put the Pony Express out of business."
+ },
+ {
+  "q": "In what year did Mormon pioneers arrive in the Salt Lake Valley?",
+  "a": 1847,
+  "unit": "year",
+  "note": "Brigham Young's party arrived in July 1847."
+ },
+ {
+  "q": "How many years did it take to build the Salt Lake Temple?",
+  "a": 40,
+  "unit": "years",
+  "note": "Construction ran from 1853 to 1893."
+ },
+ {
+  "q": "In what year did Utah become a state?",
+  "a": 1896,
+  "unit": "year",
+  "note": "It was the 45th state."
+ },
+ {
+  "q": "In what year did Salt Lake City host the Winter Olympics?",
+  "a": 2002,
+  "unit": "year",
+  "note": "Events were held at venues around northern Utah."
+ },
+ {
+  "q": "In what year did someone first top 300 mph on land at the Bonneville Salt Flats?",
+  "a": 1935,
+  "unit": "year",
+  "note": "Sir Malcolm Campbell did it in his car Bluebird."
+ },
+ {
+  "q": "Driving SLC to Tahoe on I-80, how many time zone changes do you cross?",
+  "a": 1,
+  "unit": "",
+  "note": "You move from Mountain to Pacific time just past West Wendover."
+ },
+ {
+  "q": "In what year did Nevada become a state?",
+  "a": 1864,
+  "unit": "year",
+  "note": "It joined during the Civil War, hence 'Battle Born.'"
+ },
+ {
+  "q": "In what year did California become a state?",
+  "a": 1850,
+  "unit": "year",
+  "note": "It skipped being a territory thanks to the Gold Rush."
+ },
+ {
+  "q": "In what year did the National Cowboy Poetry Gathering begin in Elko?",
+  "a": 1985,
+  "unit": "year",
+  "note": "It's held every winter in Elko."
+ },
+ {
+  "q": "How tall is Ruby Dome, the highest peak in Nevada's Ruby Mountains, in feet?",
+  "a": 11387,
+  "unit": "feet",
+  "note": "The Rubies tower over Elko."
+ },
+ {
+  "q": "The University of Nevada first opened in Elko in what year?",
+  "a": 1874,
+  "unit": "year",
+  "note": "It moved to Reno in 1885."
+ },
+ {
+  "q": "In what year was silver's Comstock Lode discovered in Nevada?",
+  "a": 1859,
+  "unit": "year",
+  "note": "It made Virginia City a boomtown."
+ },
+ {
+  "q": "In what year did Nevada legalize casino gambling?",
+  "a": 1931,
+  "unit": "year",
+  "note": "Reno was Nevada's gambling capital for years."
+ },
+ {
+  "q": "In what year was the first Reno Arch built?",
+  "a": 1926,
+  "unit": "year",
+  "note": "The 'Biggest Little City' slogan came a few years later."
+ },
+ {
+  "q": "Rounded to the nearest 10, how many miles is it from Salt Lake City to Reno on I-80?",
+  "a": 520,
+  "unit": "miles",
+  "note": "Most of it is wide-open Nevada desert."
+ },
+ {
+  "q": "Rounded to the nearest hundred, how many miles long is all of I-80?",
+  "a": 2900,
+  "unit": "miles",
+  "note": "It runs from San Francisco to New Jersey."
+ },
+ {
+  "q": "In what year did Congress pass the act that created the Interstate Highway System?",
+  "a": 1956,
+  "unit": "year",
+  "note": "President Eisenhower signed it."
+ },
+ {
+  "q": "In what year was the Lincoln Highway, America's first coast-to-coast road, established?",
+  "a": 1913,
+  "unit": "year",
+  "note": "I-80 follows much of its route."
+ },
+ {
+  "q": "In what year did the Donner Party become trapped in the Sierra Nevada?",
+  "a": 1846,
+  "unit": "year",
+  "note": "Early snows trapped them near Truckee that winter."
+ },
+ {
+  "q": "How many relief parties set out to rescue the Donner Party?",
+  "a": 4,
+  "unit": "",
+  "note": "The rescues stretched from February to April 1847."
+ },
+ {
+  "q": "What is the elevation of I-80's Donner Summit, in feet?",
+  "a": 7239,
+  "unit": "feet",
+  "note": "It's the highest point on I-80 in California."
+ },
+ {
+  "q": "What is the maximum depth of Lake Tahoe, in feet?",
+  "a": 1645,
+  "unit": "feet",
+  "note": "You could stack the Empire State Building in it with room to spare."
+ },
+ {
+  "q": "Lake Tahoe ranks as the number-what deepest lake in the U.S.?",
+  "a": 2,
+  "unit": "",
+  "note": "Only Oregon's Crater Lake is deeper."
+ },
+ {
+  "q": "About what elevation is the surface of Lake Tahoe, in feet?",
+  "a": 6225,
+  "unit": "feet",
+  "note": "It's the largest alpine lake in North America."
+ },
+ {
+  "q": "How long is Lake Tahoe, in miles?",
+  "a": 22,
+  "unit": "miles",
+  "note": "It's about 12 miles wide."
+ },
+ {
+  "q": "How wide is Lake Tahoe at its widest, in miles?",
+  "a": 12,
+  "unit": "miles",
+  "note": "It's about 22 miles long."
+ },
+ {
+  "q": "How many miles of shoreline does Lake Tahoe have?",
+  "a": 72,
+  "unit": "miles",
+  "note": "A drive around the lake is about 72 miles."
+ },
+ {
+  "q": "What is Lake Tahoe's surface area, in square miles?",
+  "a": 191,
+  "unit": "square miles",
+  "note": "It straddles California and Nevada."
+ },
+ {
+  "q": "About how many trillion gallons of water are in Lake Tahoe?",
+  "a": 39,
+  "unit": "trillion gallons",
+  "note": "It's fed by snowmelt from the surrounding Sierra peaks."
+ },
+ {
+  "q": "If Lake Tahoe were spread over California, how many inches deep would the water be?",
+  "a": 14,
+  "unit": "inches",
+  "note": "That's how big its volume is."
+ },
+ {
+  "q": "About how many streams flow into Lake Tahoe?",
+  "a": 63,
+  "unit": "",
+  "note": "Only one river flows out: the Truckee."
+ },
+ {
+  "q": "In what year did the Winter Olympics come to Squaw Valley near Lake Tahoe?",
+  "a": 1960,
+  "unit": "year",
+  "note": "The resort is now called Palisades Tahoe."
+ },
+ {
+  "q": "In what year was Vikingsholm, the castle-like home on Emerald Bay, built?",
+  "a": 1929,
+  "unit": "year",
+  "note": "It was modeled on Scandinavian architecture."
+ },
+ {
+  "q": "In what year was Mark Twain's Roughing It, which praised Lake Tahoe, published?",
+  "a": 1872,
+  "unit": "year",
+  "note": "He called the lake 'the fairest picture the whole earth affords.'"
+ }
+]

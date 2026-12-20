@@ -1,5 +1,5 @@
-/* Saves the whole game, every question pack included, so it plays with no signal. */
-const CACHE = "rtt-781fbbffb2";
+/* Saves every game, every question pack and party-game deck included, so it plays with no signal. */
+const CACHE = "rtt-6770fc4e78";
 const SHELL = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest", "icons/icon.svg", "icons/icon-180.png", "icons/icon-512.png", "data/index.json"];
 
 self.addEventListener("install", event => {
@@ -7,7 +7,8 @@ self.addEventListener("install", event => {
     const cache = await caches.open(CACHE);
     await cache.addAll(SHELL.map(u => new Request(u, { cache: "reload" })));
     const index = await (await cache.match("data/index.json")).json();
-    await cache.addAll(index.categories.map(c => new Request("data/" + c.id + ".json", { cache: "reload" })));
+    const files = index.categories.map(c => "data/" + c.id + ".json").concat((index.games || []).map(g => "data/games/" + g + ".json"));
+    await cache.addAll(files.map(u => new Request(u, { cache: "reload" })));
     await self.skipWaiting();
   })());
 });
