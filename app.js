@@ -2,14 +2,14 @@
 (() => {
 "use strict";
 
-const VERSION = "1.1.0";
+const VERSION = "1.2.0";
 const COLORS = ["#4ea1ff", "#ff7eb6", "#ffc53d", "#3ecf8e", "#b18cff", "#ff8a4c"];
 const POINTS = { 1: 100, 2: 200, 3: 300 };
 const DIFF_NAME = { 1: "easy", 2: "medium", 3: "hard" };
 const MODES = {
   h2h: { name: "Head to head", desc: "Take turns. Miss one and the next player can steal it for half points." },
   draft: { name: "Category draft", desc: "Before each turn, your opponent picks your category from three." },
-  strikes: { name: "3 strikes", desc: "Take turns, no steals. Every miss is a strike. Three strikes and you're out. Most right answers wins." },
+  strikes: { name: "3 strikes", desc: "A team game. Take turns answering, and talk it over if you like. Three misses between you ends the run. Beat your best streak." },
   marathon: { name: "Mile marker marathon", desc: "No end. Play the whole drive, pause any time, pick it back up later." },
 };
 const endless = m => m === "marathon" || m === "strikes";
@@ -209,7 +209,7 @@ async function startGame() {
   game = {
     mode: setup.mode, perPlayer: setup.perPlayer, cats: setup.cats.filter(c => CAT[c]),
     players: setup.players.map(p => ({ name: p.name.trim() || "Player", color: p.color, score: 0, right: 0, asked: 0, cats: {}, strikes: 0, out: false })),
-    idx: 0, turn: 0, current: null, started: Date.now(),
+    idx: 0, turn: 0, current: null, started: Date.now(), team: 0, strikes: 0,
   };
   keepAwake(true);
   await nextQuestion(true);
@@ -218,12 +218,8 @@ async function nextQuestion(first) {
   stopSpeaking(); stopTimer();
   if (!first) game.idx++;
   if (game.idx >= totalQuestions()) return endGame();
-  if (game.mode === "strikes") {
-    if (game.players.every(p => p.out)) return endGame();
-    let t = first ? 0 : nextIdx(game.turn);
-    while (game.players[t].out) t = nextIdx(t);
-    game.turn = t;
-  } else game.turn = game.idx % game.players.length;
+  if (game.mode === "strikes" && game.strikes >= 3) return endGame();
+  game.turn = game.idx % game.players.length;
   if (game.mode === "draft" && game.players.length > 1) {
     const opts = shuffle(game.cats.slice()).slice(0, Math.min(3, game.cats.length));
     game.current = { phase: "draft", draftOptions: opts };
@@ -263,7 +259,7 @@ function record(p, cat, ok) {
   store.set("stats", stats);
 }
 function award(p, pts) {
-  if (game.mode === "strikes") { p.score++; return; }
+  if (game.mode === "strikes") { p.score++; game.team++; return; }
   p.score += pts;
   const sp = stats.players[p.name.toLowerCase()];
   if (sp) { sp.points = (sp.points || 0) + pts; store.set("stats", stats); }
@@ -310,12 +306,11 @@ function finish(result, who) {
   const cur = game.current;
   cur.phase = "done"; cur.result = result; cur.revealed = true;
   if (game.mode === "strikes") {
-    const p = curPlayer();
-    if (result === "wrong") { p.strikes++; cur.strike = p.strikes; if (p.strikes >= 3) p.out = true; }
+    if (result === "wrong") { game.strikes++; cur.strike = game.strikes; }
     saveGame(); render();
-    if (result === "right") speak(`Correct! That's ${p.score} for ${p.name}.`);
-    else if (p.out) speak(`Three strikes. ${p.name} is out with ${p.score}. The answer was ${cur.a}.`);
-    else speak(`Strike ${p.strikes === 1 ? "one" : "two"}. The answer is ${cur.a}.`);
+    if (result === "right") speak(`Correct! Your run is at ${game.team}.`);
+    else if (game.strikes >= 3) speak(`Three strikes. Your run ends at ${game.team}. The answer was ${cur.a}.`);
+    else speak(`Strike ${game.strikes === 1 ? "one" : "two"}. The answer is ${cur.a}.`);
     return;
   }
   saveGame(); render();
@@ -325,6 +320,7 @@ function finish(result, who) {
 }
 function endGame() {
   stopSpeaking(); stopTimer(); keepAwake(false);
+  if (game.mode === "strikes") return endTeamRun();
   const ranked = game.players.slice().sort((a, b) => b.score - a.score);
   const top = ranked[0].score;
   const winners = ranked.filter(p => p.score === top && top > 0);
@@ -347,6 +343,23 @@ function endGame() {
   else speak("It's a tie!");
 }
 let lastGame = null;
+function teamKey(players) { return players.map(p => p.name.toLowerCase()).sort().join(" & "); }
+function endTeamRun() {
+  const runs = stats.teamRuns || (stats.teamRuns = {});
+  const k = teamKey(game.players);
+  const r = runs[k] || (runs[k] = { name: game.players.map(p => p.name).join(" & "), best: 0, runs: 0 });
+  game.prevBest = r.best;
+  r.runs++; r.best = Math.max(r.best, game.team);
+  stats.games++;
+  for (const p of game.players) { const sp = stats.players[p.name.toLowerCase()]; if (sp) sp.games++; }
+  store.set("stats", stats);
+  game.over = { winners: [], ranked: game.players.map(p => p.name) };
+  const finished = game;
+  game = null; saveGame();
+  lastGame = finished;
+  go("end");
+  speak(`Run over at ${finished.team}.` + (finished.team > finished.prevBest && finished.prevBest ? " New best!" : ""));
+}
 
 /* ---------- views ---------- */
 function tile(icon, name, sub, onclick) {
@@ -360,13 +373,13 @@ function vHome() {
     h("div", { class: "muted small", id: "offline-status" }, "Checking offline status…"),
     flash ? h("div", { class: "banner" }, flash) : null,
     game ? h("button", { class: "primary", onclick: () => { keepAwake(true); go("play"); if (game.current?.phase === "ask") startTimer(); } },
-      `▶ Continue trivia · ${game.players.map(p => p.name + " " + fmt(p.score)).join(" – ")}`) : null,
+      game.mode === "strikes" ? `▶ Continue 3 Strikes · run ${fmt(game.team || 0)}, ${game.strikes || 0} strike${game.strikes === 1 ? "" : "s"}` : `▶ Continue trivia · ${game.players.map(p => p.name + " " + fmt(p.score)).join(" – ")}`) : null,
     pg && pg.data ? h("button", { class: "primary", onclick: () => { keepAwake(true); go("g-play"); } },
       `▶ Continue ${GAMES[pg.id].name} · ${pg.id === "spectrum" ? "team " + pg.team : pg.players.map(p => p.name + " " + (pg.id === "ladder" || pg.id === "banker" ? money(p.score) : p.score)).join(" – ")}`) : null,
     h("h3", null, `Trivia · ${fmt(INDEX.total)} questions · ${fmt(totalSeen())} played`),
     h("div", { class: "tiles" },
       tile("🧠", "Trivia", "Head to head, draft or marathon", () => newTrivia(setup && setup.mode !== "strikes" ? setup.mode : "h2h")),
-      tile("⚾", "3 Strikes", "How long can you last?", () => newTrivia("strikes")),
+      tile("⚾", "3 Strikes", "Team streak. How far can you go?", () => newTrivia("strikes")),
       tile(GAMES.ladder.icon, GAMES.ladder.name, GAMES.ladder.short, () => openParty("ladder"))),
     h("h3", null, "Party games"),
     h("div", { class: "tiles" }, ["closest", "spectrum", "twenty", "banker"].map(id => tile(GAMES[id].icon, GAMES[id].name, GAMES[id].short, () => openParty(id)))),
@@ -430,12 +443,17 @@ function vSetup() {
 }
 
 function vScores() {
+  if (game.mode === "strikes") {
+    const best = ((stats.teamRuns || {})[teamKey(game.players)] || {}).best || 0;
+    return h("div", { class: "teamrun" },
+      h("div", null, h("div", { class: "muted small" }, "Team run" + (best ? ` · best ${fmt(best)}` : "")), h("div", { class: "pts" }, fmt(game.team))),
+      h("div", { class: "strikes big" }, [0, 1, 2].map(i => h("span", { class: i < game.strikes ? "on" : "" }, "✗"))),
+      h("div", { class: "who" }, game.players.map((p, i) => h("span", { class: i === game.turn ? "on" : "", style: `--pc:${p.color}` }, h("span", { class: "dot", style: `background:${p.color}` }), `${p.name} ${p.score}`))));
+  }
   return h("div", { class: "scores" }, game.players.map((p, i) =>
     h("div", { class: "score" + (i === game.turn ? " turn" : "") + (p.out ? " out" : ""), style: `--pc:${p.color}` },
       h("div", { class: "name" }, h("span", { class: "dot", style: `background:${p.color}` }), p.name),
-      h("div", { class: "pts" }, fmt(p.score), game.mode === "strikes" ? h("span", { class: "unit" }, " right") : null),
-      game.mode === "strikes" ? h("div", { class: "strikes" }, [0, 1, 2].map(i => h("span", { class: i < p.strikes ? "on" : "" }, "✗")),
-        p.out ? h("span", { class: "outtag" }, "OUT") : null) : null)));
+      h("div", { class: "pts" }, fmt(p.score), game.mode === "strikes" ? h("span", { class: "unit" }, " right") : null))));
 }
 
 function vPlay() {
@@ -495,7 +513,7 @@ function vPlay() {
       settings.answerStyle === "choices" ? h("button", { class: "small ghost", onclick: () => finish("wrong") }, "No steal, show answer") : null);
   } else if (cur.phase === "done") {
     const msg = game.mode === "strikes"
-      ? cur.result === "right" ? `Correct! ${p.score} for ${p.name}` : `${p.out ? `Three strikes, ${p.name} is out with ${p.score}` : `Strike ${cur.strike}`} · Answer: ${cur.a}`
+      ? cur.result === "right" ? `Correct! Run: ${game.team}` : `${game.strikes >= 3 ? `Three strikes. Run over at ${game.team}` : `Strike ${cur.strike}`} · Answer: ${cur.a}`
       : cur.result === "right" ? `Correct! +${POINTS[cur.d]} for ${p.name}`
       : cur.result === "stolen" ? `Stolen! +${POINTS[cur.d] / 2} for ${game.players[cur.stealer].name}`
       : `Answer: ${cur.a}`;
@@ -506,7 +524,7 @@ function vPlay() {
     hideQuestion(cur.id); e.target.textContent = "Hidden. You won't see it again."; e.target.disabled = true;
   } }, "🚩 Wrong or outdated? Hide this question") : null;
   const next = cur.phase === "done" ? h("div", { class: "footer-actions" },
-    h("button", { class: "primary", onclick: () => nextQuestion() }, game.idx + 1 >= total || (game.mode === "strikes" && game.players.every(x => x.out)) ? "See results" : "Next question")) : null;
+    h("button", { class: "primary", onclick: () => nextQuestion() }, game.idx + 1 >= total || (game.mode === "strikes" && game.strikes >= 3) ? "See results" : "Next question")) : null;
 
   return [header, prog, vScores(), flash ? h("div", { class: "banner" }, flash) : null, meta, qText, tools, body, feedback, hideBtn, next];
 }
@@ -553,11 +571,24 @@ function vEnd() {
     const e = Object.entries(p.cats).filter(([, v]) => v[1] >= 2).sort((a, b) => b[1][0] / b[1][1] - a[1][0] / a[1][1] || b[1][1] - a[1][1])[0];
     return e ? `${CAT[e[0]].icon} ${CAT[e[0]].name} ${e[1][0]}/${e[1][1]}` : "—";
   };
-  const solo = g.players.length === 1, unit = g.mode === "strikes" ? " right" : "";
+  if (g.mode === "strikes") {
+    const newBest = g.team > (g.prevBest || 0);
+    return [
+      h("div", { class: "confetti" }, newBest && g.prevBest ? "🎉" : "⚾"),
+      h("div", { class: "winner" }, `${fmt(g.team)} in a row`),
+      h("p", { class: "center muted" }, newBest && g.prevBest ? `New team best! Old best: ${fmt(g.prevBest)}.` : g.prevBest ? `Team best: ${fmt(g.prevBest)}` : "Your first run. That's the number to beat."),
+      h("div", { class: "card list" }, g.players.map(p => h("div", null,
+        h("span", null, h("span", { class: "dot", style: `background:${p.color}; margin-right:8px` }), p.name),
+        h("span", { class: "muted" }, `${p.right}/${p.asked} right · best: ${best(p)}`)))),
+      h("div", { class: "spacer" }),
+      h("button", { class: "primary", onclick: () => startGame() }, "Go again"),
+      h("button", { onclick: () => go("home") }, "Home"),
+    ];
+  }
+  const solo = g.players.length === 1, unit = "";
   return [
     h("div", { class: "confetti" }, solo ? "🏁" : w.length === 1 ? "🏆" : "🤝"),
     h("div", { class: "winner" }, solo ? `${fmt(g.players[0].score)}${unit || " points"}` : w.length === 1 ? `${w[0]} wins!` : "It's a tie!"),
-    g.mode === "strikes" ? h("p", { class: "muted center" }, "3 strikes · best runs: " + g.players.map(p => `${p.name} ${fmt((stats.players[p.name.toLowerCase()] || {}).bestRun || p.score)}`).join(" · ")) : null,
     h("div", { class: "card list" }, ranked.map(p => h("div", null,
       h("span", null, h("span", { class: "dot", style: `background:${p.color}; margin-right:8px` }), p.name),
       h("strong", null, fmt(p.score) + unit)))),
@@ -583,8 +614,10 @@ function vStats() {
         h("div", { class: "row" }, h("strong", { class: "grow" }, p.name), h("span", null, `${p.wins} wins`)),
         h("div", { class: "muted small" }, `${fmt(p.points || 0)} points · ${p.asked ? Math.round(p.right / p.asked * 100) : 0}% right (${fmt(p.right)}/${fmt(p.asked)})` +
           (best ? ` · best: ${CAT[best[0]].name} ${Math.round(best[1][0] / best[1][1] * 100)}%` : "") +
-          (p.bestRun ? ` · 3-strike best: ${p.bestRun}` : "")));
+          ""));
     })) : h("p", { class: "muted" }, "Play a game and your rivalry shows up here."),
+    stats.teamRuns && Object.keys(stats.teamRuns).length ? [h("h3", null, "⚾ 3 Strikes"), h("div", { class: "card list" },
+      Object.values(stats.teamRuns).sort((a, b) => b.best - a.best).map(r => h("div", null, h("span", null, r.name), h("span", { class: "muted" }, `best ${fmt(r.best)} in a row · ${r.runs} runs`))))] : null,
     vPartyStats(),
     h("h3", null, `Questions played · ${fmt(totalSeen())} of ${fmt(INDEX.total)}`),
     h("p", { class: "muted small" }, "New games pull unplayed questions first. A category starts over on its own once you've seen all of it."),

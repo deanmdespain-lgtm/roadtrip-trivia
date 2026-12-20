@@ -14,7 +14,7 @@ Play from the home-screen icon. On iPhone that also keeps your question history 
 
 - **Head to head:** take turns. Miss one, and the next player can steal it for half points.
 - **Category draft:** your opponent picks your category from three.
-- **3 strikes:** take turns with no steals. Every miss is a strike, three and you're out. Most right answers wins, and your best run is saved.
+- **3 strikes:** a team game. Take turns answering; three misses between you ends the run. Your best team streak is saved.
 - **Mile marker marathon:** an endless game you can pause and pick up later.
 - **Reading:** the phone reads questions aloud (so the driver never has to look), or a player reads them.
 - **Answers:** tap from multiple choice, or play open answer: say it, reveal, and mark who got it.

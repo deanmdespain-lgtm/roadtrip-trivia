@@ -164,3 +164,9 @@ select { font: inherit; font-size: 16px; color: var(--text); background: var(--c
 .board > div > div.gone { opacity: .22; text-decoration: line-through; }
 .offer { text-align: center; padding: 18px; border-radius: 18px; background: var(--card); border: 2px solid var(--accent); }
 .offer .amt { font-size: 44px; font-weight: 800; letter-spacing: -1px; }
+.teamrun { display: grid; grid-template-columns: 1fr auto; gap: 6px 10px; align-items: center; background: var(--card); border: 2px solid var(--accent); border-radius: 14px; padding: 10px 12px; }
+.teamrun .pts { font-size: 30px; font-weight: 800; }
+.strikes.big { font-size: 26px; gap: 6px; }
+.teamrun .who { grid-column: 1 / -1; display: flex; gap: 12px; flex-wrap: wrap; font-size: 13px; color: var(--muted); }
+.teamrun .who span { display: inline-flex; gap: 5px; align-items: center; }
+.teamrun .who span.on { color: var(--text); font-weight: 700; }
