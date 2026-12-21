@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d2a44"/>
+      <stop offset="0.62" stop-color="#3a2f5c"/>
+      <stop offset="1" stop-color="#e2694a"/>
+    </linearGradient>
+    <linearGradient id="sign" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd45e"/>
+      <stop offset="1" stop-color="#ffb81f"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#sky)"/>
+  <!-- road to the horizon -->
+  <path d="M150 512 L246 392 L266 392 L362 512 Z" fill="#141a26" opacity="0.9"/>
+  <path d="M253 410 h6 v14 h-6z M251 440 h10 v22 h-10z M249 482 h14 v30 h-14z" fill="#ffc53d" opacity="0.9"/>
+  <!-- diamond road sign -->
+  <g transform="translate(256 226) rotate(45)">
+    <rect x="-128" y="-128" width="256" height="256" rx="30" fill="#141a26" transform="translate(6 6)" opacity="0.35"/>
+    <rect x="-128" y="-128" width="256" height="256" rx="30" fill="url(#sign)"/>
+    <rect x="-112" y="-112" width="224" height="224" rx="20" fill="none" stroke="#141a26" stroke-width="10"/>
+  </g>
+  <!-- question mark, drawn as shapes so it never depends on a font -->
+  <path d="M212 186 a44 44 0 1 1 64 39 q-20 10 -20 34 v10" fill="none" stroke="#141a26" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="256" cy="313" r="20" fill="#141a26"/>
+</svg>

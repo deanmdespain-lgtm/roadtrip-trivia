@@ -21,7 +21,7 @@ self.addEventListener("activate", event => {
 });
 
 // Question packs: cache first. tools/build_data.py stamps CACHE with a hash of the data, so new questions arrive as one update.
-// App files: answer from cache at once, refresh it in the background so updates land on the next launch.
+// The page: network first. Other app files: answer from cache at once, refresh it in the background so updates land on the next launch.
 self.addEventListener("fetch", event => {
   const req = event.request;
   if (req.method !== "GET" || new URL(req.url).origin !== location.origin) return;
@@ -30,6 +30,15 @@ self.addEventListener("fetch", event => {
     const cached = await cache.match(req, { ignoreSearch: true });
     const isData = new URL(req.url).pathname.includes("/data/");
     const refresh = () => fetch(req).then(res => { if (res.ok) cache.put(req, res.clone()); return res; });
+    // The page itself: fresh from the network when there's signal (give up after 3 seconds), saved copy otherwise.
+    // That way a phone never adds the home-screen icon from an out-of-date page.
+    if (req.mode === "navigate") {
+      try {
+        return await Promise.race([refresh(), new Promise((_, no) => setTimeout(() => no(new Error("slow")), 3000))]);
+      } catch (e) {
+        return cached || (await cache.match("index.html")) || (await cache.match("./"));
+      }
+    }
     if (cached) {
       if (!isData) event.waitUntil(refresh().catch(() => {}));
       return cached;

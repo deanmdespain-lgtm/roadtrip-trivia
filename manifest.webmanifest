@@ -1,6 +1,6 @@
 {
   "name": "Road Trip Trivia",
-  "short_name": "Trivia",
+  "short_name": "Road Trip",
   "description": "Offline pass-and-play trivia for long drives.",
   "start_url": "./",
   "scope": "./",
