@@ -2,7 +2,7 @@
 (() => {
 "use strict";
 
-const VERSION = "1.3.0";
+const VERSION = "1.4.0";
 const COLORS = ["#4ea1ff", "#ff7eb6", "#ffc53d", "#3ecf8e", "#b18cff", "#ff8a4c"];
 const POINTS = { 1: 100, 2: 200, 3: 300 };
 const DIFF_NAME = { 1: "easy", 2: "medium", 3: "hard" };
@@ -69,7 +69,11 @@ function mount(...nodes) {
   const y = window.scrollY;
   $app.replaceChildren(...nodes.flat(Infinity).filter(Boolean));
   const idx = view.startsWith("g-") ? (pg ? `${pg.turn}.${pg.round}.${pg.data && pg.data.step}` : null) : game ? game.idx : null;
-  window.scrollTo(0, view === mountedView && idx === mountedIdx ? y : 0);
+  const same = view === mountedView && idx === mountedIdx;
+  window.scrollTo(0, same ? y : 0);
+  // slide in only for a new screen or question, not when the same screen redraws
+  $app.classList.remove("enter");
+  if (!same) { void $app.offsetWidth; $app.classList.add("enter"); }
   mountedView = view; mountedIdx = idx;
 }
 function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
@@ -367,17 +371,22 @@ function endTeamRun() {
 function tile(icon, name, sub, onclick) {
   return h("button", { class: "tile", onclick }, h("div", { class: "ti" }, icon), h("div", { class: "tn" }, name), h("div", { class: "td" }, sub));
 }
+function continueBtn(title, sub, onclick) {
+  return h("button", { class: "primary continue", onclick },
+    h("span", { class: "play" }, "▶"), h("span", { class: "grow" }, h("span", { class: "ct" }, "Continue " + title), h("span", { class: "cs" }, sub)));
+}
 function vHome() {
   const newTrivia = mode => { if (!setup) setup = defaultSetup(); setup.mode = mode; go("setup"); };
   return [
-    h("div", { class: "row" }, h("h1", { class: "grow" }, "Road trip games"),
-      h("button", { class: "small icon ghost", "aria-label": "Settings", onclick: () => go("settings") }, "⚙️")),
+    h("h1", null, "Road trip games"),
     h("div", { class: "muted small", id: "offline-status" }, "Checking offline status…"),
     flash ? h("div", { class: "banner" }, flash) : null,
-    game ? h("button", { class: "primary", onclick: () => { keepAwake(true); go("play"); if (game.current?.phase === "ask") startTimer(); } },
-      game.mode === "strikes" ? `▶ Continue 3 Strikes · run ${fmt(game.team || 0)}, ${game.strikes || 0} strike${game.strikes === 1 ? "" : "s"}` : `▶ Continue trivia · ${game.players.map(p => p.name + " " + fmt(p.score)).join(" – ")}`) : null,
-    pg && pg.data ? h("button", { class: "primary", onclick: () => { keepAwake(true); go("g-play"); } },
-      `▶ Continue ${GAMES[pg.id].name} · ${pg.id === "spectrum" ? "team " + pg.team : pg.players.map(p => p.name + " " + (pg.id === "ladder" || pg.id === "banker" ? money(p.score) : p.score)).join(" – ")}`) : null,
+    game ? continueBtn(game.mode === "strikes" ? "3 Strikes" : MODES[game.mode].name,
+      game.mode === "strikes" ? `Run of ${fmt(game.team || 0)} · ${game.strikes || 0} strike${game.strikes === 1 ? "" : "s"}` : game.players.map(p => `${p.name} ${fmt(p.score)}`).join("  ·  "),
+      () => { keepAwake(true); go("play"); if (game.current?.phase === "ask") startTimer(); }) : null,
+    pg && pg.data ? continueBtn(GAMES[pg.id].icon + " " + GAMES[pg.id].name,
+      pg.id === "spectrum" ? `Team score ${pg.team}` : pg.id === "ladder" || pg.id === "banker" ? `${partyTurn().name}'s turn` : pg.players.map(p => `${p.name} ${p.score}`).join("  ·  "),
+      () => { keepAwake(true); go("g-play"); }) : null,
     h("h3", null, `Trivia · ${fmt(INDEX.total)} questions · ${fmt(totalSeen())} played`),
     h("div", { class: "tiles" },
       tile("🧠", "Trivia", "Head to head, draft or marathon", () => newTrivia(setup && setup.mode !== "strikes" ? setup.mode : "h2h")),
@@ -417,8 +426,8 @@ function vSetup() {
       } }, "+ Add player") : null),
     h("h3", null, "Mode"),
     h("div", { class: "stack" }, Object.entries(MODES).map(([id, m]) =>
-      h("button", { "aria-pressed": String(s.mode === id), style: "text-align:left", onclick: () => { s.mode = id; render(); } },
-        h("div", null, m.name), h("div", { class: "small", style: "font-weight:400; opacity:.8; margin-top:2px" }, m.desc)))),
+      h("button", { class: "modebtn", "aria-pressed": String(s.mode === id), onclick: () => { s.mode = id; render(); } },
+        h("div", null, m.name), h("div", { class: "small desc" }, m.desc)))),
     !endless(s.mode) ? [h("h3", null, "Questions per player"),
       seg([[5, "5"], [10, "10"], [15, "15"], [20, "20"], [30, "30"]], s.perPlayer, v => { s.perPlayer = v; render(); })] : null,
     h("div", { class: "row" }, h("h3", { class: "grow" }, `Categories · ${on.size} of ${INDEX.categories.length}`),
@@ -450,7 +459,7 @@ function vScores() {
     return h("div", { class: "teamrun" },
       h("div", null, h("div", { class: "muted small" }, "Team run" + (best ? ` · best ${fmt(best)}` : "")), h("div", { class: "pts" }, fmt(game.team))),
       h("div", { class: "strikes big" }, [0, 1, 2].map(i => h("span", { class: i < game.strikes ? "on" : "" }, "✗"))),
-      h("div", { class: "who" }, game.players.map((p, i) => h("span", { class: i === game.turn ? "on" : "", style: `--pc:${p.color}` }, h("span", { class: "dot", style: `background:${p.color}` }), `${p.name} ${p.score}`))));
+      h("div", { class: "who" }, game.players.map((p, i) => h("span", { class: i === game.turn ? "on" : "", style: `--pc:${p.color}` }, h("span", { class: "dot", style: `background:${p.color}` }), p.name, h("b", null, String(p.score))))));
   }
   return h("div", { class: "scores" }, game.players.map((p, i) =>
     h("div", { class: "score" + (i === game.turn ? " turn" : "") + (p.out ? " out" : ""), style: `--pc:${p.color}` },
@@ -570,7 +579,7 @@ function vEnd() {
   const ranked = g.players.slice().sort((a, b) => b.score - a.score);
   const w = g.over.winners;
   const best = p => {
-    const e = Object.entries(p.cats).filter(([, v]) => v[1] >= 2).sort((a, b) => b[1][0] / b[1][1] - a[1][0] / a[1][1] || b[1][1] - a[1][1])[0];
+    const e = Object.entries(p.cats).filter(([, v]) => v[1] >= 2 && v[0] > 0).sort((a, b) => b[1][0] / b[1][1] - a[1][0] / a[1][1] || b[1][1] - a[1][1])[0];
     return e ? `${CAT[e[0]].icon} ${CAT[e[0]].name} ${e[1][0]}/${e[1][1]}` : "—";
   };
   if (g.mode === "strikes") {
@@ -619,7 +628,7 @@ function vStats() {
           ""));
     })) : h("p", { class: "muted" }, "Play a game and your rivalry shows up here."),
     stats.teamRuns && Object.keys(stats.teamRuns).length ? [h("h3", null, "⚾ 3 Strikes"), h("div", { class: "card list" },
-      Object.values(stats.teamRuns).sort((a, b) => b.best - a.best).map(r => h("div", null, h("span", null, r.name), h("span", { class: "muted" }, `best ${fmt(r.best)} in a row · ${r.runs} runs`))))] : null,
+      Object.values(stats.teamRuns).sort((a, b) => b.best - a.best).map(r => h("div", null, h("span", null, r.name), h("span", { class: "muted" }, `best ${fmt(r.best)} in a row · ${r.runs} run${r.runs === 1 ? "" : "s"}`))))] : null,
     vPartyStats(),
     h("h3", null, `Questions played · ${fmt(totalSeen())} of ${fmt(INDEX.total)}`),
     h("p", { class: "muted small" }, "New games pull unplayed questions first. A category starts over on its own once you've seen all of it."),
@@ -1083,9 +1092,9 @@ function vLadder() {
           d.life.fifty = false;
           d.removed = shuffle(c.options.filter(o => o !== c.a)).slice(0, 2);
           savePg(); render(); speak("Two wrong answers are gone. " + c.options.filter(o => !d.removed.includes(o)).join(", or "));
-        } }, "50:50"),
-        h("button", { class: "small", disabled: !d.life.ask, onclick: () => { d.life.ask = false; d.asking = true; savePg(); render(); speak(`Ask ${others_.length ? names(others_) : "the car"}.`); } }, "📣 Ask the car"),
-        h("button", { class: "small", disabled: !d.life.swap, onclick: () => { d.life.swap = false; ladderQuestion(); } }, "🔄 Swap")),
+        } }, h("span", { class: "li" }, "✂️"), "50:50"),
+        h("button", { class: "small", disabled: !d.life.ask, onclick: () => { d.life.ask = false; d.asking = true; savePg(); render(); speak(`Ask ${others_.length ? names(others_) : "the car"}.`); } }, h("span", { class: "li" }, "📣"), "Ask the car"),
+        h("button", { class: "small", disabled: !d.life.swap, onclick: () => { d.life.swap = false; ladderQuestion(); } }, h("span", { class: "li" }, "🔄"), "Swap")),
       have > 0 && h("button", { class: "ghost", onclick: () => {
         if (!confirm(`Walk away with ${money(have)}?`)) return;
         d.won = have; p.score = have; d.phase = "walked"; savePg(); render();
@@ -1223,7 +1232,7 @@ function vGPlay() {
     ? h("div", { class: "scores" }, h("div", { class: "score" }, h("div", { class: "name" }, "Team " + names(pg.players)), h("div", { class: "pts" }, String(pg.team))))
     : pg.players.length > 1 || !one ? h("div", { class: "scores" }, pg.players.map((p, i) => h("div", { class: "score" + (one && i === pg.round ? " turn" : ""), style: `--pc:${p.color}` },
         h("div", { class: "name" }, h("span", { class: "dot", style: `background:${p.color}` }), p.name),
-        h("div", { class: "pts" }, isMoney ? (i < pg.round || (i === pg.round && ["done", "wrong", "walked", "won"].includes(pg.data.phase)) ? money(p.score) : i === pg.round ? "…" : "–") : fmt(p.score))))) : null;
+        h("div", { class: "pts" }, isMoney ? (i < pg.round || (i === pg.round && ["done", "wrong", "walked", "won"].includes(pg.data.phase)) ? money(p.score) : h("span", { class: "wait" }, i === pg.round ? "playing" : "up next")) : fmt(p.score))))) : null;
   const body = { closest: vClosest, spectrum: vSpectrum, twenty: vTwenty, ladder: vLadder, banker: vBanker }[pg.id]();
   return [topbar(title, pause, end), !one ? h("div", { class: "progress" }, h("div", { style: `width:${Math.round(pg.round / pg.rounds * 100)}%` })) : null,
     scores, flash ? h("div", { class: "banner" }, flash) : null, body];
