@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
 """Build the game's question files from open sources and the themed packs.
 
-Usage: python3 tools/build_data.py --otqa DIR --opentdb FILE --packs DIR --out data
+Usage: python3 tools/build_data.py                  (uses sources/open.json and packs/)
+       python3 tools/build_data.py --otqa DIR --opentdb FILE   (rebuild from fresh downloads; also rewrites sources/open.json)
 
 Sources
   OpenTriviaQA  https://github.com/uberspot/OpenTriviaQA   CC BY-SA 4.0
   Open Trivia DB https://opentdb.com                        CC BY-SA 4.0
+  sources/open.json  the questions this build kept from those two, cleaned and deduplicated, so the game
+                     can be rebuilt without downloading them again
   packs/*.json  written for this project                    CC BY-SA 4.0
 
 Each output file data/<cat>.json is a list of [id, question, answer, [wrong...], difficulty].
@@ -121,11 +124,20 @@ def parse_otqa(path):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--otqa"); ap.add_argument("--opentdb"); ap.add_argument("--packs"); ap.add_argument("--out", default="data")
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    ap.add_argument("--otqa"); ap.add_argument("--opentdb")
+    ap.add_argument("--packs", default=os.path.join(root, "packs")); ap.add_argument("--out", default=os.path.join(root, "data"))
+    ap.add_argument("--open", default=os.path.join(root, "sources", "open.json"), help="saved open-source questions")
     a = ap.parse_args()
+    fresh = bool(a.otqa or a.opentdb)
+    if fresh and not (a.otqa and a.opentdb and os.path.isdir(a.otqa) and os.path.exists(a.opentdb)):
+        sys.exit("Give both --otqa (a folder) and --opentdb (a file), or neither to use " + a.open)
+    if not fresh and not os.path.exists(a.open):
+        sys.exit(f"No {a.open}. Without it this build would leave out every open-source question, so it stops here.")
     buckets = {c: [] for c in CATS}
     seen = set()
-    stats = {"otqa": 0, "opentdb": 0, "packs": 0, "rejected": 0, "dupes": 0}
+    stats = {"otqa": 0, "opentdb": 0, "saved": 0, "packs": 0, "rejected": 0, "dupes": 0}
+    opened = {c: [] for c in CATS}   # the open-source questions kept, in build order, for sources/open.json
 
     def add(cat, q, ans, wrong, d, src):
         q, ans = clean(q), clean(ans)
@@ -138,7 +150,9 @@ def main():
         seen.add(k)
         if len(wrong) == 1 and {ans.lower(), wrong[0].lower()} == {"true", "false"}:
             ans, wrong = ans.capitalize(), [wrong[0].capitalize()]
-        buckets[cat].append([qid(q + ans), q, ans, wrong, d])
+        item = [qid(q + ans), q, ans, wrong, d]
+        buckets[cat].append(item)
+        if src != "packs": opened[cat].append(item)
         stats[src] += 1
 
     # themed packs first, so they win any duplicate
@@ -148,13 +162,20 @@ def main():
             if cat not in CATS: continue
             for it in json.load(open(f)):
                 add(cat, it["q"], it["a"], it["w"], int(it.get("d", 2)), "packs")
-    if a.opentdb and os.path.exists(a.opentdb):
+    if not fresh:
+        # already cleaned when they were saved: only drop any that a pack now repeats
+        for cat, items in json.load(open(a.open)).items():
+            for item in items:
+                k = norm(item[1]) + "|" + norm(item[2])
+                if k in seen: stats["dupes"] += 1; continue
+                seen.add(k); buckets[cat].append(item); stats["saved"] += 1
+    if fresh:
         dmap = {"easy": 1, "medium": 2, "hard": 3}
         for it in json.load(open(a.opentdb)):
             cat = OPENTDB_MAP.get(it["category"])
             if not cat: continue
             add(cat, it["question"], it["correct_answer"], it["incorrect_answers"], dmap.get(it["difficulty"], 2), "opentdb")
-    if a.otqa:
+    if fresh:
         for f in sorted(glob.glob(os.path.join(a.otqa, "*.txt"))):
             src = os.path.splitext(os.path.basename(f))[0]
             cat = OTQA_MAP.get(src)
@@ -164,6 +185,9 @@ def main():
                 if len(wrong) != len(opts) - 1: continue
                 add(cat, q, ans, wrong, 2, "otqa")
 
+    if fresh:
+        os.makedirs(os.path.dirname(a.open), exist_ok=True)
+        json.dump({c: v for c, v in opened.items() if v}, open(a.open, "w"), ensure_ascii=False, separators=(",", ":"))
     os.makedirs(a.out, exist_ok=True)
     for f in glob.glob(os.path.join(a.out, "*.json")): os.remove(f)
     index = []

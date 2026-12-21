@@ -47,17 +47,25 @@ data/games/                     decks for Closest Wins, Spectrum, 20 Questions, 
 packs/                          original themed packs written for this project
 packs/games/                    source decks for the party games
 packs/expert/                   expert questions for the Money Ladder's top three rungs, one file per category
-tools/build_data.py             builds data/ from the sources
+sources/open.json               the questions kept from Open Trivia DB and OpenTriviaQA, already cleaned, so no downloads are needed
+tools/build_data.py             builds data/ from sources/open.json and packs/
 tools/build_games.py            checks the party-game decks and writes data/games/ (build_data.py runs it too)
 tools/build_expert.py           checks the expert questions and writes data/expert.json (build_data.py runs it too)
 ```
 
 Each question in `data/<category>.json` is `[id, question, answer, [wrong answers], difficulty]`.
 
-To rebuild the data:
+To rebuild the data after changing anything in `packs/`:
 
 ```bash
-python3 tools/build_data.py --otqa path/to/OpenTriviaQA/categories --opentdb opentdb.json --packs packs --out data
+python3 tools/build_data.py
+```
+
+It needs no downloads: it uses `sources/open.json`, and it stops rather than build without it. To start over from fresh copies of
+the two open sources instead (this also rewrites `sources/open.json`):
+
+```bash
+python3 tools/build_data.py --otqa path/to/OpenTriviaQA/categories --opentdb opentdb.json
 ```
 
 After changing only `packs/expert/`, `python3 tools/build_expert.py` is enough: it drops any question the game already has and leaves the other data alone.
