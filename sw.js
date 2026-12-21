@@ -1,6 +1,6 @@
 /* Saves every game, every question pack and party-game deck included, so it plays with no signal. */
 const CACHE = "rtt-63cfa3d11c";
-const SHELL = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest", "icons/icon.svg", "icons/icon-180.png", "icons/icon-512.png", "data/index.json"];
+const SHELL = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest", "icons/app.svg", "icons/app-180.png", "icons/app-512.png", "data/index.json"];
 
 self.addEventListener("install", event => {
   event.waitUntil((async () => {
