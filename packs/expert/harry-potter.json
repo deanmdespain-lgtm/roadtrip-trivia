@@ -1,0 +1,22 @@
+[
+{"q": "The K in J.K. Rowling's pen name was borrowed from her grandmother. What name does it stand for?", "a": "Kathleen", "w": ["Katherine", "Karen", "Kirsty"]},
+{"q": "Who composed the score for Goblet of Fire, the first Potter film not scored by John Williams?", "a": "Patrick Doyle", "w": ["Nicholas Hooper", "Alexandre Desplat", "James Newton Howard"]},
+{"q": "Rowling has said McGonagall was a 'hatstall'. Which two houses did the Sorting Hat weigh for her?", "a": "Gryffindor and Ravenclaw", "w": ["Gryffindor and Hufflepuff", "Gryffindor and Slytherin", "Ravenclaw and Hufflepuff"]},
+{"q": "In The Cursed Child, Delphi is revealed as the daughter of Voldemort and whom?", "a": "Bellatrix Lestrange", "w": ["Narcissa Malfoy", "Alecto Carrow", "Merope Gaunt"]},
+{"q": "The shredded skin of which snake is an ingredient in Polyjuice Potion?", "a": "Boomslang", "w": ["Black mamba", "Puff adder", "Taipan"]},
+{"q": "Quidditch Through the Ages was published under which fictional author's name?", "a": "Kennilworthy Whisp", "w": ["Bathilda Bagshot", "Adalbert Waffling", "Miranda Goshawk"]},
+{"q": "Which actor played the sixteen-year-old Tom Riddle in the Chamber of Secrets film?", "a": "Christian Coulson", "w": ["Jamie Campbell Bower", "Freddie Stroma", "Robert Pattinson"]},
+{"q": "How do students get into the Hufflepuff common room?", "a": "Tap a barrel in a set rhythm", "w": ["Tickle a pear in a painting", "Answer a riddle from a knocker", "Speak a password to a portrait"]},
+{"q": "Which charm did Hermione put on the fake Galleons that summoned Dumbledore's Army?", "a": "The Protean Charm", "w": ["The Fidelius Charm", "The Gemino Curse", "The Disillusionment Charm"]},
+{"q": "Which grey, cactus-like plant, a birthday present to Neville, sprays a foul liquid called Stinksap?", "a": "Mimbulus mimbletonia", "w": ["Snargaluff", "Venomous Tentacula", "Puffapod"]},
+{"q": "Dumbledore's Chocolate Frog card credits him with discovering the twelve uses of what?", "a": "Dragon's blood", "w": ["Unicorn hair", "Phoenix tears", "Mandrake root"]},
+{"q": "Rowling confirmed that Hermione's cat Crookshanks is part what magical creature?", "a": "Kneazle", "w": ["Crup", "Jarvey", "Puffskein"]},
+{"q": "The Golden Snitch was invented to replace which tiny bird, hunted nearly to extinction in early Quidditch?", "a": "The Golden Snidget", "w": ["The Augurey", "The Fwooper", "The Jobberknoll"]},
+{"q": "In which Beedle the Bard tale does a foolish king try to learn magic from a charlatan?", "a": "Babbitty Rabbitty and Her Cackling Stump", "w": ["The Fountain of Fair Fortune", "The Warlock's Hairy Heart", "The Wizard and the Hopping Pot"]},
+{"q": "Using the Prince's notes, which potion does Harry brew best in Slughorn's first class to win Felix Felicis?", "a": "The Draught of Living Death", "w": ["Amortentia", "The Draught of Peace", "The Elixir to Induce Euphoria"]},
+{"q": "Who is the author of Advanced Potion-Making, the textbook the Half-Blood Prince scribbled in?", "a": "Libatius Borage", "w": ["Arsenius Jigger", "Phyllida Spore", "Emeric Switch"]},
+{"q": "Who was Secret-Keeper for the Order of the Phoenix headquarters at Grimmauld Place?", "a": "Albus Dumbledore", "w": ["Sirius Black", "Alastor Moody", "Kingsley Shacklebolt"]},
+{"q": "Which Weasleys' Wizard Wheezes line of sweets makes you just ill enough to skip class?", "a": "Skiving Snackboxes", "w": ["Wonder Witch sweets", "Ton-Tongue Toffees", "Canary Creams"]},
+{"q": "At the start of the series, Ron uses a hand-me-down wand that belonged to which brother?", "a": "Charlie", "w": ["Bill", "Percy", "Fred"]},
+{"q": "Which actor played Professor Quirrell in the first Harry Potter film?", "a": "Ian Hart", "w": ["Toby Jones", "Mark Williams", "David Thewlis"]}
+]

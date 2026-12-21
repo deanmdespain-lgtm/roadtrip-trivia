@@ -1,0 +1,182 @@
+[
+ {
+  "q": "Linguists class Basque, spoken in Spain and France, as which kind of language?",
+  "a": "A language isolate",
+  "w": [
+   "A Celtic language",
+   "A Uralic language",
+   "A Romance language"
+  ]
+ },
+ {
+  "q": "Malagasy, the language of Madagascar, is most closely related to languages from where?",
+  "a": "Borneo",
+  "w": [
+   "East Africa",
+   "Southern India",
+   "Arabia"
+  ]
+ },
+ {
+  "q": "The kwanza is the currency of which African country?",
+  "a": "Angola",
+  "w": [
+   "Mozambique",
+   "Zambia",
+   "Malawi"
+  ]
+ },
+ {
+  "q": "The epic poem 'The Knight in the Panther's Skin' by Shota Rustaveli is a national treasure of which country?",
+  "a": "Georgia",
+  "w": [
+   "Armenia",
+   "Azerbaijan",
+   "Iran"
+  ]
+ },
+ {
+  "q": "Pato, a game played on horseback with a handled ball, is the national sport of which country?",
+  "a": "Argentina",
+  "w": [
+   "Uruguay",
+   "Chile",
+   "Paraguay"
+  ]
+ },
+ {
+  "q": "Nowruz, the Persian New Year, is celebrated on which occasion?",
+  "a": "The spring equinox",
+  "w": [
+   "The winter solstice",
+   "The first new moon of winter",
+   "The summer solstice"
+  ]
+ },
+ {
+  "q": "In the Japanese art of kintsugi, broken pottery is mended with lacquer mixed with what?",
+  "a": "Powdered gold",
+  "w": [
+   "Crushed pearl",
+   "Fine silver wire",
+   "Rice paste"
+  ]
+ },
+ {
+  "q": "The Storting is the national parliament of which country?",
+  "a": "Norway",
+  "w": [
+   "Denmark",
+   "Sweden",
+   "Finland"
+  ]
+ },
+ {
+  "q": "The name Swahili comes from an Arabic word meaning what?",
+  "a": "Coasts",
+  "w": [
+   "Traders",
+   "Islands",
+   "Neighbors"
+  ]
+ },
+ {
+  "q": "The gho, a knee-length robe tied with a belt, is the national dress for men in which country?",
+  "a": "Bhutan",
+  "w": [
+   "Nepal",
+   "Mongolia",
+   "Laos"
+  ]
+ },
+ {
+  "q": "Malayalam is the main language of which Indian state?",
+  "a": "Kerala",
+  "w": [
+   "Tamil Nadu",
+   "Karnataka",
+   "Andhra Pradesh"
+  ]
+ },
+ {
+  "q": "The Thaana script, written right to left, is used in which country?",
+  "a": "The Maldives",
+  "w": [
+   "Sri Lanka",
+   "Bangladesh",
+   "Myanmar"
+  ]
+ },
+ {
+  "q": "The tango was born along the Río de la Plata in Buenos Aires and which other city?",
+  "a": "Montevideo",
+  "w": [
+   "Asunción",
+   "Rosario",
+   "Porto Alegre"
+  ]
+ },
+ {
+  "q": "Which African country has English and French as its two official languages because of its colonial history?",
+  "a": "Cameroon",
+  "w": [
+   "Gabon",
+   "Ghana",
+   "Senegal"
+  ]
+ },
+ {
+  "q": "The Ainu are an Indigenous people native mainly to which country?",
+  "a": "Japan",
+  "w": [
+   "Korea",
+   "Mongolia",
+   "The Philippines"
+  ]
+ },
+ {
+  "q": "Saints Cyril and Methodius created which alphabet for the Slavic languages in the 800s?",
+  "a": "Glagolitic",
+  "w": [
+   "Cyrillic",
+   "Gothic",
+   "Runic"
+  ]
+ },
+ {
+  "q": "Korea's Hangul alphabet was created under which king in the 1440s?",
+  "a": "Sejong the Great",
+  "w": [
+   "Taejo of Joseon",
+   "Gwanggaeto the Great",
+   "Yeongjo"
+  ]
+ },
+ {
+  "q": "Unlike the other Nobel Prizes, the Nobel Peace Prize is presented in which city?",
+  "a": "Oslo",
+  "w": [
+   "Stockholm",
+   "Geneva",
+   "Copenhagen"
+  ]
+ },
+ {
+  "q": "The Kalevala, compiled by Elias Lönnrot from folk poetry, is the national epic of which country?",
+  "a": "Finland",
+  "w": [
+   "Estonia",
+   "Sweden",
+   "Norway"
+  ]
+ },
+ {
+  "q": "Romansh is one of the four national languages of which country?",
+  "a": "Switzerland",
+  "w": [
+   "Austria",
+   "Italy",
+   "Liechtenstein"
+  ]
+ }
+]

@@ -1,0 +1,173 @@
+[
+ {
+  "q": "In 1930, which amateur golfer won all four of that era's major championships in a single year?",
+  "a": "Bobby Jones",
+  "w": [
+   "Walter Hagen",
+   "Gene Sarazen",
+   "Francis Ouimet"
+  ]
+ },
+ {
+  "q": "Who won the first Formula One World Drivers' Championship in 1950?",
+  "a": "Giuseppe Farina",
+  "w": [
+   "Juan Manuel Fangio",
+   "Alberto Ascari",
+   "Luigi Fagioli"
+  ]
+ },
+ {
+  "q": "At the 1976 Olympics, on which apparatus did Nadia Comăneci score gymnastics' first perfect 10?",
+  "a": "Uneven bars",
+  "w": [
+   "Balance beam",
+   "Floor exercise",
+   "Vault"
+  ]
+ },
+ {
+  "q": "In 1983, which country's yacht ended the New York Yacht Club's 132-year hold on the America's Cup?",
+  "a": "Australia",
+  "w": [
+   "New Zealand",
+   "Great Britain",
+   "Italy"
+  ]
+ },
+ {
+  "q": "In hockey, what three things make up a Gordie Howe hat trick?",
+  "a": "A goal, an assist and a fight",
+  "w": [
+   "Three goals in one period",
+   "A goal, a fight and a penalty shot",
+   "A goal, an assist and a shutout"
+  ]
+ },
+ {
+  "q": "Who won the marathon at the first modern Olympics in Athens in 1896?",
+  "a": "Spyridon Louis",
+  "w": [
+   "Dorando Pietri",
+   "Emil Zátopek",
+   "Johnny Hayes"
+  ]
+ },
+ {
+  "q": "In baseball scoring, a six-four-three double play starts with a ball fielded by which position?",
+  "a": "Shortstop",
+  "w": [
+   "Second baseman",
+   "Third baseman",
+   "Pitcher"
+  ]
+ },
+ {
+  "q": "In the Tour de France, the white jersey with red polka dots marks which rider?",
+  "a": "The best climber",
+  "w": [
+   "The points leader",
+   "The best young rider",
+   "The overall leader"
+  ]
+ },
+ {
+  "q": "Who became the first Black world heavyweight boxing champion, in 1908?",
+  "a": "Jack Johnson",
+  "w": [
+   "Joe Louis",
+   "Jersey Joe Walcott",
+   "Sonny Liston"
+  ]
+ },
+ {
+  "q": "In darts, what is the highest score a player can check out with three darts?",
+  "a": "170",
+  "w": [
+   "180",
+   "167",
+   "160"
+  ]
+ },
+ {
+  "q": "Which country won the first Rugby World Cup in 1987?",
+  "a": "New Zealand",
+  "w": [
+   "Australia",
+   "France",
+   "South Africa"
+  ]
+ },
+ {
+  "q": "When Lord Stanley donated hockey's Stanley Cup in 1892, what office did he hold?",
+  "a": "Governor General of Canada",
+  "w": [
+   "Prime Minister of Canada",
+   "Mayor of Montreal",
+   "British Colonial Secretary"
+  ]
+ },
+ {
+  "q": "Who hit 1951's Shot Heard Round the World to win the pennant for the New York Giants?",
+  "a": "Bobby Thomson",
+  "w": [
+   "Ralph Branca",
+   "Willie Mays",
+   "Duke Snider"
+  ]
+ },
+ {
+  "q": "Which Ethiopian won the 1960 Olympic marathon in Rome running barefoot?",
+  "a": "Abebe Bikila",
+  "w": [
+   "Mamo Wolde",
+   "Miruts Yifter",
+   "Haile Gebrselassie"
+  ]
+ },
+ {
+  "q": "Ireland's Sam Maguire Cup is the top prize in which sport?",
+  "a": "Gaelic football",
+  "w": [
+   "Hurling",
+   "Rugby union",
+   "Camogie"
+  ]
+ },
+ {
+  "q": "In baseball, what is an immaculate inning?",
+  "a": "Three strikeouts on nine pitches",
+  "w": [
+   "Three outs on three pitches",
+   "A perfect inning with no baserunners",
+   "Striking out the side looking"
+  ]
+ },
+ {
+  "q": "Before it named a tennis stadium, Roland Garros was famous as what?",
+  "a": "A pioneering aviator",
+  "w": [
+   "A tennis champion",
+   "A French general",
+   "A resistance fighter"
+  ]
+ },
+ {
+  "q": "Which racehorse lost only one race in his career, to a horse named Upset?",
+  "a": "Man o' War",
+  "w": [
+   "Seabiscuit",
+   "Citation",
+   "War Admiral"
+  ]
+ },
+ {
+  "q": "The Thomas Cup is the world men's team championship in which sport?",
+  "a": "Badminton",
+  "w": [
+   "Table tennis",
+   "Squash",
+   "Volleyball"
+  ]
+ }
+]

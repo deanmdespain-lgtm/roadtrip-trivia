@@ -1,0 +1,182 @@
+[
+  {
+    "q": "Alexey Pajitnov created Tetris in 1984 while working at a computer center in which city?",
+    "a": "Moscow",
+    "w": [
+      "Leningrad",
+      "Kyiv",
+      "Novosibirsk"
+    ]
+  },
+  {
+    "q": "Which company made the Intellivision, the Atari 2600's big rival of the early 1980s?",
+    "a": "Mattel",
+    "w": [
+      "Coleco",
+      "Magnavox",
+      "Milton Bradley"
+    ]
+  },
+  {
+    "q": "Who designed the board game The Settlers of Catan?",
+    "a": "Klaus Teuber",
+    "w": [
+      "Reiner Knizia",
+      "Uwe Rosenberg",
+      "Wolfgang Kramer"
+    ]
+  },
+  {
+    "q": "Gary Gygax created Dungeons and Dragons with which fellow wargamer?",
+    "a": "Dave Arneson",
+    "w": [
+      "Ed Greenwood",
+      "Tracy Hickman",
+      "Jeff Perren"
+    ]
+  },
+  {
+    "q": "Who founded Atari in 1972 with Ted Dabney?",
+    "a": "Nolan Bushnell",
+    "w": [
+      "Ralph Baer",
+      "Steve Wozniak",
+      "Al Alcorn"
+    ]
+  },
+  {
+    "q": "Atari famously buried unsold E.T. game cartridges in a landfill in which state?",
+    "a": "New Mexico",
+    "w": [
+      "Nevada",
+      "Arizona",
+      "Texas"
+    ]
+  },
+  {
+    "q": "In the original British version of Cluedo, what is the murder victim's name?",
+    "a": "Doctor Black",
+    "w": [
+      "Colonel Mustard",
+      "Reverend Green",
+      "Professor Plum"
+    ]
+  },
+  {
+    "q": "Which id Software co-founder wrote the game engines behind Wolfenstein 3D, Doom and Quake?",
+    "a": "John Carmack",
+    "w": [
+      "John Romero",
+      "Tim Sweeney",
+      "Adrian Carmack"
+    ]
+  },
+  {
+    "q": "Which British studio developed the original Tomb Raider?",
+    "a": "Core Design",
+    "w": [
+      "Rare",
+      "Rocksteady",
+      "Psygnosis"
+    ]
+  },
+  {
+    "q": "Which studio developed GoldenEye 007 for the Nintendo 64?",
+    "a": "Rare",
+    "w": [
+      "Retro Studios",
+      "Factor 5",
+      "Midway"
+    ]
+  },
+  {
+    "q": "Tomohiro Nishikado created Space Invaders for which Japanese company?",
+    "a": "Taito",
+    "w": [
+      "Namco",
+      "Konami",
+      "Capcom"
+    ]
+  },
+  {
+    "q": "A standard full-size Go board has how many lines running in each direction?",
+    "a": "Nineteen",
+    "w": [
+      "Seventeen",
+      "Twenty-one",
+      "Fifteen"
+    ]
+  },
+  {
+    "q": "In which game is the polite phrase would you kindly revealed to be a hidden mind-control trigger?",
+    "a": "BioShock",
+    "w": [
+      "System Shock 2",
+      "Half-Life 2",
+      "Deus Ex"
+    ]
+  },
+  {
+    "q": "Which mathematician designed Magic: The Gathering?",
+    "a": "Richard Garfield",
+    "w": [
+      "Peter Adkison",
+      "Mark Rosewater",
+      "Steve Jackson"
+    ]
+  },
+  {
+    "q": "David Crane made the Atari 2600 hit Pitfall! for which company?",
+    "a": "Activision",
+    "w": [
+      "Atari",
+      "Imagic",
+      "Parker Brothers"
+    ]
+  },
+  {
+    "q": "Which 1984 space trading game by David Braben and Ian Bell pioneered open-ended 3D play on home computers?",
+    "a": "Elite",
+    "w": [
+      "Starflight",
+      "Wing Commander",
+      "Star Raiders"
+    ]
+  },
+  {
+    "q": "Who designed the train board game Ticket to Ride?",
+    "a": "Alan R. Moon",
+    "w": [
+      "Antoine Bauza",
+      "Bruno Cathala",
+      "Richard Borg"
+    ]
+  },
+  {
+    "q": "Which Scottish studio, later known as Rockstar North, developed Lemmings?",
+    "a": "DMA Design",
+    "w": [
+      "Bullfrog",
+      "Ocean Software",
+      "Rare"
+    ]
+  },
+  {
+    "q": "Who created the 1989 game Prince of Persia, basing its animation on footage of his younger brother?",
+    "a": "Jordan Mechner",
+    "w": [
+      "Éric Chahi",
+      "Richard Garriott",
+      "Sid Meier"
+    ]
+  },
+  {
+    "q": "The board game Trivial Pursuit was invented in 1979 in which country?",
+    "a": "Canada",
+    "w": [
+      "United States",
+      "United Kingdom",
+      "Australia"
+    ]
+  }
+]

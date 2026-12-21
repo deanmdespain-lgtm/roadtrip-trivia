@@ -1,0 +1,802 @@
+[
+ {
+  "t": "Jaws",
+  "y": 1975
+ },
+ {
+  "t": "Star Wars",
+  "y": 1977
+ },
+ {
+  "t": "The Godfather",
+  "y": 1972
+ },
+ {
+  "t": "The Godfather Part II",
+  "y": 1974
+ },
+ {
+  "t": "Rocky",
+  "y": 1976
+ },
+ {
+  "t": "Grease",
+  "y": 1978
+ },
+ {
+  "t": "Superman",
+  "y": 1978
+ },
+ {
+  "t": "Close Encounters of the Third Kind",
+  "y": 1977
+ },
+ {
+  "t": "Taxi Driver",
+  "y": 1976
+ },
+ {
+  "t": "Alien",
+  "y": 1979
+ },
+ {
+  "t": "Apocalypse Now",
+  "y": 1979
+ },
+ {
+  "t": "Kramer vs. Kramer",
+  "y": 1979
+ },
+ {
+  "t": "Annie Hall",
+  "y": 1977
+ },
+ {
+  "t": "Saturday Night Fever",
+  "y": 1977
+ },
+ {
+  "t": "One Flew Over the Cuckoo's Nest",
+  "y": 1975
+ },
+ {
+  "t": "The Sting",
+  "y": 1973
+ },
+ {
+  "t": "All the President's Men",
+  "y": 1976
+ },
+ {
+  "t": "National Lampoon's Animal House",
+  "y": 1978
+ },
+ {
+  "t": "Smokey and the Bandit",
+  "y": 1977
+ },
+ {
+  "t": "The Deer Hunter",
+  "y": 1978
+ },
+ {
+  "t": "The Empire Strikes Back",
+  "y": 1980
+ },
+ {
+  "t": "Raiders of the Lost Ark",
+  "y": 1981
+ },
+ {
+  "t": "E.T. the Extra-Terrestrial",
+  "y": 1982
+ },
+ {
+  "t": "Return of the Jedi",
+  "y": 1983
+ },
+ {
+  "t": "Ghostbusters",
+  "y": 1984
+ },
+ {
+  "t": "Back to the Future",
+  "y": 1985
+ },
+ {
+  "t": "The Breakfast Club",
+  "y": 1985
+ },
+ {
+  "t": "Top Gun",
+  "y": 1986
+ },
+ {
+  "t": "Ferris Bueller's Day Off",
+  "y": 1986
+ },
+ {
+  "t": "Dirty Dancing",
+  "y": 1987
+ },
+ {
+  "t": "Big",
+  "y": 1988
+ },
+ {
+  "t": "Rain Man",
+  "y": 1988
+ },
+ {
+  "t": "Die Hard",
+  "y": 1988
+ },
+ {
+  "t": "Who Framed Roger Rabbit",
+  "y": 1988
+ },
+ {
+  "t": "Indiana Jones and the Last Crusade",
+  "y": 1989
+ },
+ {
+  "t": "Batman",
+  "y": 1989
+ },
+ {
+  "t": "When Harry Met Sally...",
+  "y": 1989
+ },
+ {
+  "t": "Beetlejuice",
+  "y": 1988
+ },
+ {
+  "t": "The Princess Bride",
+  "y": 1987
+ },
+ {
+  "t": "Tootsie",
+  "y": 1982
+ },
+ {
+  "t": "Beverly Hills Cop",
+  "y": 1984
+ },
+ {
+  "t": "Coming to America",
+  "y": 1988
+ },
+ {
+  "t": "Lethal Weapon",
+  "y": 1987
+ },
+ {
+  "t": "Trading Places",
+  "y": 1983
+ },
+ {
+  "t": "Airplane!",
+  "y": 1980
+ },
+ {
+  "t": "Field of Dreams",
+  "y": 1989
+ },
+ {
+  "t": "Steel Magnolias",
+  "y": 1989
+ },
+ {
+  "t": "Dead Poets Society",
+  "y": 1989
+ },
+ {
+  "t": "The Karate Kid",
+  "y": 1984
+ },
+ {
+  "t": "Gremlins",
+  "y": 1984
+ },
+ {
+  "t": "Honey, I Shrunk the Kids",
+  "y": 1989
+ },
+ {
+  "t": "Stand by Me",
+  "y": 1986
+ },
+ {
+  "t": "Footloose",
+  "y": 1984
+ },
+ {
+  "t": "9 to 5",
+  "y": 1980
+ },
+ {
+  "t": "The Color Purple",
+  "y": 1985
+ },
+ {
+  "t": "Home Alone",
+  "y": 1990
+ },
+ {
+  "t": "Pretty Woman",
+  "y": 1990
+ },
+ {
+  "t": "Ghost",
+  "y": 1990
+ },
+ {
+  "t": "Goodfellas",
+  "y": 1990
+ },
+ {
+  "t": "The Silence of the Lambs",
+  "y": 1991
+ },
+ {
+  "t": "Thelma & Louise",
+  "y": 1991
+ },
+ {
+  "t": "Terminator 2: Judgment Day",
+  "y": 1991
+ },
+ {
+  "t": "A Few Good Men",
+  "y": 1992
+ },
+ {
+  "t": "Sister Act",
+  "y": 1992
+ },
+ {
+  "t": "Aladdin",
+  "y": 1992
+ },
+ {
+  "t": "Jurassic Park",
+  "y": 1993
+ },
+ {
+  "t": "Mrs. Doubtfire",
+  "y": 1993
+ },
+ {
+  "t": "Sleepless in Seattle",
+  "y": 1993
+ },
+ {
+  "t": "The Fugitive",
+  "y": 1993
+ },
+ {
+  "t": "Groundhog Day",
+  "y": 1993
+ },
+ {
+  "t": "Forrest Gump",
+  "y": 1994
+ },
+ {
+  "t": "The Lion King",
+  "y": 1994
+ },
+ {
+  "t": "Pulp Fiction",
+  "y": 1994
+ },
+ {
+  "t": "The Shawshank Redemption",
+  "y": 1994
+ },
+ {
+  "t": "Speed",
+  "y": 1994
+ },
+ {
+  "t": "Apollo 13",
+  "y": 1995
+ },
+ {
+  "t": "Toy Story",
+  "y": 1995
+ },
+ {
+  "t": "Heat",
+  "y": 1995
+ },
+ {
+  "t": "Clueless",
+  "y": 1995
+ },
+ {
+  "t": "Braveheart",
+  "y": 1995
+ },
+ {
+  "t": "Independence Day",
+  "y": 1996
+ },
+ {
+  "t": "Jerry Maguire",
+  "y": 1996
+ },
+ {
+  "t": "Mission: Impossible",
+  "y": 1996
+ },
+ {
+  "t": "Twister",
+  "y": 1996
+ },
+ {
+  "t": "Titanic",
+  "y": 1997
+ },
+ {
+  "t": "Men in Black",
+  "y": 1997
+ },
+ {
+  "t": "Good Will Hunting",
+  "y": 1997
+ },
+ {
+  "t": "My Best Friend's Wedding",
+  "y": 1997
+ },
+ {
+  "t": "Saving Private Ryan",
+  "y": 1998
+ },
+ {
+  "t": "There's Something About Mary",
+  "y": 1998
+ },
+ {
+  "t": "You've Got Mail",
+  "y": 1998
+ },
+ {
+  "t": "The Truman Show",
+  "y": 1998
+ },
+ {
+  "t": "Notting Hill",
+  "y": 1999
+ },
+ {
+  "t": "The Matrix",
+  "y": 1999
+ },
+ {
+  "t": "The Sixth Sense",
+  "y": 1999
+ },
+ {
+  "t": "The Green Mile",
+  "y": 1999
+ },
+ {
+  "t": "Jumanji",
+  "y": 1995
+ },
+ {
+  "t": "Gladiator",
+  "y": 2000
+ },
+ {
+  "t": "Cast Away",
+  "y": 2000
+ },
+ {
+  "t": "Meet the Parents",
+  "y": 2000
+ },
+ {
+  "t": "Ocean's Eleven",
+  "y": 2001
+ },
+ {
+  "t": "Shrek",
+  "y": 2001
+ },
+ {
+  "t": "Monsters, Inc.",
+  "y": 2001
+ },
+ {
+  "t": "Harry Potter and the Sorcerer's Stone",
+  "y": 2001
+ },
+ {
+  "t": "The Lord of the Rings: The Fellowship of the Ring",
+  "y": 2001
+ },
+ {
+  "t": "Legally Blonde",
+  "y": 2001
+ },
+ {
+  "t": "Spider-Man",
+  "y": 2002
+ },
+ {
+  "t": "Catch Me If You Can",
+  "y": 2002
+ },
+ {
+  "t": "The Bourne Identity",
+  "y": 2002
+ },
+ {
+  "t": "Finding Nemo",
+  "y": 2003
+ },
+ {
+  "t": "Pirates of the Caribbean: The Curse of the Black Pearl",
+  "y": 2003
+ },
+ {
+  "t": "Elf",
+  "y": 2003
+ },
+ {
+  "t": "Love Actually",
+  "y": 2003
+ },
+ {
+  "t": "School of Rock",
+  "y": 2003
+ },
+ {
+  "t": "How to Lose a Guy in 10 Days",
+  "y": 2003
+ },
+ {
+  "t": "Mean Girls",
+  "y": 2004
+ },
+ {
+  "t": "The Incredibles",
+  "y": 2004
+ },
+ {
+  "t": "Shrek 2",
+  "y": 2004
+ },
+ {
+  "t": "Anchorman: The Legend of Ron Burgundy",
+  "y": 2004
+ },
+ {
+  "t": "The Notebook",
+  "y": 2004
+ },
+ {
+  "t": "Mr. & Mrs. Smith",
+  "y": 2005
+ },
+ {
+  "t": "Wedding Crashers",
+  "y": 2005
+ },
+ {
+  "t": "Batman Begins",
+  "y": 2005
+ },
+ {
+  "t": "Charlie and the Chocolate Factory",
+  "y": 2005
+ },
+ {
+  "t": "The Devil Wears Prada",
+  "y": 2006
+ },
+ {
+  "t": "Casino Royale",
+  "y": 2006
+ },
+ {
+  "t": "The Departed",
+  "y": 2006
+ },
+ {
+  "t": "Night at the Museum",
+  "y": 2006
+ },
+ {
+  "t": "The Holiday",
+  "y": 2006
+ },
+ {
+  "t": "Enchanted",
+  "y": 2007
+ },
+ {
+  "t": "Iron Man",
+  "y": 2008
+ },
+ {
+  "t": "The Dark Knight",
+  "y": 2008
+ },
+ {
+  "t": "Mamma Mia!",
+  "y": 2008
+ },
+ {
+  "t": "Kung Fu Panda",
+  "y": 2008
+ },
+ {
+  "t": "The Hangover",
+  "y": 2009
+ },
+ {
+  "t": "Avatar",
+  "y": 2009
+ },
+ {
+  "t": "The Blind Side",
+  "y": 2009
+ },
+ {
+  "t": "Sherlock Holmes",
+  "y": 2009
+ },
+ {
+  "t": "The Proposal",
+  "y": 2009
+ },
+ {
+  "t": "Inception",
+  "y": 2010
+ },
+ {
+  "t": "Toy Story 3",
+  "y": 2010
+ },
+ {
+  "t": "The Social Network",
+  "y": 2010
+ },
+ {
+  "t": "Bridesmaids",
+  "y": 2011
+ },
+ {
+  "t": "Crazy, Stupid, Love.",
+  "y": 2011
+ },
+ {
+  "t": "The Help",
+  "y": 2011
+ },
+ {
+  "t": "The Avengers",
+  "y": 2012
+ },
+ {
+  "t": "The Hunger Games",
+  "y": 2012
+ },
+ {
+  "t": "Silver Linings Playbook",
+  "y": 2012
+ },
+ {
+  "t": "Skyfall",
+  "y": 2012
+ },
+ {
+  "t": "Les Misérables",
+  "y": 2012
+ },
+ {
+  "t": "The Wolf of Wall Street",
+  "y": 2013
+ },
+ {
+  "t": "Gravity",
+  "y": 2013
+ },
+ {
+  "t": "Frozen",
+  "y": 2013
+ },
+ {
+  "t": "Interstellar",
+  "y": 2014
+ },
+ {
+  "t": "Guardians of the Galaxy",
+  "y": 2014
+ },
+ {
+  "t": "The Grand Budapest Hotel",
+  "y": 2014
+ },
+ {
+  "t": "The Lego Movie",
+  "y": 2014
+ },
+ {
+  "t": "Captain America: The Winter Soldier",
+  "y": 2014
+ },
+ {
+  "t": "Mad Max: Fury Road",
+  "y": 2015
+ },
+ {
+  "t": "The Martian",
+  "y": 2015
+ },
+ {
+  "t": "Inside Out",
+  "y": 2015
+ },
+ {
+  "t": "Jurassic World",
+  "y": 2015
+ },
+ {
+  "t": "The Big Short",
+  "y": 2015
+ },
+ {
+  "t": "Star Wars: The Force Awakens",
+  "y": 2015
+ },
+ {
+  "t": "Zootopia",
+  "y": 2016
+ },
+ {
+  "t": "La La Land",
+  "y": 2016
+ },
+ {
+  "t": "Moana",
+  "y": 2016
+ },
+ {
+  "t": "Hidden Figures",
+  "y": 2016
+ },
+ {
+  "t": "Wonder Woman",
+  "y": 2017
+ },
+ {
+  "t": "The Greatest Showman",
+  "y": 2017
+ },
+ {
+  "t": "Jumanji: Welcome to the Jungle",
+  "y": 2017
+ },
+ {
+  "t": "Black Panther",
+  "y": 2018
+ },
+ {
+  "t": "A Star Is Born",
+  "y": 2018
+ },
+ {
+  "t": "Crazy Rich Asians",
+  "y": 2018
+ },
+ {
+  "t": "Avengers: Infinity War",
+  "y": 2018
+ },
+ {
+  "t": "Avengers: Endgame",
+  "y": 2019
+ },
+ {
+  "t": "Once Upon a Time in Hollywood",
+  "y": 2019
+ },
+ {
+  "t": "Knives Out",
+  "y": 2019
+ },
+ {
+  "t": "Little Women",
+  "y": 2019
+ },
+ {
+  "t": "Tenet",
+  "y": 2020
+ },
+ {
+  "t": "Don't Look Up",
+  "y": 2021
+ },
+ {
+  "t": "Dune",
+  "y": 2021
+ },
+ {
+  "t": "Free Guy",
+  "y": 2021
+ },
+ {
+  "t": "Spider-Man: No Way Home",
+  "y": 2021
+ },
+ {
+  "t": "No Time to Die",
+  "y": 2021
+ },
+ {
+  "t": "Top Gun: Maverick",
+  "y": 2022
+ },
+ {
+  "t": "Everything Everywhere All at Once",
+  "y": 2022
+ },
+ {
+  "t": "Glass Onion: A Knives Out Mystery",
+  "y": 2022
+ },
+ {
+  "t": "The Lost City",
+  "y": 2022
+ },
+ {
+  "t": "Avatar: The Way of Water",
+  "y": 2022
+ },
+ {
+  "t": "Barbie",
+  "y": 2023
+ },
+ {
+  "t": "Oppenheimer",
+  "y": 2023
+ },
+ {
+  "t": "Killers of the Flower Moon",
+  "y": 2023
+ },
+ {
+  "t": "Wonka",
+  "y": 2023
+ },
+ {
+  "t": "Dune: Part Two",
+  "y": 2024
+ },
+ {
+  "t": "Wicked",
+  "y": 2024
+ },
+ {
+  "t": "Inside Out 2",
+  "y": 2024
+ },
+ {
+  "t": "Deadpool & Wolverine",
+  "y": 2024
+ },
+ {
+  "t": "Gladiator II",
+  "y": 2024
+ },
+ {
+  "t": "The Fall Guy",
+  "y": 2024
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "q": "Which city was the leading member of the Hanseatic League, often called the Queen of the Hanse?",
+  "a": "Lübeck",
+  "w": [
+   "Hamburg",
+   "Bremen",
+   "Danzig"
+  ]
+ },
+ {
+  "q": "In 146 BC, the same year Rome destroyed Carthage, it also razed which Greek city?",
+  "a": "Corinth",
+  "w": [
+   "Syracuse",
+   "Athens",
+   "Thebes"
+  ]
+ },
+ {
+  "q": "Which king is usually regarded as the first king of all England, after taking York in 927?",
+  "a": "Athelstan",
+  "w": [
+   "Alfred the Great",
+   "Edward the Elder",
+   "Edgar the Peaceful"
+  ]
+ },
+ {
+  "q": "Which 1842 treaty ended the First Opium War and handed Hong Kong Island to Britain?",
+  "a": "The Treaty of Nanking",
+  "w": [
+   "The Treaty of Tientsin",
+   "The Convention of Peking",
+   "The Treaty of Shimonoseki"
+  ]
+ },
+ {
+  "q": "The stone city of Great Zimbabwe was built by ancestors of which people?",
+  "a": "The Shona",
+  "w": [
+   "The Zulu",
+   "The Ndebele",
+   "The Swahili"
+  ]
+ },
+ {
+  "q": "What was the capital of the Songhai Empire in West Africa?",
+  "a": "Gao",
+  "w": [
+   "Timbuktu",
+   "Djenné",
+   "Niani"
+  ]
+ },
+ {
+  "q": "Which 1453 battle, a French victory, is regarded as the end of the Hundred Years' War?",
+  "a": "Castillon",
+  "w": [
+   "Agincourt",
+   "Formigny",
+   "Poitiers"
+  ]
+ },
+ {
+  "q": "Which German king's coronation as emperor in 962 is often seen as the start of the Holy Roman Empire?",
+  "a": "Otto the First",
+  "w": [
+   "Henry the Fowler",
+   "Conrad the Second",
+   "Frederick Barbarossa"
+  ]
+ },
+ {
+  "q": "What was the capital city of the Hittite Empire?",
+  "a": "Hattusa",
+  "w": [
+   "Nineveh",
+   "Babylon",
+   "Ur"
+  ]
+ },
+ {
+  "q": "The Sicilian Vespers uprising of 1282 was a revolt against whose rule of Sicily?",
+  "a": "The French house of Anjou",
+  "w": [
+   "The Spanish house of Aragon",
+   "The Byzantine Empire",
+   "The Norman kings"
+  ]
+ },
+ {
+  "q": "Three Roman legions were destroyed in AD 9 at the Teutoburg Forest under which commander?",
+  "a": "Varus",
+  "w": [
+   "Germanicus",
+   "Drusus",
+   "Agrippa"
+  ]
+ },
+ {
+  "q": "In 1905, Japan destroyed Russia's Baltic Fleet at which naval battle?",
+  "a": "Tsushima",
+  "w": [
+   "Port Arthur",
+   "Chemulpo",
+   "The Yellow Sea"
+  ]
+ },
+ {
+  "q": "After Magellan was killed, who captained the ship Victoria home to finish the first voyage around the world?",
+  "a": "Juan Sebastián Elcano",
+  "w": [
+   "Antonio Pigafetta",
+   "Gonzalo Gómez de Espinosa",
+   "Duarte Barbosa"
+  ]
+ },
+ {
+  "q": "Robert Clive's victory at the Battle of Plassey in 1757 gave the British control of which region of India?",
+  "a": "Bengal",
+  "w": [
+   "Punjab",
+   "Mysore",
+   "Gujarat"
+  ]
+ },
+ {
+  "q": "The secret 1916 Sykes-Picot Agreement divided Ottoman lands between Britain and which country?",
+  "a": "France",
+  "w": [
+   "Italy",
+   "Greece",
+   "The United States"
+  ]
+ },
+ {
+  "q": "Which French king issued the Edict of Nantes in 1598, granting rights to Protestants?",
+  "a": "Henry the Fourth",
+  "w": [
+   "Louis the Thirteenth",
+   "Francis the First",
+   "Henry the Third"
+  ]
+ },
+ {
+  "q": "Admiral Zheng He led his great treasure fleets for which Chinese dynasty?",
+  "a": "The Ming",
+  "w": [
+   "The Song",
+   "The Yuan",
+   "The Qing"
+  ]
+ },
+ {
+  "q": "At the Battle of Manzikert in 1071, the Byzantine army was crushed by which people?",
+  "a": "The Seljuk Turks",
+  "w": [
+   "The Ottoman Turks",
+   "The Mongols",
+   "The Fatimids"
+  ]
+ },
+ {
+  "q": "Which 1713 treaty helped end the War of the Spanish Succession and gave Gibraltar to Britain?",
+  "a": "The Treaty of Utrecht",
+  "w": [
+   "The Treaty of Paris",
+   "The Treaty of Aix-la-Chapelle",
+   "The Treaty of Nijmegen"
+  ]
+ },
+ {
+  "q": "The Peace of Augsburg in 1555 let German princes choose between Catholicism and which faith?",
+  "a": "Lutheranism",
+  "w": [
+   "Calvinism",
+   "Anabaptism",
+   "Anglicanism"
+  ]
+ }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "q": "Which actor starred as Number Six in the 1967 British series The Prisoner?",
+    "a": "Patrick McGoohan",
+    "w": [
+      "Roger Moore",
+      "Patrick Macnee",
+      "Peter Wyngarde"
+    ]
+  },
+  {
+    "q": "In Twin Peaks, who is finally revealed as Laura Palmer's killer?",
+    "a": "Leland Palmer",
+    "w": [
+      "Ben Horne",
+      "Bobby Briggs",
+      "Leo Johnson"
+    ]
+  },
+  {
+    "q": "Before creating The Wire, David Simon worked as a police reporter for which newspaper?",
+    "a": "The Baltimore Sun",
+    "w": [
+      "The Washington Post",
+      "The Philadelphia Inquirer",
+      "The Boston Globe"
+    ]
+  },
+  {
+    "q": "Which future Star Wars director directed the Breaking Bad episode Fly, about a single fly in the lab?",
+    "a": "Rian Johnson",
+    "w": [
+      "J. J. Abrams",
+      "Gareth Edwards",
+      "Colin Trevorrow"
+    ]
+  },
+  {
+    "q": "Which Twilight Zone episode ends with the line, It's a cookbook?",
+    "a": "To Serve Man",
+    "w": [
+      "The Monsters Are Due on Maple Street",
+      "Eye of the Beholder",
+      "Nightmare at 20,000 Feet"
+    ]
+  },
+  {
+    "q": "What are the call letters of the Seattle radio station where Frasier Crane hosts his show?",
+    "a": "K A C L",
+    "w": [
+      "K S E A",
+      "K F R S",
+      "K C L A"
+    ]
+  },
+  {
+    "q": "In Northern Exposure, Dr. Joel Fleischman is sent to practice in which fictional Alaska town?",
+    "a": "Cicely",
+    "w": [
+      "Kenai Falls",
+      "Port Wellington",
+      "Glacier Bay"
+    ]
+  },
+  {
+    "q": "Which Metropolis cinematographer helped I Love Lucy develop its filmed three-camera setup?",
+    "a": "Karl Freund",
+    "w": [
+      "James Wong Howe",
+      "Joseph Ruttenberg",
+      "Lee Garmes"
+    ]
+  },
+  {
+    "q": "On Hill Street Blues, which character ended roll call with, Let's be careful out there?",
+    "a": "Sergeant Phil Esterhaus",
+    "w": [
+      "Captain Frank Furillo",
+      "Detective Mick Belker",
+      "Lieutenant Howard Hunter"
+    ]
+  },
+  {
+    "q": "The X-Files filmed its first five seasons in which city?",
+    "a": "Vancouver",
+    "w": [
+      "Toronto",
+      "Seattle",
+      "Portland"
+    ]
+  },
+  {
+    "q": "Which 1980s hospital drama ended by suggesting the whole series was imagined by a boy staring into a snow globe?",
+    "a": "St. Elsewhere",
+    "w": [
+      "Trapper John, M.D.",
+      "Chicago Hope",
+      "Medical Center"
+    ]
+  },
+  {
+    "q": "Which future blockbuster director directed Murder by the Book, the first episode of Columbo's regular series?",
+    "a": "Steven Spielberg",
+    "w": [
+      "George Lucas",
+      "Martin Scorsese",
+      "Brian De Palma"
+    ]
+  },
+  {
+    "q": "The American sitcom Sanford and Son was adapted from which British sitcom?",
+    "a": "Steptoe and Son",
+    "w": [
+      "Till Death Us Do Part",
+      "Man About the House",
+      "Are You Being Served?"
+    ]
+  },
+  {
+    "q": "Who was the first host of NBC's The Tonight Show, starting in 1954?",
+    "a": "Steve Allen",
+    "w": [
+      "Jack Paar",
+      "Johnny Carson",
+      "Ernie Kovacs"
+    ]
+  },
+  {
+    "q": "On The Larry Sanders Show, which actor played Larry's needy sidekick Hank Kingsley?",
+    "a": "Jeffrey Tambor",
+    "w": [
+      "Rip Torn",
+      "Bob Odenkirk",
+      "Jeremy Piven"
+    ]
+  },
+  {
+    "q": "Contestant Charles Van Doren was at the center of the 1950s scandal over which rigged quiz show?",
+    "a": "Twenty-One",
+    "w": [
+      "The Sixty-Four Thousand Dollar Question",
+      "Tic-Tac-Dough",
+      "What's My Line?"
+    ]
+  },
+  {
+    "q": "On The Rockford Files, private eye Jim Rockford lives in a trailer in which beach town?",
+    "a": "Malibu",
+    "w": [
+      "Venice",
+      "Santa Monica",
+      "Redondo Beach"
+    ]
+  },
+  {
+    "q": "Fred Rogers of Mister Rogers' Neighborhood was an ordained minister in which church?",
+    "a": "Presbyterian",
+    "w": [
+      "Methodist",
+      "Lutheran",
+      "Episcopal"
+    ]
+  },
+  {
+    "q": "The sketch show SCTV is built around a low-budget TV station in which fictional town?",
+    "a": "Melonville",
+    "w": [
+      "Shelbyville",
+      "Pawnee",
+      "Stars Hollow"
+    ]
+  },
+  {
+    "q": "Who was the original host of Jeopardy when it debuted in 1964?",
+    "a": "Art Fleming",
+    "w": [
+      "Merv Griffin",
+      "Bob Barker",
+      "Peter Marshall"
+    ]
+  }
+]

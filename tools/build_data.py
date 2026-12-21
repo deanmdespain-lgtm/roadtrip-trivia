@@ -186,6 +186,7 @@ def main():
         open(sw, "w").write(src)
     print(json.dumps(stats), "total", total)
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import build_games; sys.argv = [sys.argv[0], "--out", a.out]; build_games.main()
+    import build_expert; sys.argv = [sys.argv[0], "--out", a.out]; build_expert.main()
     for c in index: print(f'  {c["name"]:<26}{c["count"]:>6}')
 
 if __name__ == "__main__":

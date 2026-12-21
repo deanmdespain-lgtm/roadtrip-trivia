@@ -2,7 +2,7 @@
 (() => {
 "use strict";
 
-const VERSION = "1.2.0";
+const VERSION = "1.3.0";
 const COLORS = ["#4ea1ff", "#ff7eb6", "#ffc53d", "#3ecf8e", "#b18cff", "#ff8a4c"];
 const POINTS = { 1: 100, 2: 200, 3: 300 };
 const DIFF_NAME = { 1: "easy", 2: "medium", 3: "hard" };
@@ -121,7 +121,9 @@ function eligible(q) {
 }
 async function drawQuestion(cat) {
   const all = (await loadCat(cat)).filter(eligible);
-  const pool = all.length ? all : await loadCat(cat);
+  // too few at this difficulty: any difficulty, still minus hidden questions and true or false if that's off
+  const any = all.length ? all : (await loadCat(cat)).filter(q => !hidden.has(q[0]) && (settings.trueFalse || q[3].length > 1));
+  const pool = any.length ? any : await loadCat(cat);
   const s = seen[cat] || (seen[cat] = new Set());
   let fresh = pool.filter(q => !s.has(q[0]));
   if (!fresh.length) {
@@ -153,6 +155,8 @@ function speak(text, force) {
   synth.speak(u);
 }
 function stopSpeaking() { if (synth) synth.cancel(); }
+// iPhones only let a page talk once speech has started inside a tap, and the first question is read after it loads.
+if (synth) document.addEventListener("click", () => { const u = new SpeechSynthesisUtterance(" "); u.volume = 0; synth.speak(u); }, { once: true, capture: true });
 function questionSpeech(cur, player) {
   const choices = cur.options.length === 2 && /true|false/i.test(cur.options.join())
     ? "True or false?"
@@ -173,7 +177,7 @@ async function keepAwake(on) {
   } catch { /* not allowed right now */ }
 }
 document.addEventListener("visibilitychange", () => {
-  if (document.visibilityState === "visible" && (view === "play" || view === "g-play")) keepAwake(true);
+  if (document.visibilityState === "visible" && (view === "play" || view === "g-play" || view === "g-prompt")) keepAwake(true);
 });
 
 /* ---------- timer ---------- */
@@ -330,7 +334,6 @@ function endGame() {
     if (!sp) continue;
     sp.games++;
     if (winners.length === 1 && winners[0] === p && game.players.length > 1) sp.wins++;
-    if (game.mode === "strikes") sp.bestRun = Math.max(sp.bestRun || 0, p.score);
   }
   store.set("stats", stats);
   game.over = { winners: winners.map(w => w.name), ranked: ranked.map(p => p.name) };
@@ -338,8 +341,7 @@ function endGame() {
   game = null; saveGame();
   lastGame = finished;
   go("end");
-  if (finished.mode === "strikes" && finished.players.length === 1) speak(`Run over. ${fmt(top)} right.`);
-  else if (winners.length === 1) speak(`${winners[0].name} wins with ${fmt(top)} ${finished.mode === "strikes" ? "right" : "points"}!`);
+  if (winners.length === 1) speak(`${winners[0].name} wins with ${fmt(top)} points!`);
   else speak("It's a tie!");
 }
 let lastGame = null;
@@ -382,7 +384,7 @@ function vHome() {
       tile("⚾", "3 Strikes", "Team streak. How far can you go?", () => newTrivia("strikes")),
       tile(GAMES.ladder.icon, GAMES.ladder.name, GAMES.ladder.short, () => openParty("ladder"))),
     h("h3", null, "Party games"),
-    h("div", { class: "tiles" }, ["closest", "spectrum", "twenty", "banker"].map(id => tile(GAMES[id].icon, GAMES[id].name, GAMES[id].short, () => openParty(id)))),
+    h("div", { class: "tiles" }, ["closest", "spectrum", "twenty", "banker", "name-it", "movie-link"].map(id => tile(GAMES[id].icon, GAMES[id].name, GAMES[id].short, () => openParty(id)))),
     h("div", { class: "row" },
       h("button", { class: "grow", onclick: () => go("stats") }, "📊 Stats"),
       h("button", { class: "grow", onclick: () => go("settings") }, "⚙️ Settings")),
@@ -702,6 +704,10 @@ const GAMES = {
     how: ["One player holds the phone and sees a secret: an animal, person, character, place, thing, food or movie.", "Everyone else asks yes-or-no questions. Tap +1 for each one.", "Get it in N questions and you earn 21 − N points. Stump them all 20 and the holder gets 10.", "Hints are there if you're stuck. Each one costs a question."] },
   ladder: { name: "Money Ladder", icon: "💰", short: "Climb to $1,000,000", min: 1,
     how: ["15 multiple-choice questions, getting harder, from $100 up to $1,000,000.", "Clear $1,000 and $32,000 and that money is safe. Miss a question and you fall back to your last safe level.", "Walk away any time and keep what you've won.", "One time each: 50:50 removes two wrong answers, Ask the car lets you ask everyone, Swap trades the question for a new one.", "Each player gets a climb. Most money wins."] },
+  "name-it": { name: "Name It", icon: "🗣️", short: "Go around the car", prompt: true,
+    how: ["The phone gives a category, like pizza toppings or rock bands.", "Go around the car in order. Each person names one thing that fits, on a steady beat (clap twice between turns) or 5 to 10 seconds each.", "Stall, get it wrong or repeat something already said, and you're out for the round.", "Last one left wins and gets the next category."] },
+  "movie-link": { name: "Movie Link", icon: "🎞️", short: "Movie, actor, movie…", prompt: true,
+    how: ["The phone names a movie to start the chain.", "The next player names an actor in it. The player after that names a different movie with that actor, then a different actor from that movie, and so on.", "Nothing can be named twice in a round. Take 10 to 15 seconds a turn, and give the driver extra time in traffic.", "Freeze, run out of time, make a wrong link or repeat, and you're out. Last one left wins and starts the next round."] },
   banker: { name: "The Banker", icon: "💼", short: "Beat the banker's offer", min: 1,
     how: ["26 cases hide amounts from 1¢ to $1,000,000. Pick one to keep.", "Open the other cases a few at a time. After each round the banker offers to buy your case.", "Take the offer, or keep going and hope your case is big. At the end you can keep your case or swap it.", "Each player plays a game. Biggest take-home wins."] },
 };
@@ -726,7 +732,7 @@ async function loadDeck(id) {
   if (!GDATA[id]) GDATA[id] = await (await fetch("data/games/" + id + ".json")).json();
   return GDATA[id];
 }
-const deckKey = { closest: x => x.q, spectrum: x => x.join("|"), twenty: x => x.w };
+const deckKey = { closest: x => x.q, spectrum: x => x.join("|"), twenty: x => x.w, "name-it": x => x, "movie-link": x => x.t };
 async function drawDeck(id) {
   const deck = await loadDeck(id);
   const all = store.get("gseen", {});
@@ -738,25 +744,77 @@ async function drawDeck(id) {
   return x;
 }
 // A four-choice trivia question for the Money Ladder, by difficulty, with the same no-repeat memory as trivia.
-async function drawChoiceQ(d) {
-  for (let tries = 0; tries < 8; tries++) {
-    const cat = pick(INDEX.categories).id;
-    const pool = (await loadCat(cat)).filter(q => !hidden.has(q[0]) && q[3].length === 3);
+// When every category has run out at this difficulty, only those questions start over.
+function ladderQ(q, cat) { return { id: q[0], cat, q: q[1], a: q[2], options: shuffle([q[2], ...q[3]]), d: q[4] }; }
+async function drawChoiceQ(d, again) {
+  const pools = [];
+  for (const c of shuffle(INDEX.categories.map(c => c.id))) {
+    const pool = (await loadCat(c)).filter(q => !hidden.has(q[0]) && q[3].length === 3);
     const byD = pool.filter(q => q[4] === d);
     const use = byD.length >= 15 ? byD : pool;
-    const s = seen[cat] || (seen[cat] = new Set());
+    const s = seen[c] || (seen[c] = new Set());
     const fresh = use.filter(q => !s.has(q[0]));
-    if (!fresh.length) continue;
-    const q = pick(fresh);
-    s.add(q[0]); saveSeen();
-    return { id: q[0], cat, q: q[1], a: q[2], options: shuffle([q[2], ...q[3]]), d: q[4] };
+    if (fresh.length) {
+      const q = pick(fresh);
+      s.add(q[0]); saveSeen();
+      return ladderQ(q, c);
+    }
+    pools.push([s, use]);
   }
-  for (const k in seen) seen[k].clear();
-  return drawChoiceQ(d);
+  if (again) throw new Error("No four-choice questions to play");
+  for (const [s, use] of pools) for (const q of use) s.delete(q[0]);
+  return drawChoiceQ(d, true);
+}
+// The top three rungs use the expert set (data/expert.json). Falls back to hard questions if it isn't there.
+let EXPERT = null;
+async function drawExpertQ() {
+  if (!EXPERT) {
+    try { EXPERT = INDEX.expert ? await (await fetch("data/expert.json")).json() : []; } catch { EXPERT = []; }
+  }
+  const pool = EXPERT.filter(q => !hidden.has(q[0]));
+  if (!pool.length) return drawChoiceQ(3);
+  const s = seen.expert || (seen.expert = new Set());
+  let fresh = pool.filter(q => !s.has(q[0]));
+  if (!fresh.length) { s.clear(); fresh = pool; }
+  const q = pick(fresh);
+  s.add(q[0]); saveSeen();
+  return ladderQ(q, q[5]);
 }
 
 /* ---------- flow ---------- */
-function openParty(id) { gsetup = { id, rounds: GAMES[id].def }; if (!setup) setup = defaultSetup(); go("g-setup"); }
+function openParty(id) {
+  if (GAMES[id].prompt) return openPrompt(id);
+  gsetup = { id, rounds: GAMES[id].def }; if (!setup) setup = defaultSetup(); go("g-setup");
+}
+// Name It and Movie Link: the phone only gives the opening prompt, and the car plays the round out loud.
+let card = null;
+async function openPrompt(id) {
+  flash = "";
+  const x = await drawDeck(id);
+  card = { id, text: id === "movie-link" ? `${x.t} (${x.y})` : x };
+  keepAwake(true);
+  go("g-prompt");
+  speakPrompt();
+}
+function speakPrompt(force) {
+  const p = card;
+  speak(p.id === "movie-link" ? `Movie Link. The first movie is ${p.text.replace(/ \((\d{4})\)$/, ", from $1")}. Next player, name an actor in it.` : `Name It. The category is ${p.text}. Go around the car.`, force);
+}
+function vPrompt() {
+  if (!card) return vHome();
+  const G = GAMES[card.id];
+  return [
+    topbar(G.icon + " " + G.name, backBtn()),
+    flash ? h("div", { class: "banner" }, flash) : null,
+    h("p", { class: "muted center" }, card.id === "movie-link" ? "Start the chain with" : "The category is"),
+    h("div", { class: "answerbox" }, card.text),
+    h("div", { class: "row" }, h("button", { class: "small", onclick: () => speakPrompt(true) }, "🔊 Read it")),
+    h("details", { class: "card" }, h("summary", null, "How to play"), h("ul", { class: "how" }, G.how.map(t => h("li", null, t)))),
+    h("div", { class: "footer-actions" },
+      h("button", { class: "primary", onclick: () => openPrompt(card.id) }, card.id === "movie-link" ? "New movie" : "New category"),
+      h("button", { onclick: () => go("home") }, "Home")),
+  ];
+}
 async function startParty(id, rounds) {
   store.set("setup", setup);
   const players = setup.players.map(p => ({ name: p.name.trim(), color: p.color, score: 0 }));
@@ -978,7 +1036,7 @@ function ladderSpeech() {
 }
 async function ladderQuestion() {
   const d = pg.data;
-  d.cur = await drawChoiceQ(d.step < 5 ? 1 : d.step < 10 ? 2 : 3);
+  d.cur = d.step >= 12 ? await drawExpertQ() : await drawChoiceQ(d.step < 5 ? 1 : d.step < 10 ? 2 : 3);
   d.removed = []; d.sel = null; d.phase = "ask"; d.asking = false;
   savePg(); go("g-play"); speak(ladderSpeech());
 }
@@ -1014,7 +1072,7 @@ function vLadder() {
     return h("button", { class: cls, disabled: climbDone || d.removed.includes(o), onclick: () => { d.sel = o; d.phase = "confirm"; savePg(); render(); } },
       h("span", { class: "letter" }, "ABCD"[i]), d.removed.includes(o) ? "" : o);
   }));
-  const out = [ladder, h("div", { class: "qmeta" }, h("span", { class: "turnpill", style: `background:${p.color}` }, p.name), h("span", { class: "pill" }, CAT[c.cat].icon + " " + CAT[c.cat].name)),
+  const out = [ladder, h("div", { class: "qmeta" }, h("span", { class: "turnpill", style: `background:${p.color}` }, p.name), h("span", { class: "pill" }, CAT[c.cat].icon + " " + CAT[c.cat].name), c.d === 4 ? h("span", { class: "pill" }, "🔥 Expert") : null),
     h("div", { class: "question" + (c.q.length > 150 ? " long" : "") }, c.q),
     h("div", { class: "row" }, h("button", { class: "small", onclick: () => speak(ladderSpeech(), true) }, "🔊 Read it")), opts];
   if (d.phase === "ask") {
@@ -1206,7 +1264,7 @@ function vPartyStats() {
 }
 
 function render() {
-  const views = { home: vHome, setup: vSetup, play: vPlay, end: vEnd, stats: vStats, settings: vSettings, "g-setup": vGSetup, "g-play": vGPlay, "g-end": vGEnd };
+  const views = { home: vHome, setup: vSetup, play: vPlay, end: vEnd, stats: vStats, settings: vSettings, "g-setup": vGSetup, "g-play": vGPlay, "g-end": vGEnd, "g-prompt": vPrompt };
   mount((views[view] || vHome)());
   if (view !== "play") stopTimer();
   updateOfflineStatus();
@@ -1224,8 +1282,9 @@ async function updateOfflineStatus() {
       const c = await caches.open(k);
       for (const cat of INDEX.categories) if (await c.match("data/" + cat.id + ".json")) have++;
       for (const g of INDEX.games || []) if (await c.match("data/games/" + g + ".json")) have++;
+      if (INDEX.expert && await c.match("data/expert.json")) have++;
     }
-    const all = INDEX.categories.length + (INDEX.games || []).length;
+    const all = INDEX.categories.length + (INDEX.games || []).length + (INDEX.expert ? 1 : 0);
     el.textContent = have >= all ? "✓ All games saved for offline play. Airplane mode is fine." : `Saving for offline… ${have}/${all} packs`;
     if (have < all) setTimeout(updateOfflineStatus, 1500);
   } catch { el.textContent = ""; }

@@ -1,0 +1,182 @@
+[
+ {
+  "q": "Which river is the only outflow of Lake Baikal?",
+  "a": "The Angara",
+  "w": [
+   "The Selenga",
+   "The Lena",
+   "The Yenisei"
+  ]
+ },
+ {
+  "q": "Which strait separates the Indonesian islands of Java and Sumatra?",
+  "a": "The Sunda Strait",
+  "w": [
+   "The Lombok Strait",
+   "The Makassar Strait",
+   "The Bali Strait"
+  ]
+ },
+ {
+  "q": "The Okavango River ends in a vast inland delta in which country?",
+  "a": "Botswana",
+  "w": [
+   "Namibia",
+   "Zambia",
+   "Angola"
+  ]
+ },
+ {
+  "q": "The Blue Nile flows out of which lake?",
+  "a": "Lake Tana",
+  "w": [
+   "Lake Turkana",
+   "Lake Albert",
+   "Lake Chad"
+  ]
+ },
+ {
+  "q": "The farthest source of the Amazon River lies in which country?",
+  "a": "Peru",
+  "w": [
+   "Bolivia",
+   "Ecuador",
+   "Colombia"
+  ]
+ },
+ {
+  "q": "Emi Koussi, the highest peak in the Sahara, is in which country?",
+  "a": "Chad",
+  "w": [
+   "Niger",
+   "Libya",
+   "Algeria"
+  ]
+ },
+ {
+  "q": "In geography, what is a tombolo?",
+  "a": "A sand bar joining an island to land",
+  "w": [
+   "A steep volcanic plug",
+   "A pond left by melting ice",
+   "A ridge of glacial gravel"
+  ]
+ },
+ {
+  "q": "What is the name for a long, winding ridge of gravel left by a stream that flowed under a glacier?",
+  "a": "An esker",
+  "w": [
+   "A drumlin",
+   "A moraine",
+   "An arête"
+  ]
+ },
+ {
+  "q": "Which country is crossed by both the Equator and the Tropic of Capricorn?",
+  "a": "Brazil",
+  "w": [
+   "Indonesia",
+   "Kenya",
+   "Australia"
+  ]
+ },
+ {
+  "q": "Lake Assal, the lowest point in Africa, is in which country?",
+  "a": "Djibouti",
+  "w": [
+   "Eritrea",
+   "Ethiopia",
+   "Somalia"
+  ]
+ },
+ {
+  "q": "The remote Kerguelen Islands in the southern Indian Ocean belong to which country?",
+  "a": "France",
+  "w": [
+   "Australia",
+   "Norway",
+   "South Africa"
+  ]
+ },
+ {
+  "q": "The Ligurian Sea lies off which Italian port city?",
+  "a": "Genoa",
+  "w": [
+   "Naples",
+   "Venice",
+   "Bari"
+  ]
+ },
+ {
+  "q": "Jebel Toubkal, the highest peak of the Atlas Mountains, is in which country?",
+  "a": "Morocco",
+  "w": [
+   "Algeria",
+   "Tunisia",
+   "Libya"
+  ]
+ },
+ {
+  "q": "China's Taklamakan Desert fills most of which basin?",
+  "a": "The Tarim Basin",
+  "w": [
+   "The Junggar Basin",
+   "The Qaidam Basin",
+   "The Sichuan Basin"
+  ]
+ },
+ {
+  "q": "The Iron Gates gorge, on the border of Serbia and Romania, is on which river?",
+  "a": "The Danube",
+  "w": [
+   "The Sava",
+   "The Drava",
+   "The Tisza"
+  ]
+ },
+ {
+  "q": "The wildlife boundary between the islands of Bali and Lombok is named for which naturalist?",
+  "a": "Alfred Russel Wallace",
+  "w": [
+   "Charles Darwin",
+   "Joseph Hooker",
+   "Henry Walter Bates"
+  ]
+ },
+ {
+  "q": "Musala, in the Rila Mountains, is the highest peak in which country?",
+  "a": "Bulgaria",
+  "w": [
+   "Romania",
+   "Serbia",
+   "North Macedonia"
+  ]
+ },
+ {
+  "q": "Lake Toba, which fills the caldera of a supervolcano, is on which island?",
+  "a": "Sumatra",
+  "w": [
+   "Java",
+   "Borneo",
+   "Sulawesi"
+  ]
+ },
+ {
+  "q": "The Pripet Marshes, one of Europe's largest wetlands, span Belarus and which other country?",
+  "a": "Ukraine",
+  "w": [
+   "Latvia",
+   "Lithuania",
+   "Moldova"
+  ]
+ },
+ {
+  "q": "Which river flows through the city of Baghdad?",
+  "a": "The Tigris",
+  "w": [
+   "The Euphrates",
+   "The Karun",
+   "The Shatt al-Arab"
+  ]
+ }
+]

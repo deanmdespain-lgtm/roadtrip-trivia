@@ -37,7 +37,25 @@ def twenty(items):
         seen.add(x["w"].lower()); out.append({"c": x["c"], "w": x["w"].strip(), "h": [t.strip() for t in x["h"]]})
     return out
 
-DECKS = {"closest": (closest, ["closest-*.json"]), "spectrum": (spectrum, ["spectrum.json"]), "twenty": (twenty, ["twenty.json"])}
+def nameit(items):
+    out, seen = [], set()
+    for x in items:
+        x = x.strip(); assert x, items
+        if x.lower() in seen: continue
+        seen.add(x.lower()); out.append(x)
+    return out
+
+def movielink(items):
+    out, seen = [], set()
+    for x in items:
+        t, y = x["t"].strip(), x["y"]
+        assert t and isinstance(y, int) and 1900 < y < 2100, x
+        if t.lower() in seen: continue
+        seen.add(t.lower()); out.append({"t": t, "y": y})
+    return out
+
+DECKS = {"closest": (closest, ["closest-*.json"]), "spectrum": (spectrum, ["spectrum.json"]), "twenty": (twenty, ["twenty.json"]),
+         "name-it": (nameit, ["name-it.json"]), "movie-link": (movielink, ["movie-link.json"])}
 
 def main():
     ap = argparse.ArgumentParser()

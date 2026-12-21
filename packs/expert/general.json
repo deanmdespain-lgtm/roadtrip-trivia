@@ -1,0 +1,182 @@
+[
+ {
+  "q": "What is the name for the small dot over a lowercase i or j?",
+  "a": "Tittle",
+  "w": [
+   "Macron",
+   "Breve",
+   "Cedilla"
+  ]
+ },
+ {
+  "q": "In chess, what is the term for a position where any move a player makes will worsen their position?",
+  "a": "Zugzwang",
+  "w": [
+   "Zwischenzug",
+   "Fianchetto",
+   "En prise"
+  ]
+ },
+ {
+  "q": "Which cocktail is made with equal parts gin, Campari and sweet vermouth?",
+  "a": "Negroni",
+  "w": [
+   "Americano",
+   "Boulevardier",
+   "Martinez"
+  ]
+ },
+ {
+  "q": "In Texas hold 'em poker, what is the fifth and final community card called?",
+  "a": "The river",
+  "w": [
+   "The turn",
+   "The flop",
+   "The burn"
+  ]
+ },
+ {
+  "q": "Traditional Roquefort cheese is made from which animal's milk?",
+  "a": "Sheep",
+  "w": [
+   "Goat",
+   "Cow",
+   "Water buffalo"
+  ]
+ },
+ {
+  "q": "Before the euro, what was the currency of Spain?",
+  "a": "Peseta",
+  "w": [
+   "Escudo",
+   "Lira",
+   "Real"
+  ]
+ },
+ {
+  "q": "In old English measure, three barleycorns laid end to end made which unit?",
+  "a": "Inch",
+  "w": [
+   "Foot",
+   "Span",
+   "Palm"
+  ]
+ },
+ {
+  "q": "Horses are measured in hands. How many inches is one hand?",
+  "a": "Four",
+  "w": [
+   "Three",
+   "Five",
+   "Six"
+  ]
+ },
+ {
+  "q": "In golf, what is the name for a score of three under par on a single hole?",
+  "a": "Albatross",
+  "w": [
+   "Condor",
+   "Eagle",
+   "Birdie"
+  ]
+ },
+ {
+  "q": "Bobotie, a spiced minced-meat dish topped with baked egg, is a national dish of which country?",
+  "a": "South Africa",
+  "w": [
+   "Morocco",
+   "Ethiopia",
+   "Nigeria"
+  ]
+ },
+ {
+  "q": "In ten-pin bowling, what is the name for three strikes in a row?",
+  "a": "Turkey",
+  "w": [
+   "Hambone",
+   "Wild goose",
+   "Hat trick"
+  ]
+ },
+ {
+  "q": "The load line painted on a ship's hull, showing how deep it may safely sit, is named after which British MP?",
+  "a": "Samuel Plimsoll",
+  "w": [
+   "William Wilberforce",
+   "Robert Peel",
+   "Joseph Hume"
+  ]
+ },
+ {
+  "q": "In music, what does the marking pianissimo tell the player to do?",
+  "a": "Play very softly",
+  "w": [
+   "Play very loudly",
+   "Play very slowly",
+   "Play moderately softly"
+  ]
+ },
+ {
+  "q": "In water polo, how many players per team are in the water at once, counting the goalkeeper?",
+  "a": "Seven",
+  "w": [
+   "Six",
+   "Eight",
+   "Five"
+  ]
+ },
+ {
+  "q": "What is the rarely used name for the pound or hash key on a telephone keypad?",
+  "a": "Octothorpe",
+  "w": [
+   "Pilcrow",
+   "Asterisk",
+   "Interrobang"
+  ]
+ },
+ {
+  "q": "The Fosbury Flop, a backward-arching technique, changed which athletic event?",
+  "a": "High jump",
+  "w": [
+   "Pole vault",
+   "Long jump",
+   "Triple jump"
+  ]
+ },
+ {
+  "q": "What is the highest rank a sumo wrestler can reach?",
+  "a": "Yokozuna",
+  "w": [
+   "Ozeki",
+   "Sekiwake",
+   "Komusubi"
+  ]
+ },
+ {
+  "q": "In heraldry, what is the term for the color blue?",
+  "a": "Azure",
+  "w": [
+   "Gules",
+   "Vert",
+   "Sable"
+  ]
+ },
+ {
+  "q": "Brazil's national cocktail, the caipirinha, is made with which spirit?",
+  "a": "Cachaça",
+  "w": [
+   "Pisco",
+   "Mezcal",
+   "White rum"
+  ]
+ },
+ {
+  "q": "Which number is widely avoided in Japan because one way of saying it sounds like the word for death?",
+  "a": "Four",
+  "w": [
+   "Seven",
+   "Eight",
+   "Three"
+  ]
+ }
+]

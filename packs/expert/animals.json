@@ -1,0 +1,182 @@
+[
+ {
+  "q": "The axolotl, a salamander that keeps its gills as an adult, is native to lakes around which city?",
+  "a": "Mexico City",
+  "w": [
+   "Guatemala City",
+   "Lima",
+   "Bogotá"
+  ]
+ },
+ {
+  "q": "The numbat, a striped marsupial that eats termites, is the animal emblem of which Australian state?",
+  "a": "Western Australia",
+  "w": [
+   "South Australia",
+   "Queensland",
+   "New South Wales"
+  ]
+ },
+ {
+  "q": "The hoatzin, a leaf-eating bird that ferments its food in its crop, is the national bird of which country?",
+  "a": "Guyana",
+  "w": [
+   "Suriname",
+   "Belize",
+   "Venezuela"
+  ]
+ },
+ {
+  "q": "Beetles make up the largest order of insects. What is that order's scientific name?",
+  "a": "Coleoptera",
+  "w": [
+   "Lepidoptera",
+   "Hymenoptera",
+   "Diptera"
+  ]
+ },
+ {
+  "q": "A female ferret is called a jill. What is a male ferret called?",
+  "a": "Hob",
+  "w": [
+   "Jack",
+   "Buck",
+   "Tom"
+  ]
+ },
+ {
+  "q": "The Portuguese man o' war is not a jellyfish. It belongs to which group of colonial sea animals?",
+  "a": "Siphonophores",
+  "w": [
+   "Ctenophores",
+   "Tunicates",
+   "Bryozoans"
+  ]
+ },
+ {
+  "q": "A male swan is called a cob. What is a female swan called?",
+  "a": "Pen",
+  "w": [
+   "Hen",
+   "Jenny",
+   "Duck"
+  ]
+ },
+ {
+  "q": "Besides hyraxes, the elephant's closest living relatives are which sea mammals?",
+  "a": "Manatees and dugongs",
+  "w": [
+   "Seals and sea lions",
+   "Walruses and seals",
+   "Dolphins and porpoises"
+  ]
+ },
+ {
+  "q": "The golden poison frog, among the most toxic animals on Earth, is found in the wild only in which country?",
+  "a": "Colombia",
+  "w": [
+   "Brazil",
+   "Peru",
+   "Costa Rica"
+  ]
+ },
+ {
+  "q": "Which North American animal is the only surviving member of its family, Antilocapridae?",
+  "a": "Pronghorn",
+  "w": [
+   "Mountain goat",
+   "Bighorn sheep",
+   "Mule deer"
+  ]
+ },
+ {
+  "q": "Ambergris, once prized in perfume, forms in the digestive system of which animal?",
+  "a": "Sperm whale",
+  "w": [
+   "Humpback whale",
+   "Bowhead whale",
+   "Beluga whale"
+  ]
+ },
+ {
+  "q": "Most of the world's species of birds-of-paradise live on which island?",
+  "a": "New Guinea",
+  "w": [
+   "Borneo",
+   "Sumatra",
+   "Madagascar"
+  ]
+ },
+ {
+  "q": "Which is the only great ape native to Asia?",
+  "a": "Orangutan",
+  "w": [
+   "Gorilla",
+   "Chimpanzee",
+   "Bonobo"
+  ]
+ },
+ {
+  "q": "Which lizard is nicknamed the Jesus Christ lizard because it can run across the surface of water?",
+  "a": "Basilisk",
+  "w": [
+   "Frilled lizard",
+   "Green iguana",
+   "Chuckwalla"
+  ]
+ },
+ {
+  "q": "Which New Zealand bird is the world's only flightless parrot?",
+  "a": "Kakapo",
+  "w": [
+   "Kea",
+   "Kaka",
+   "Takahe"
+  ]
+ },
+ {
+  "q": "Which shark is best known for swimming far up freshwater rivers such as the Mississippi and the Amazon?",
+  "a": "Bull shark",
+  "w": [
+   "Tiger shark",
+   "Lemon shark",
+   "Blacktip shark"
+  ]
+ },
+ {
+  "q": "What is the only marsupial native to the United States and Canada?",
+  "a": "Virginia opossum",
+  "w": [
+   "Ringtail",
+   "Nine-banded armadillo",
+   "Raccoon"
+  ]
+ },
+ {
+  "q": "Which is the only snake known to build a nest for its eggs?",
+  "a": "King cobra",
+  "w": [
+   "Black mamba",
+   "Gaboon viper",
+   "Burmese python"
+  ]
+ },
+ {
+  "q": "Which Australian marsupial is famous for producing cube-shaped droppings?",
+  "a": "Wombat",
+  "w": [
+   "Koala",
+   "Quokka",
+   "Bilby"
+  ]
+ },
+ {
+  "q": "Which African mammal is the only living member of the order Tubulidentata?",
+  "a": "Aardvark",
+  "w": [
+   "Pangolin",
+   "Aardwolf",
+   "Rock hyrax"
+  ]
+ }
+]

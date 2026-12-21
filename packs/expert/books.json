@@ -1,0 +1,182 @@
+[
+ {
+  "q": "Who wrote the novel The Master and Margarita, in which the Devil visits Soviet Moscow?",
+  "a": "Mikhail Bulgakov",
+  "w": [
+   "Boris Pasternak",
+   "Nikolai Gogol",
+   "Vladimir Nabokov"
+  ]
+ },
+ {
+  "q": "In One Hundred Years of Solitude, what is the name of the town the Buendía family founds?",
+  "a": "Macondo",
+  "w": [
+   "Comala",
+   "Santa Teresa",
+   "Yoknapatawpha"
+  ]
+ },
+ {
+  "q": "Which Brontë wrote the novel The Tenant of Wildfell Hall?",
+  "a": "Anne",
+  "w": [
+   "Charlotte",
+   "Emily",
+   "Branwell"
+  ]
+ },
+ {
+  "q": "In Dante's Inferno, Satan chews three traitors in his mouths: Brutus, Cassius and who else?",
+  "a": "Judas Iscariot",
+  "w": [
+   "Pontius Pilate",
+   "Mordred",
+   "Ganelon"
+  ]
+ },
+ {
+  "q": "Wackford Squeers runs the cruel Dotheboys Hall school in which Charles Dickens novel?",
+  "a": "Nicholas Nickleby",
+  "w": [
+   "David Copperfield",
+   "Oliver Twist",
+   "Bleak House"
+  ]
+ },
+ {
+  "q": "In Aldous Huxley's Brave New World, what is the name of the drug citizens take to stay content?",
+  "a": "Soma",
+  "w": [
+   "Melange",
+   "Substance D",
+   "Nepenthe"
+  ]
+ },
+ {
+  "q": "What is the name of the proud warrior at the center of Chinua Achebe's Things Fall Apart?",
+  "a": "Okonkwo",
+  "w": [
+   "Obierika",
+   "Ikemefuna",
+   "Nwoye"
+  ]
+ },
+ {
+  "q": "Who wrote The Remains of the Day, narrated by an English butler named Stevens?",
+  "a": "Kazuo Ishiguro",
+  "w": [
+   "Ian McEwan",
+   "Julian Barnes",
+   "Salman Rushdie"
+  ]
+ },
+ {
+  "q": "Prince Myshkin, a kind man whom others see as naive, is the hero of which Dostoevsky novel?",
+  "a": "The Idiot",
+  "w": [
+   "Demons",
+   "The Brothers Karamazov",
+   "Crime and Punishment"
+  ]
+ },
+ {
+  "q": "In Wuthering Heights, which housekeeper tells most of the story to the tenant Mr. Lockwood?",
+  "a": "Nelly Dean",
+  "w": [
+   "Isabella Linton",
+   "Zillah",
+   "Frances Earnshaw"
+  ]
+ },
+ {
+  "q": "Who wrote The Monk, a scandalous Gothic novel published in 1796?",
+  "a": "Matthew Lewis",
+  "w": [
+   "Horace Walpole",
+   "Ann Radcliffe",
+   "William Beckford"
+  ]
+ },
+ {
+  "q": "In The Count of Monte Cristo, in which island fortress is Edmond Dantès imprisoned?",
+  "a": "Château d'If",
+  "w": [
+   "The Bastille",
+   "Mont Saint-Michel",
+   "Fort Boyard"
+  ]
+ },
+ {
+  "q": "In George Eliot's Middlemarch, whom does Dorothea Brooke marry first?",
+  "a": "Edward Casaubon",
+  "w": [
+   "Will Ladislaw",
+   "Tertius Lydgate",
+   "Fred Vincy"
+  ]
+ },
+ {
+  "q": "In which Shakespeare play does the famous stage direction 'Exit, pursued by a bear' appear?",
+  "a": "The Winter's Tale",
+  "w": [
+   "The Tempest",
+   "Cymbeline",
+   "As You Like It"
+  ]
+ },
+ {
+  "q": "In which novel did Agatha Christie's detective Hercule Poirot first appear?",
+  "a": "The Mysterious Affair at Styles",
+  "w": [
+   "The Murder on the Links",
+   "The Murder of Roger Ackroyd",
+   "Peril at End House"
+  ]
+ },
+ {
+  "q": "Who wrote the 1952 novel Invisible Man, whose narrator is never named?",
+  "a": "Ralph Ellison",
+  "w": [
+   "Richard Wright",
+   "James Baldwin",
+   "Langston Hughes"
+  ]
+ },
+ {
+  "q": "In George Orwell's Animal Farm, which pig, driven off the farm by Napoleon, stands for Leon Trotsky?",
+  "a": "Snowball",
+  "w": [
+   "Squealer",
+   "Old Major",
+   "Minimus"
+  ]
+ },
+ {
+  "q": "Which Jane Austen novel was published after her death, together with Persuasion?",
+  "a": "Northanger Abbey",
+  "w": [
+   "Mansfield Park",
+   "Emma",
+   "Sense and Sensibility"
+  ]
+ },
+ {
+  "q": "Who wrote The Name of the Rose, a murder mystery set in a medieval monastery?",
+  "a": "Umberto Eco",
+  "w": [
+   "Italo Calvino",
+   "Primo Levi",
+   "Alberto Moravia"
+  ]
+ },
+ {
+  "q": "In Pride and Prejudice, what is Mr. Darcy's first name?",
+  "a": "Fitzwilliam",
+  "w": [
+   "Frederick",
+   "Charles",
+   "Edmund"
+  ]
+ }
+]

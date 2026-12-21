@@ -25,11 +25,15 @@ Points: easy 100, medium 200, hard 300. A steal is worth half.
 
 ## More games
 
-- **Money Ladder:** 15 multiple-choice questions, getting harder, from $100 to $1,000,000, with safe levels at $1,000 and $32,000. Lifelines: 50:50, Ask the car, Swap. Walk away any time. Each player gets a climb.
+- **Money Ladder:** 15 multiple-choice questions, getting harder, from $100 to $1,000,000, with safe levels at $1,000 and $32,000. The top three rungs ($250K, $500K and $1M) come from a set of expert questions written for this game. Lifelines: 50:50, Ask the car, Swap. Walk away any time. Each player gets a climb.
 - **The Banker:** 26 cases from 1¢ to $1,000,000. Keep one, open the rest a few at a time, and take the banker's offer or keep going. Each player plays a game; biggest take-home wins.
 - **Closest Wins:** a question with a number for an answer. Closest guess scores, and within 5% is a 2-point bullseye.
 - **Spectrum:** a team game. The clue giver secretly sees a spot on a scale like Underrated ↔ Overrated and names something that sits there; the guesser places the needle.
 - **20 Questions:** one player gets a secret (animal, person, character, place, thing, food or movie) and the others get 20 yes-or-no questions, with hints if stuck.
+- **Name It:** the phone gives a category, like pizza toppings or rock bands. Go around the car naming one thing each, on a beat. Stall or repeat and you're out; last one left wins.
+- **Movie Link:** the phone names a starting movie. Players alternate an actor in it, then another movie with that actor, and so on, with no repeats. Freeze or break the chain and you're out.
+
+Name It and Movie Link only give the opening prompt; you play the round out loud.
 
 These are original games in familiar formats and aren't affiliated with any TV show.
 
@@ -39,11 +43,13 @@ These are original games in familiar formats and aren't affiliated with any TV s
 index.html, style.css, app.js   the game (plain JS, no build step)
 sw.js                           service worker that stores everything for offline use
 data/                           question packs, one JSON file per category
-data/games/                     decks for Closest Wins, Spectrum and 20 Questions
+data/games/                     decks for Closest Wins, Spectrum, 20 Questions, Name It and Movie Link
 packs/                          original themed packs written for this project
 packs/games/                    source decks for the party games
+packs/expert/                   expert questions for the Money Ladder's top three rungs, one file per category
 tools/build_data.py             builds data/ from the sources
 tools/build_games.py            checks the party-game decks and writes data/games/ (build_data.py runs it too)
+tools/build_expert.py           checks the expert questions and writes data/expert.json (build_data.py runs it too)
 ```
 
 Each question in `data/<category>.json` is `[id, question, answer, [wrong answers], difficulty]`.
@@ -53,6 +59,8 @@ To rebuild the data:
 ```bash
 python3 tools/build_data.py --otqa path/to/OpenTriviaQA/categories --opentdb opentdb.json --packs packs --out data
 ```
+
+After changing only `packs/expert/`, `python3 tools/build_expert.py` is enough: it drops any question the game already has and leaves the other data alone.
 
 The build also stamps `CACHE` in `sw.js` with a hash of the data, so installed phones download new packs on their next launch with a connection.
 
@@ -67,7 +75,7 @@ Questions come from:
 
 - [Open Trivia DB](https://opentdb.com), CC BY-SA 4.0
 - [OpenTriviaQA](https://github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0
-- Original party-game decks in `packs/games/` and original themed packs in `packs/` (Star Wars, Marvel, Harry Potter, Disney and Pixar, other fandoms, pop culture, USA road trip, Mountain West), written for this project
+- Original party-game decks in `packs/games/`, original expert questions in `packs/expert/`, and original themed packs in `packs/` (Star Wars, Marvel, Harry Potter, Disney and Pixar, other fandoms, pop culture, USA road trip, Mountain West), written for this project
 
 Questions were cleaned up and filtered, with duplicates removed. The question data is shared under
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The code is MIT licensed (see `LICENSE`).

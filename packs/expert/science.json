@@ -1,0 +1,182 @@
+[
+ {
+  "q": "Which metal has the highest melting point of any metal?",
+  "a": "Tungsten",
+  "w": [
+   "Rhenium",
+   "Osmium",
+   "Tantalum"
+  ]
+ },
+ {
+  "q": "The sinoatrial node, the heart's natural pacemaker, sits in the wall of which chamber?",
+  "a": "Right atrium",
+  "w": [
+   "Left atrium",
+   "Right ventricle",
+   "Left ventricle"
+  ]
+ },
+ {
+  "q": "Which physicist first proposed the neutrino, in a 1930 letter addressed to 'radioactive ladies and gentlemen'?",
+  "a": "Wolfgang Pauli",
+  "w": [
+   "Enrico Fermi",
+   "Paul Dirac",
+   "Niels Bohr"
+  ]
+ },
+ {
+  "q": "In the citric acid cycle, acetyl-CoA combines with which molecule to form citrate?",
+  "a": "Oxaloacetate",
+  "w": [
+   "Pyruvate",
+   "Succinate",
+   "Malate"
+  ]
+ },
+ {
+  "q": "The Chandrasekhar limit is the maximum mass that one kind of stellar remnant can have. Which kind?",
+  "a": "White dwarf",
+  "w": [
+   "Neutron star",
+   "Brown dwarf",
+   "Red giant"
+  ]
+ },
+ {
+  "q": "The Gutenberg discontinuity marks the boundary between which two layers of the Earth?",
+  "a": "The mantle and the outer core",
+  "w": [
+   "The crust and the mantle",
+   "The outer core and the inner core",
+   "The upper and lower mantle"
+  ]
+ },
+ {
+  "q": "During DNA replication, which enzyme unwinds the double helix by separating the two strands?",
+  "a": "Helicase",
+  "w": [
+   "Ligase",
+   "Primase",
+   "Polymerase"
+  ]
+ },
+ {
+  "q": "On the Mohs scale, which mineral has a hardness of nine, just below diamond?",
+  "a": "Corundum",
+  "w": [
+   "Topaz",
+   "Quartz",
+   "Beryl"
+  ]
+ },
+ {
+  "q": "Inside the cell nucleus, which structure is the main site where ribosomal RNA is made?",
+  "a": "Nucleolus",
+  "w": [
+   "Centrosome",
+   "Nuclear envelope",
+   "Chromatin"
+  ]
+ },
+ {
+  "q": "The radius of the event horizon of a non-rotating black hole is named after which astronomer?",
+  "a": "Karl Schwarzschild",
+  "w": [
+   "Roy Kerr",
+   "Subrahmanyan Chandrasekhar",
+   "Arthur Eddington"
+  ]
+ },
+ {
+  "q": "Which type of white blood cell is the most numerous in healthy human blood?",
+  "a": "Neutrophils",
+  "w": [
+   "Lymphocytes",
+   "Monocytes",
+   "Eosinophils"
+  ]
+ },
+ {
+  "q": "Christian Doppler, who described the Doppler effect, was a physicist from which country?",
+  "a": "Austria",
+  "w": [
+   "Germany",
+   "Switzerland",
+   "The Netherlands"
+  ]
+ },
+ {
+  "q": "Which American physicist measured the charge of a single electron with his oil-drop experiment?",
+  "a": "Robert Millikan",
+  "w": [
+   "Arthur Compton",
+   "Ernest Lawrence",
+   "Albert Michelson"
+  ]
+ },
+ {
+  "q": "In which layer of Earth's atmosphere do most meteors burn up?",
+  "a": "Mesosphere",
+  "w": [
+   "Stratosphere",
+   "Thermosphere",
+   "Troposphere"
+  ]
+ },
+ {
+  "q": "Of the six kinds, or flavors, of quark, which is by far the heaviest?",
+  "a": "Top",
+  "w": [
+   "Bottom",
+   "Charm",
+   "Strange"
+  ]
+ },
+ {
+  "q": "Which chemist first isolated potassium and sodium, using electrolysis, in 1807?",
+  "a": "Humphry Davy",
+  "w": [
+   "Michael Faraday",
+   "John Dalton",
+   "Joseph Priestley"
+  ]
+ },
+ {
+  "q": "The San Andreas Fault is the best-known example of which type of plate boundary?",
+  "a": "Transform",
+  "w": [
+   "Convergent",
+   "Divergent",
+   "Subduction"
+  ]
+ },
+ {
+  "q": "Which element has the highest electronegativity, pulling on shared electrons most strongly?",
+  "a": "Fluorine",
+  "w": [
+   "Oxygen",
+   "Chlorine",
+   "Nitrogen"
+  ]
+ },
+ {
+  "q": "Johannes Kepler worked out his laws of planetary motion using the careful observations of which Danish astronomer?",
+  "a": "Tycho Brahe",
+  "w": [
+   "Ole Rømer",
+   "Nicolaus Copernicus",
+   "Johannes Hevelius"
+  ]
+ },
+ {
+  "q": "Which planet takes longer to spin once on its axis than to complete one orbit of the Sun?",
+  "a": "Venus",
+  "w": [
+   "Jupiter",
+   "Uranus",
+   "Mars"
+  ]
+ }
+]

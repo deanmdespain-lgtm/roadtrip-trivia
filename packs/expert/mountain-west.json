@@ -1,0 +1,182 @@
+[
+ {
+  "q": "Glacier National Park's Going-to-the-Sun Road crosses the Continental Divide at which pass?",
+  "a": "Logan Pass",
+  "w": [
+   "Marias Pass",
+   "Rogers Pass",
+   "Lolo Pass"
+  ]
+ },
+ {
+  "q": "Idaho's Craters of the Moon lava fields lie on which broad volcanic region?",
+  "a": "The Snake River Plain",
+  "w": [
+   "The Columbia Plateau",
+   "The Owyhee Plateau",
+   "The Yellowstone Plateau"
+  ]
+ },
+ {
+  "q": "The 1945 Trinity atomic bomb test took place in which New Mexico desert basin?",
+  "a": "Jornada del Muerto",
+  "w": [
+   "Estancia Basin",
+   "San Luis Valley",
+   "Llano Estacado"
+  ]
+ },
+ {
+  "q": "Most of Arizona skips daylight saving time, but which tribal nation within it observes it?",
+  "a": "The Navajo Nation",
+  "w": [
+   "The Hopi Tribe",
+   "The Tohono O'odham Nation",
+   "The Gila River Indian Community"
+  ]
+ },
+ {
+  "q": "What is the largest cliff dwelling at Mesa Verde National Park?",
+  "a": "Cliff Palace",
+  "w": [
+   "Spruce Tree House",
+   "Balcony House",
+   "Long House"
+  ]
+ },
+ {
+  "q": "What is the highest peak in Wyoming?",
+  "a": "Gannett Peak",
+  "w": [
+   "Grand Teton",
+   "Cloud Peak",
+   "Fremont Peak"
+  ]
+ },
+ {
+  "q": "Which Spanish governor founded Santa Fe as the capital of New Mexico around 1610?",
+  "a": "Pedro de Peralta",
+  "w": [
+   "Juan de Oñate",
+   "Diego de Vargas",
+   "Francisco Vázquez de Coronado"
+  ]
+ },
+ {
+  "q": "New Mexico's Acoma Pueblo, built atop a high mesa, is nicknamed what?",
+  "a": "Sky City",
+  "w": [
+   "Cloud Town",
+   "Eagle Rock",
+   "Sun Mesa"
+  ]
+ },
+ {
+  "q": "Yellowstone's Old Faithful erupts in which geyser basin?",
+  "a": "Upper Geyser Basin",
+  "w": [
+   "Lower Geyser Basin",
+   "Norris Geyser Basin",
+   "Midway Geyser Basin"
+  ]
+ },
+ {
+  "q": "Colorado's Million Dollar Highway runs over the mountains between Silverton and which town?",
+  "a": "Ouray",
+  "w": [
+   "Telluride",
+   "Gunnison",
+   "Montrose"
+  ]
+ },
+ {
+  "q": "Where Wyoming's Continental Divide splits in two, it encloses a region with no outlet called what?",
+  "a": "The Great Divide Basin",
+  "w": [
+   "The Bighorn Basin",
+   "The Wind River Basin",
+   "The Powder River Basin"
+  ]
+ },
+ {
+  "q": "Colorado's Royal Gorge was carved by which river?",
+  "a": "The Arkansas River",
+  "w": [
+   "The Gunnison River",
+   "The South Platte River",
+   "The Colorado River"
+  ]
+ },
+ {
+  "q": "In 1925, who became the first woman to serve as governor of a US state, in Wyoming?",
+  "a": "Nellie Tayloe Ross",
+  "w": [
+   "Miriam Ferguson",
+   "Esther Morris",
+   "Jeannette Rankin"
+  ]
+ },
+ {
+  "q": "Which Arizona cliff dwelling, built by the Sinagua, was mistakenly named after an Aztec ruler?",
+  "a": "Montezuma Castle",
+  "w": [
+   "Tuzigoot",
+   "Walnut Canyon",
+   "Wupatki"
+  ]
+ },
+ {
+  "q": "Lewis and Clark first crossed the Continental Divide in 1805 at which pass on today's Montana-Idaho line?",
+  "a": "Lemhi Pass",
+  "w": [
+   "Lolo Pass",
+   "Marias Pass",
+   "Rogers Pass"
+  ]
+ },
+ {
+  "q": "New Mexico's Gila Cliff Dwellings were built by people of which ancient culture?",
+  "a": "The Mogollon",
+  "w": [
+   "The Hohokam",
+   "The Sinagua",
+   "The Fremont"
+  ]
+ },
+ {
+  "q": "Which city was the first capital of Arizona Territory, chosen in 1864?",
+  "a": "Prescott",
+  "w": [
+   "Tucson",
+   "Yuma",
+   "Tombstone"
+  ]
+ },
+ {
+  "q": "Before Salt Lake City, which town was chosen as the capital of Utah Territory in the 1850s?",
+  "a": "Fillmore",
+  "w": [
+   "Provo",
+   "Ogden",
+   "Manti"
+  ]
+ },
+ {
+  "q": "What is the largest great house at Chaco Canyon in New Mexico?",
+  "a": "Pueblo Bonito",
+  "w": [
+   "Chetro Ketl",
+   "Pueblo del Arroyo",
+   "Kin Kletso"
+  ]
+ },
+ {
+  "q": "What is the highest peak in Montana?",
+  "a": "Granite Peak",
+  "w": [
+   "Mount Cleveland",
+   "Crazy Peak",
+   "Electric Peak"
+  ]
+ }
+]

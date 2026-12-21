@@ -1,0 +1,182 @@
+[
+ {
+  "q": "Mount Magazine, at about 2,750 feet, is the highest point in which state?",
+  "a": "Arkansas",
+  "w": [
+   "Missouri",
+   "Oklahoma",
+   "Louisiana"
+  ]
+ },
+ {
+  "q": "Which town sits at the Upper Peninsula end of Michigan's Mackinac Bridge?",
+  "a": "St. Ignace",
+  "w": [
+   "Mackinaw City",
+   "Sault Ste. Marie",
+   "Escanaba"
+  ]
+ },
+ {
+  "q": "The Chesapeake Bay Bridge-Tunnel links the Virginia Beach area to which peninsula?",
+  "a": "The Delmarva Peninsula",
+  "w": [
+   "The Northern Neck",
+   "The Middle Peninsula",
+   "The Virginia Peninsula"
+  ]
+ },
+ {
+  "q": "The Natchez Trace Parkway runs from Natchez, Mississippi, to which city?",
+  "a": "Nashville",
+  "w": [
+   "Memphis",
+   "Knoxville",
+   "Birmingham"
+  ]
+ },
+ {
+  "q": "After Texas, which state has the most counties?",
+  "a": "Georgia",
+  "w": [
+   "Kentucky",
+   "Missouri",
+   "Kansas"
+  ]
+ },
+ {
+  "q": "The Erie Canal, opened in 1825, linked the Hudson River at Albany to Lake Erie at which city?",
+  "a": "Buffalo",
+  "w": [
+   "Rochester",
+   "Cleveland",
+   "Erie"
+  ]
+ },
+ {
+  "q": "Which architect designed St. Louis's Gateway Arch?",
+  "a": "Eero Saarinen",
+  "w": [
+   "I. M. Pei",
+   "Philip Johnson",
+   "Frank Lloyd Wright"
+  ]
+ },
+ {
+  "q": "Britton Hill, the lowest state high point in the country, is in which state?",
+  "a": "Florida",
+  "w": [
+   "Delaware",
+   "Louisiana",
+   "Mississippi"
+  ]
+ },
+ {
+  "q": "Who began carving the Crazy Horse Memorial in South Dakota in 1948?",
+  "a": "Korczak Ziolkowski",
+  "w": [
+   "Gutzon Borglum",
+   "Lincoln Borglum",
+   "Daniel Chester French"
+  ]
+ },
+ {
+  "q": "The Lake Pontchartrain Causeway runs from Metairie to which town on the north shore?",
+  "a": "Mandeville",
+  "w": [
+   "Slidell",
+   "Covington",
+   "Hammond"
+  ]
+ },
+ {
+  "q": "The lowest-numbered north-south interstates, such as I-5, are in which part of the country?",
+  "a": "The West",
+  "w": [
+   "The East",
+   "The Midwest",
+   "The South"
+  ]
+ },
+ {
+  "q": "Interstate 95's northern end is at the Canadian border in which Maine town?",
+  "a": "Houlton",
+  "w": [
+   "Bangor",
+   "Presque Isle",
+   "Calais"
+  ]
+ },
+ {
+  "q": "Cumberland Gap is near the point where Kentucky, Virginia and which other state meet?",
+  "a": "Tennessee",
+  "w": [
+   "West Virginia",
+   "North Carolina",
+   "Ohio"
+  ]
+ },
+ {
+  "q": "New Hampshire's Mount Washington is the highest peak of which mountain range?",
+  "a": "The White Mountains",
+  "w": [
+   "The Green Mountains",
+   "The Adirondacks",
+   "The Berkshires"
+  ]
+ },
+ {
+  "q": "Instead of counties, Alaska is divided into units called what?",
+  "a": "Boroughs",
+  "w": [
+   "Parishes",
+   "Districts",
+   "Townships"
+  ]
+ },
+ {
+  "q": "The National Road, the first highway built by the federal government, started in which Maryland city?",
+  "a": "Cumberland",
+  "w": [
+   "Hagerstown",
+   "Frederick",
+   "Baltimore"
+  ]
+ },
+ {
+  "q": "Thomas Jefferson once owned a famous natural rock arch called Natural Bridge in which state?",
+  "a": "Virginia",
+  "w": [
+   "Kentucky",
+   "West Virginia",
+   "Tennessee"
+  ]
+ },
+ {
+  "q": "Cuyahoga Valley National Park lies between Cleveland and which other Ohio city?",
+  "a": "Akron",
+  "w": [
+   "Canton",
+   "Youngstown",
+   "Toledo"
+  ]
+ },
+ {
+  "q": "Mount Marcy, in the Adirondacks, is the highest point in which state?",
+  "a": "New York",
+  "w": [
+   "Vermont",
+   "Pennsylvania",
+   "Massachusetts"
+  ]
+ },
+ {
+  "q": "Florida's Sunshine Skyway Bridge spans the mouth of which bay?",
+  "a": "Tampa Bay",
+  "w": [
+   "Biscayne Bay",
+   "Pensacola Bay",
+   "Apalachee Bay"
+  ]
+ }
+]

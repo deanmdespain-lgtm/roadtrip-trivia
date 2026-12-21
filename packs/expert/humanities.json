@@ -1,0 +1,182 @@
+[
+ {
+  "q": "Which Egyptian god of writing and wisdom is usually shown with the head of an ibis?",
+  "a": "Thoth",
+  "w": [
+   "Horus",
+   "Ptah",
+   "Khonsu"
+  ]
+ },
+ {
+  "q": "Who painted The Garden of Earthly Delights, the strange three-panel vision of paradise and hell?",
+  "a": "Hieronymus Bosch",
+  "w": [
+   "Pieter Bruegel the Elder",
+   "Jan van Eyck",
+   "Albrecht Dürer"
+  ]
+ },
+ {
+  "q": "Which philosopher asked us to design a just society from behind a 'veil of ignorance'?",
+  "a": "John Rawls",
+  "w": [
+   "Robert Nozick",
+   "John Stuart Mill",
+   "Thomas Hobbes"
+  ]
+ },
+ {
+  "q": "In Greek myth, who was the mother of the hero Perseus?",
+  "a": "Danaë",
+  "w": [
+   "Leda",
+   "Alcmene",
+   "Semele"
+  ]
+ },
+ {
+  "q": "Which architect designed the great dome of Florence Cathedral?",
+  "a": "Filippo Brunelleschi",
+  "w": [
+   "Leon Battista Alberti",
+   "Donato Bramante",
+   "Michelozzo"
+  ]
+ },
+ {
+  "q": "Plato's Allegory of the Cave appears in which of his works?",
+  "a": "The Republic",
+  "w": [
+   "The Symposium",
+   "The Phaedo",
+   "The Timaeus"
+  ]
+ },
+ {
+  "q": "Who painted The Ambassadors, the 1533 portrait with a distorted skull across the floor?",
+  "a": "Hans Holbein the Younger",
+  "w": [
+   "Albrecht Dürer",
+   "Lucas Cranach the Elder",
+   "Quentin Matsys"
+  ]
+ },
+ {
+  "q": "Which sculptor created The Ecstasy of Saint Teresa in a chapel in Rome?",
+  "a": "Gian Lorenzo Bernini",
+  "w": [
+   "Antonio Canova",
+   "Michelangelo",
+   "Donatello"
+  ]
+ },
+ {
+  "q": "Which Aztec god of war and the sun was the patron god of Tenochtitlan?",
+  "a": "Huitzilopochtli",
+  "w": [
+   "Tezcatlipoca",
+   "Tlaloc",
+   "Quetzalcoatl"
+  ]
+ },
+ {
+  "q": "Which French philosopher wrote Being and Nothingness?",
+  "a": "Jean-Paul Sartre",
+  "w": [
+   "Albert Camus",
+   "Maurice Merleau-Ponty",
+   "Simone de Beauvoir"
+  ]
+ },
+ {
+  "q": "Which Jewish holiday celebrates the rescue of the Jews of Persia, as told in the Book of Esther?",
+  "a": "Purim",
+  "w": [
+   "Sukkot",
+   "Shavuot",
+   "Hanukkah"
+  ]
+ },
+ {
+  "q": "The Islamic calendar counts its years from the Hijra, Muhammad's move from Mecca to which city?",
+  "a": "Medina",
+  "w": [
+   "Jerusalem",
+   "Taif",
+   "Damascus"
+  ]
+ },
+ {
+  "q": "Michelangelo Merisi, a Baroque master of dramatic light, is known by what name?",
+  "a": "Caravaggio",
+  "w": [
+   "Tintoretto",
+   "Correggio",
+   "Veronese"
+  ]
+ },
+ {
+  "q": "In Egyptian belief, a dead person's heart was weighed against the feather of which goddess?",
+  "a": "Maat",
+  "w": [
+   "Isis",
+   "Hathor",
+   "Nephthys"
+  ]
+ },
+ {
+  "q": "Which architect founded the Bauhaus school of design in 1919?",
+  "a": "Walter Gropius",
+  "w": [
+   "Ludwig Mies van der Rohe",
+   "Le Corbusier",
+   "Marcel Breuer"
+  ]
+ },
+ {
+  "q": "Who painted Liberty Leading the People, honoring the French revolution of 1830?",
+  "a": "Eugène Delacroix",
+  "w": [
+   "Théodore Géricault",
+   "Jacques-Louis David",
+   "Gustave Courbet"
+  ]
+ },
+ {
+  "q": "Which Greek philosopher founded the school in Athens known as the Lyceum?",
+  "a": "Aristotle",
+  "w": [
+   "Plato",
+   "Zeno of Citium",
+   "Epicurus"
+  ]
+ },
+ {
+  "q": "Which Chinese sage is traditionally named as the author of the Tao Te Ching?",
+  "a": "Laozi",
+  "w": [
+   "Confucius",
+   "Mencius",
+   "Zhuangzi"
+  ]
+ },
+ {
+  "q": "In Norse myth, which watchman of the gods will blow the Gjallarhorn to signal Ragnarök?",
+  "a": "Heimdall",
+  "w": [
+   "Tyr",
+   "Bragi",
+   "Vidar"
+  ]
+ },
+ {
+  "q": "Which painter completed the Ghent Altarpiece, a work traditionally said to have been begun by his brother Hubert?",
+  "a": "Jan van Eyck",
+  "w": [
+   "Rogier van der Weyden",
+   "Hans Memling",
+   "Robert Campin"
+  ]
+ }
+]

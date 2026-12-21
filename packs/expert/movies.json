@@ -1,0 +1,182 @@
+[
+ {
+  "q": "Akira Kurosawa's Throne of Blood moves which Shakespeare play to feudal Japan?",
+  "a": "Macbeth",
+  "w": [
+   "King Lear",
+   "Hamlet",
+   "Othello"
+  ]
+ },
+ {
+  "q": "Which cinematographer shot Citizen Kane, with its famous deep-focus photography?",
+  "a": "Gregg Toland",
+  "w": [
+   "James Wong Howe",
+   "Gordon Willis",
+   "Conrad Hall"
+  ]
+ },
+ {
+  "q": "Which composer scored both Lawrence of Arabia and Doctor Zhivago?",
+  "a": "Maurice Jarre",
+  "w": [
+   "Miklós Rózsa",
+   "Elmer Bernstein",
+   "Dimitri Tiomkin"
+  ]
+ },
+ {
+  "q": "Who directed the 1960 French New Wave film Breathless?",
+  "a": "Jean-Luc Godard",
+  "w": [
+   "François Truffaut",
+   "Éric Rohmer",
+   "Claude Chabrol"
+  ]
+ },
+ {
+  "q": "In Ingmar Bergman's The Seventh Seal, which actor plays the knight who challenges Death to chess?",
+  "a": "Max von Sydow",
+  "w": [
+   "Gunnar Björnstrand",
+   "Erland Josephson",
+   "Bengt Ekerot"
+  ]
+ },
+ {
+  "q": "Who directed On the Waterfront, starring Marlon Brando as dockworker Terry Malloy?",
+  "a": "Elia Kazan",
+  "w": [
+   "Fred Zinnemann",
+   "George Stevens",
+   "Billy Wilder"
+  ]
+ },
+ {
+  "q": "In Sunset Boulevard, which actor plays the screenwriter who narrates the story after being found dead in a pool?",
+  "a": "William Holden",
+  "w": [
+   "Montgomery Clift",
+   "Gregory Peck",
+   "Kirk Douglas"
+  ]
+ },
+ {
+  "q": "Which film did Stanley Kubrick release right after 2001: A Space Odyssey?",
+  "a": "A Clockwork Orange",
+  "w": [
+   "Barry Lyndon",
+   "The Shining",
+   "Dr. Strangelove"
+  ]
+ },
+ {
+  "q": "Lars von Trier launched the Dogme 95 filmmaking manifesto together with which fellow Danish director?",
+  "a": "Thomas Vinterberg",
+  "w": [
+   "Susanne Bier",
+   "Nicolas Winding Refn",
+   "Bille August"
+  ]
+ },
+ {
+  "q": "Who directed the 1966 film The Battle of Algiers?",
+  "a": "Gillo Pontecorvo",
+  "w": [
+   "Federico Fellini",
+   "Bernardo Bertolucci",
+   "Pier Paolo Pasolini"
+  ]
+ },
+ {
+  "q": "Which film opens Satyajit Ray's Apu Trilogy?",
+  "a": "Pather Panchali",
+  "w": [
+   "Aparajito",
+   "Apur Sansar",
+   "Charulata"
+  ]
+ },
+ {
+  "q": "For which film did Katharine Hepburn win her first Academy Award for Best Actress?",
+  "a": "Morning Glory",
+  "w": [
+   "The Philadelphia Story",
+   "Alice Adams",
+   "Stage Door"
+  ]
+ },
+ {
+  "q": "Who won the Oscar for writing the original screenplay of Chinatown?",
+  "a": "Robert Towne",
+  "w": [
+   "William Goldman",
+   "Paul Schrader",
+   "Paddy Chayefsky"
+  ]
+ },
+ {
+  "q": "The word paparazzi comes from a photographer character named Paparazzo in which Fellini film?",
+  "a": "La Dolce Vita",
+  "w": [
+   "Eight and a Half",
+   "La Strada",
+   "Amarcord"
+  ]
+ },
+ {
+  "q": "Carol Reed's The Third Man, with its famous zither score, is set in which postwar city?",
+  "a": "Vienna",
+  "w": [
+   "Berlin",
+   "Prague",
+   "Budapest"
+  ]
+ },
+ {
+  "q": "Which silent comedian starred as the locomotive engineer in the 1926 Civil War comedy The General?",
+  "a": "Buster Keaton",
+  "w": [
+   "Harold Lloyd",
+   "Charlie Chaplin",
+   "Harry Langdon"
+  ]
+ },
+ {
+  "q": "Which Alfred Hitchcock film was staged to look like a few long unbroken takes, with cuts hidden in close-ups?",
+  "a": "Rope",
+  "w": [
+   "Lifeboat",
+   "Dial M for Murder",
+   "Notorious"
+  ]
+ },
+ {
+  "q": "Who directed the Studio Ghibli film Grave of the Fireflies?",
+  "a": "Isao Takahata",
+  "w": [
+   "Hayao Miyazaki",
+   "Mamoru Oshii",
+   "Satoshi Kon"
+  ]
+ },
+ {
+  "q": "The Kuleshov effect, a famous film editing experiment, is named after a filmmaker from which country?",
+  "a": "Russia",
+  "w": [
+   "Poland",
+   "Germany",
+   "Hungary"
+  ]
+ },
+ {
+  "q": "Which composer scored Citizen Kane, Vertigo and Psycho?",
+  "a": "Bernard Herrmann",
+  "w": [
+   "Max Steiner",
+   "Franz Waxman",
+   "Alfred Newman"
+  ]
+ }
+]
