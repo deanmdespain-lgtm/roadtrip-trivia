@@ -2,7 +2,7 @@
 (() => {
 "use strict";
 
-const VERSION = "1.6.0";
+const VERSION = "1.7.0";
 const COLORS = ["#4ea1ff", "#ff7eb6", "#ffc53d", "#3ecf8e", "#b18cff", "#ff8a4c"];
 const POINTS = { 1: 100, 2: 200, 3: 300 };
 const DIFF_NAME = { 1: "easy", 2: "medium", 3: "hard" };
@@ -713,8 +713,8 @@ const GAMES = {
     how: ["One player holds the phone and sees a secret: an animal, person, character, place, thing, food or movie.", "Everyone else asks yes-or-no questions. Tap +1 for each one.", "Get it in N questions and you earn 21 − N points. Stump them all 20 and the holder gets 10.", "Hints are there if you're stuck. Each one costs a question."] },
   ladder: { name: "Money Ladder", icon: "💰", short: "Climb to $1,000,000", min: 1,
     how: ["15 multiple-choice questions, getting harder, from $100 up to $1,000,000.", "Clear $1,000 and $32,000 and that money is safe. Miss a question and you fall back to your last safe level.", "Walk away any time and keep what you've won.", "One time each: 50:50 removes two wrong answers, Ask the car lets you ask everyone, Swap trades the question for a new one.", "Each player gets a climb. Most money wins."] },
-  "great-minds": { name: "Great Minds", icon: "💭", short: "Think like the table", min: 2, rounds: [5, 10, 15, 20], def: 10, roundLabel: "Rounds",
-    how: ["You need paper and a pen each. Put the phone in the middle of the table.", "The phone asks a question with no right answer, like \"Name a breakfast food\". Everyone secretly writes one answer.", "When everyone's done, tap Flip and turn your papers over together.", "Everyone who wrote the most common answer scores a point (close enough counts, like \"pancake\" and \"pancakes\"). If there's no single most common answer, nobody scores. With two players, you both score when you match.", "Black sheep 🐑 (3+ players): if exactly one person wrote an answer nobody else did, tap them and they take the black sheep. It stays with them until someone else is the odd one out.", "Whoever holds the black sheep at the end can't win, even with the most points. Don't be clever: think like everyone else."] },
+  "great-minds": { name: "Great Minds", icon: "💭", short: "Think like the table", min: 2, rounds: [5, 10, 15], def: 10, roundLabel: "First to", firstTo: true,
+    how: ["You need paper and a pen each. Put the phone in the middle of the table.", "The phone asks a question with no right answer, like \"Name a breakfast food\". Everyone secretly writes one answer.", "When everyone's done, tap Flip and turn your papers over together.", "Everyone who wrote the most common answer scores a point (close enough counts, like \"pancake\" and \"pancakes\"). If there's no single most common answer, nobody scores. With two players, you both score when you match.", "Black sheep 🐑 (3+ players): if exactly one person wrote an answer nobody else did, tap them and they take the black sheep. It stays with them until someone else is the odd one out.", "First to the target score wins, but not while holding the black sheep: keep playing until someone without it gets there. A tie at the top plays on until it's broken. Don't be clever: think like everyone else."] },
   "name-it": { name: "Name It", icon: "🗣️", short: "Go around the car", prompt: true,
     how: ["The phone gives a category, like pizza toppings or rock bands.", "Go around the car in order. Each person names one thing that fits, on a steady beat (clap twice between turns) or 5 to 10 seconds each.", "Stall, get it wrong or repeat something already said, and you're out for the round.", "Last one left wins and gets the next category."] },
   "movie-link": { name: "Movie Link", icon: "🎞️", short: "Movie, actor, movie…", prompt: true,
@@ -836,8 +836,14 @@ async function startParty(id, rounds) {
 function nextRound() {
   stopSpeaking();
   pg.round++;
-  if (pg.round >= pg.rounds) return endParty();
+  if (GAMES[pg.id].firstTo ? reachedTarget() : pg.round >= pg.rounds) return endParty();
   ROUND[pg.id]();
+}
+// "First to N" games: over once one player not holding the black sheep leads alone at N or more.
+function reachedTarget() {
+  const can = pg.players.filter((p, i) => i !== pg.sheep || pg.players.length < 2);
+  const top = Math.max(...can.map(p => p.score));
+  return top >= pg.rounds && can.filter(p => p.score === top).length === 1;
 }
 function partyTurn() { return pg.players[pg.round % pg.players.length]; }
 const ROUND = {
@@ -1229,7 +1235,7 @@ function vBanker() {
 
 /* ---------- party views ---------- */
 function nextBtn(label) {
-  return h("div", { class: "footer-actions" }, h("button", { class: "primary", onclick: nextRound }, label || (pg.round + 1 >= pg.rounds ? "See results" : "Next round")));
+  return h("div", { class: "footer-actions" }, h("button", { class: "primary", onclick: nextRound }, label || ((GAMES[pg.id].firstTo ? reachedTarget() : pg.round + 1 >= pg.rounds) ? "See results" : "Next round")));
 }
 function playersEditor(s, err) {
   return h("div", { class: "stack" }, s.players.map((p, i) => h("div", { class: "player-row" },
@@ -1272,7 +1278,7 @@ function vGPlay() {
   const pause = h("button", { class: "small ghost", onclick: () => { stopSpeaking(); keepAwake(false); go("home"); } }, "‹ Pause");
   const end = h("button", { class: "small ghost", onclick: () => { if (confirm("End this game now?")) endParty(); } }, "End");
   const one = pg.id === "ladder" || pg.id === "banker";
-  const title = one ? `${G.icon} ${partyTurn().name}'s ${pg.id === "ladder" ? "climb" : "game"}` : `${G.icon} Round ${pg.round + 1} of ${pg.rounds}`;
+  const title = one ? `${G.icon} ${partyTurn().name}'s ${pg.id === "ladder" ? "climb" : "game"}` : G.firstTo ? `${G.icon} Round ${pg.round + 1} · first to ${pg.rounds}` : `${G.icon} Round ${pg.round + 1} of ${pg.rounds}`;
   const isMoney = one;
   const scores = pg.id === "spectrum"
     ? h("div", { class: "scores" }, h("div", { class: "score" }, h("div", { class: "name" }, "Team " + names(pg.players)), h("div", { class: "pts" }, String(pg.team))))
@@ -1280,7 +1286,7 @@ function vGPlay() {
         h("div", { class: "name" }, h("span", { class: "dot", style: `background:${p.color}` }), p.name, pg.sheep === i ? " 🐑" : ""),
         h("div", { class: "pts" }, isMoney ? (i < pg.round || (i === pg.round && ["done", "wrong", "walked", "won"].includes(pg.data.phase)) ? money(p.score) : h("span", { class: "wait" }, i === pg.round ? "playing" : "up next")) : fmt(p.score))))) : null;
   const body = { closest: vClosest, "great-minds": vGreatMinds, spectrum: vSpectrum, twenty: vTwenty, ladder: vLadder, banker: vBanker }[pg.id]();
-  return [topbar(title, pause, end), !one ? h("div", { class: "progress" }, h("div", { style: `width:${Math.round(pg.round / pg.rounds * 100)}%` })) : null,
+  return [topbar(title, pause, end), !one ? h("div", { class: "progress" }, h("div", { style: `width:${Math.min(100, Math.round((G.firstTo ? Math.max(...pg.players.map(p => p.score)) : pg.round) / pg.rounds * 100))}%` })) : null,
     scores, flash ? h("div", { class: "banner" }, flash) : null, body];
 }
 function vGEnd() {

@@ -30,7 +30,7 @@ Points: easy 100, medium 200, hard 300. A steal is worth half.
 - **Closest Wins:** a question with a number for an answer. Closest guess scores, and within 5% is a 2-point bullseye.
 - **Spectrum:** a team game. The clue giver secretly sees a spot on a scale like Underrated ↔ Overrated and names something that sits there; the guesser places the needle.
 - **20 Questions:** one player gets a secret (animal, person, character, place, thing, food or movie) and the others get 20 yes-or-no questions, with hints if stuck.
-- **Great Minds:** a table game with paper and pens. The phone asks a question with no right answer, like "Name a breakfast food". Everyone writes an answer secretly, then flips their paper together, and everyone who wrote the most common answer scores. A tie for most common scores nothing. With three or more players, the one person nobody matched takes the black sheep 🐑, and whoever holds it at the end can't win.
+- **Great Minds:** a table game with paper and pens. The phone asks a question with no right answer, like "Name a breakfast food". Everyone writes an answer secretly, then flips their paper together, and everyone who wrote the most common answer scores. Play first to 5, 10 or 15. A tie for most common scores nothing. With three or more players, the one person nobody matched takes the black sheep 🐑, and whoever holds it at the end can't win.
 - **Name It:** the phone gives a category, like pizza toppings or rock bands. Go around the car naming one thing each, on a beat. Stall or repeat and you're out; last one left wins.
 - **Movie Link:** the phone names a starting movie. Players alternate an actor in it, then another movie with that actor, and so on, with no repeats. Freeze or break the chain and you're out.
 
