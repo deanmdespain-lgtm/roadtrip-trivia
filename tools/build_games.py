@@ -55,7 +55,8 @@ def movielink(items):
     return out
 
 DECKS = {"closest": (closest, ["closest-*.json"]), "spectrum": (spectrum, ["spectrum.json"]), "twenty": (twenty, ["twenty.json"]),
-         "name-it": (nameit, ["name-it.json"]), "movie-link": (movielink, ["movie-link.json"])}
+         "name-it": (nameit, ["name-it.json"]), "movie-link": (movielink, ["movie-link.json"]),
+         "great-minds": (nameit, ["great-minds*.json"])}
 
 def main():
     ap = argparse.ArgumentParser()

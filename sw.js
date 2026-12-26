@@ -1,5 +1,5 @@
 /* Saves every game, every question pack and party-game deck included, so it plays with no signal. */
-const CACHE = "rtt-63cfa3d11c";
+const CACHE = "rtt-a770a8b1c6";
 const SHELL = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest", "icons/app.svg", "icons/app-180.png", "icons/app-512.png", "data/index.json"];
 
 self.addEventListener("install", event => {

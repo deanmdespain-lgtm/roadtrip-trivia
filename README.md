@@ -30,6 +30,7 @@ Points: easy 100, medium 200, hard 300. A steal is worth half.
 - **Closest Wins:** a question with a number for an answer. Closest guess scores, and within 5% is a 2-point bullseye.
 - **Spectrum:** a team game. The clue giver secretly sees a spot on a scale like Underrated ↔ Overrated and names something that sits there; the guesser places the needle.
 - **20 Questions:** one player gets a secret (animal, person, character, place, thing, food or movie) and the others get 20 yes-or-no questions, with hints if stuck.
+- **Great Minds:** the phone asks a question with no right answer, like "Name a breakfast food". On three, everyone says an answer at once, and everyone who said the most common one scores. A tie for most common scores nothing.
 - **Name It:** the phone gives a category, like pizza toppings or rock bands. Go around the car naming one thing each, on a beat. Stall or repeat and you're out; last one left wins.
 - **Movie Link:** the phone names a starting movie. Players alternate an actor in it, then another movie with that actor, and so on, with no repeats. Freeze or break the chain and you're out.
 
@@ -43,7 +44,7 @@ These are original games in familiar formats and aren't affiliated with any TV s
 index.html, style.css, app.js   the game (plain JS, no build step)
 sw.js                           service worker that stores everything for offline use
 data/                           question packs, one JSON file per category
-data/games/                     decks for Closest Wins, Spectrum, 20 Questions, Name It and Movie Link
+data/games/                     decks for Closest Wins, Great Minds, Spectrum, 20 Questions, Name It and Movie Link
 packs/                          original themed packs written for this project
 packs/games/                    source decks for the party games
 packs/expert/                   expert questions for the Money Ladder's top three rungs, one file per category
