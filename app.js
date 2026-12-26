@@ -713,8 +713,8 @@ const GAMES = {
     how: ["One player holds the phone and sees a secret: an animal, person, character, place, thing, food or movie.", "Everyone else asks yes-or-no questions. Tap +1 for each one.", "Get it in N questions and you earn 21 − N points. Stump them all 20 and the holder gets 10.", "Hints are there if you're stuck. Each one costs a question."] },
   ladder: { name: "Money Ladder", icon: "💰", short: "Climb to $1,000,000", min: 1,
     how: ["15 multiple-choice questions, getting harder, from $100 up to $1,000,000.", "Clear $1,000 and $32,000 and that money is safe. Miss a question and you fall back to your last safe level.", "Walk away any time and keep what you've won.", "One time each: 50:50 removes two wrong answers, Ask the car lets you ask everyone, Swap trades the question for a new one.", "Each player gets a climb. Most money wins."] },
-  "great-minds": { name: "Great Minds", icon: "💭", short: "Think like the car", min: 2, rounds: [5, 10, 15, 20], def: 10, roundLabel: "Rounds",
-    how: ["The phone asks a question with no right answer, like \"Name a breakfast food\".", "Think of your answer, then on \"three\" everyone says it out loud at the same time.", "Everyone who said the most common answer scores a point. If there's no single most common answer, nobody scores. With two players, you both score when you match.", "Black sheep 🐑 (3+ players): if exactly one person gave an answer nobody else did, tap them and they take the black sheep. It stays with them until someone else is the odd one out.", "Whoever holds the black sheep at the end can't win, even with the most points. Don't be clever: think like everyone else."] },
+  "great-minds": { name: "Great Minds", icon: "💭", short: "Think like the table", min: 2, rounds: [5, 10, 15, 20], def: 10, roundLabel: "Rounds",
+    how: ["You need paper and a pen each. Put the phone in the middle of the table.", "The phone asks a question with no right answer, like \"Name a breakfast food\". Everyone secretly writes one answer.", "When everyone's done, tap Flip and turn your papers over together.", "Everyone who wrote the most common answer scores a point (close enough counts, like \"pancake\" and \"pancakes\"). If there's no single most common answer, nobody scores. With two players, you both score when you match.", "Black sheep 🐑 (3+ players): if exactly one person wrote an answer nobody else did, tap them and they take the black sheep. It stays with them until someone else is the odd one out.", "Whoever holds the black sheep at the end can't win, even with the most points. Don't be clever: think like everyone else."] },
   "name-it": { name: "Name It", icon: "🗣️", short: "Go around the car", prompt: true,
     how: ["The phone gives a category, like pizza toppings or rock bands.", "Go around the car in order. Each person names one thing that fits, on a steady beat (clap twice between turns) or 5 to 10 seconds each.", "Stall, get it wrong or repeat something already said, and you're out for the round.", "Last one left wins and gets the next category."] },
   "movie-link": { name: "Movie Link", icon: "🎞️", short: "Movie, actor, movie…", prompt: true,
@@ -844,7 +844,7 @@ const ROUND = {
   async "great-minds"() {
     const x = await drawDeck("great-minds");
     pg.data = { x, phase: "ask", picked: [], won: [], sheep: null };
-    savePg(); go("g-play"); speak(x + ". Think of your answer.");
+    savePg(); go("g-play"); speak(x + ". Write your answer.");
   },
   async closest() {
     const x = await drawDeck("closest");
@@ -960,21 +960,22 @@ function vClosest() {
 const holder = () => pg && pg.sheep != null ? pg.players[pg.sheep] : null;
 function vGreatMinds() {
   const d = pg.data;
-  const out = [h("p", { class: "muted center" }, "No right answer. Say what everyone else will say."),
+  const out = [h("p", { class: "muted center" }, "No right answer. Write what everyone else will write."),
     h("div", { class: "answerbox" }, d.x),
     h("div", { class: "row" }, h("button", { class: "small", onclick: () => speak(d.x, true) }, "🔊 Read it"))];
   if (d.phase === "ask") {
     out.push(h("div", { class: "footer-actions" }, h("button", { class: "primary", onclick: () => {
-      d.phase = "judge"; savePg(); render(); speak("Three. Two. One. Say it!", true);
-    } }, "Everyone ready? 3, 2, 1…")));
+      d.phase = "judge"; savePg(); render(); speak("Three. Two. One. Flip!", true);
+    } }, "Everyone's written it · Flip!")),
+      h("p", { class: "muted center small" }, "✏️ Write your answer secretly. No peeking."));
   } else if (d.phase === "judge") {
-    out.push(h("h2", { class: "center" }, "Who said the most common answer?"),
+    out.push(h("h2", { class: "center" }, "Who wrote the most common answer?"),
       h("p", { class: "muted center small" }, "Tap each of them. If it was a tie for most common, tap nobody."),
       h("div", { class: "chips center-chips" }, pg.players.map((p, i) => h("button", { class: "chip big", "aria-pressed": String(d.picked.includes(i)),
         style: `--pc:${p.color}`, onclick: () => { d.picked = d.picked.includes(i) ? d.picked.filter(j => j !== i) : [...d.picked, i]; if (d.sheep === i) d.sheep = null; savePg(); render(); } },
         h("span", { class: "dot", style: `background:${p.color}; margin-right:6px` }), p.name))),
       pg.players.length >= 3 ? [h("h3", { class: "center" }, "🐑 Odd one out?"),
-        h("p", { class: "muted center small" }, holder() ? `${holder().name} has the black sheep. Tap the one person who said something nobody else did to pass it on, or leave it.` : "Tap the one person who said something nobody else did, if anyone. They take the black sheep and can't win while they hold it."),
+        h("p", { class: "muted center small" }, holder() ? `${holder().name} has the black sheep. Tap the one person who wrote something nobody else did to pass it on, or leave it.` : "Tap the one person who wrote something nobody else did, if anyone. They take the black sheep and can't win while they hold it."),
         h("div", { class: "chips center-chips" }, pg.players.map((p, i) => h("button", { class: "chip big sheep", "aria-pressed": String(d.sheep === i),
           onclick: () => { d.sheep = d.sheep === i ? null : i; d.picked = d.picked.filter(j => j !== i); savePg(); render(); } },
           pg.sheep === i ? "🐑 " : "", p.name)))] : null,
