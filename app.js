@@ -2,7 +2,7 @@
 (() => {
 "use strict";
 
-const VERSION = "1.5.0";
+const VERSION = "1.6.0";
 const COLORS = ["#4ea1ff", "#ff7eb6", "#ffc53d", "#3ecf8e", "#b18cff", "#ff8a4c"];
 const POINTS = { 1: 100, 2: 200, 3: 300 };
 const DIFF_NAME = { 1: "easy", 2: "medium", 3: "hard" };
@@ -714,7 +714,7 @@ const GAMES = {
   ladder: { name: "Money Ladder", icon: "💰", short: "Climb to $1,000,000", min: 1,
     how: ["15 multiple-choice questions, getting harder, from $100 up to $1,000,000.", "Clear $1,000 and $32,000 and that money is safe. Miss a question and you fall back to your last safe level.", "Walk away any time and keep what you've won.", "One time each: 50:50 removes two wrong answers, Ask the car lets you ask everyone, Swap trades the question for a new one.", "Each player gets a climb. Most money wins."] },
   "great-minds": { name: "Great Minds", icon: "💭", short: "Think like the car", min: 2, rounds: [5, 10, 15, 20], def: 10, roundLabel: "Rounds",
-    how: ["The phone asks a question with no right answer, like \"Name a breakfast food\".", "Think of your answer, then on \"three\" everyone says it out loud at the same time.", "Everyone who said the most common answer scores a point. If there's no single most common answer, nobody scores. With two players, you both score when you match.", "Don't be clever: the point is to think like everyone else. Most points wins."] },
+    how: ["The phone asks a question with no right answer, like \"Name a breakfast food\".", "Think of your answer, then on \"three\" everyone says it out loud at the same time.", "Everyone who said the most common answer scores a point. If there's no single most common answer, nobody scores. With two players, you both score when you match.", "Black sheep 🐑 (3+ players): if exactly one person gave an answer nobody else did, tap them and they take the black sheep. It stays with them until someone else is the odd one out.", "Whoever holds the black sheep at the end can't win, even with the most points. Don't be clever: think like everyone else."] },
   "name-it": { name: "Name It", icon: "🗣️", short: "Go around the car", prompt: true,
     how: ["The phone gives a category, like pizza toppings or rock bands.", "Go around the car in order. Each person names one thing that fits, on a steady beat (clap twice between turns) or 5 to 10 seconds each.", "Stall, get it wrong or repeat something already said, and you're out for the round.", "Last one left wins and gets the next category."] },
   "movie-link": { name: "Movie Link", icon: "🎞️", short: "Movie, actor, movie…", prompt: true,
@@ -843,7 +843,7 @@ function partyTurn() { return pg.players[pg.round % pg.players.length]; }
 const ROUND = {
   async "great-minds"() {
     const x = await drawDeck("great-minds");
-    pg.data = { x, phase: "ask", picked: [], won: [] };
+    pg.data = { x, phase: "ask", picked: [], won: [], sheep: null };
     savePg(); go("g-play"); speak(x + ". Think of your answer.");
   },
   async closest() {
@@ -884,8 +884,11 @@ function endParty() {
     r.games++; r.best = Math.max(r.best, g.team);
     speak(`Final score ${g.team}.` + (g.team > g.prevBest && g.prevBest ? " New best!" : ""));
   } else {
-    const top = Math.max(...g.players.map(p => p.score));
-    const winners = g.players.filter(p => p.score === top);
+    const sheep = g.sheep != null && g.players.length > 1 ? g.players[g.sheep] : null;
+    const can = g.players.filter(p => p !== sheep);
+    const top = Math.max(...can.map(p => p.score));
+    const winners = can.filter(p => p.score === top);
+    g.sheepName = sheep ? sheep.name : null;
     g.winners = winners.map(p => p.name);
     for (const p of g.players) {
       const k = p.name.toLowerCase();
@@ -895,7 +898,7 @@ function endParty() {
     }
     const isMoney = g.id === "ladder" || g.id === "banker";
     if (g.players.length === 1) speak(`You finish with ${isMoney ? money(top) : top + " points"}.`);
-    else speak(winners.length === 1 ? `${winners[0].name} wins with ${isMoney ? money(top) : top + " points"}!` : "It's a tie!");
+    else speak((sheep ? `${sheep.name} has the black sheep and can't win. ` : "") + (winners.length === 1 ? `${winners[0].name} wins with ${isMoney ? money(top) : top + " points"}!` : "It's a tie!"));
   }
   store.set("pstats", pstats);
   lastParty = g; pg = null; savePg();
@@ -954,6 +957,7 @@ function vClosest() {
 }
 
 /* ---------- great minds ---------- */
+const holder = () => pg && pg.sheep != null ? pg.players[pg.sheep] : null;
 function vGreatMinds() {
   const d = pg.data;
   const out = [h("p", { class: "muted center" }, "No right answer. Say what everyone else will say."),
@@ -967,15 +971,22 @@ function vGreatMinds() {
     out.push(h("h2", { class: "center" }, "Who said the most common answer?"),
       h("p", { class: "muted center small" }, "Tap each of them. If it was a tie for most common, tap nobody."),
       h("div", { class: "chips center-chips" }, pg.players.map((p, i) => h("button", { class: "chip big", "aria-pressed": String(d.picked.includes(i)),
-        style: `--pc:${p.color}`, onclick: () => { d.picked = d.picked.includes(i) ? d.picked.filter(j => j !== i) : [...d.picked, i]; savePg(); render(); } },
+        style: `--pc:${p.color}`, onclick: () => { d.picked = d.picked.includes(i) ? d.picked.filter(j => j !== i) : [...d.picked, i]; if (d.sheep === i) d.sheep = null; savePg(); render(); } },
         h("span", { class: "dot", style: `background:${p.color}; margin-right:6px` }), p.name))),
+      pg.players.length >= 3 ? [h("h3", { class: "center" }, "🐑 Odd one out?"),
+        h("p", { class: "muted center small" }, holder() ? `${holder().name} has the black sheep. Tap the one person who said something nobody else did to pass it on, or leave it.` : "Tap the one person who said something nobody else did, if anyone. They take the black sheep and can't win while they hold it."),
+        h("div", { class: "chips center-chips" }, pg.players.map((p, i) => h("button", { class: "chip big sheep", "aria-pressed": String(d.sheep === i),
+          onclick: () => { d.sheep = d.sheep === i ? null : i; d.picked = d.picked.filter(j => j !== i); savePg(); render(); } },
+          pg.sheep === i ? "🐑 " : "", p.name)))] : null,
       h("div", { class: "footer-actions" }, h("button", { class: "primary", onclick: () => {
         d.won = d.picked.slice(); for (const i of d.won) pg.players[i].score++;
+        d.passed = d.sheep !== null && d.sheep !== pg.sheep; if (d.sheep !== null) pg.sheep = d.sheep;
         d.phase = "done"; savePg(); render();
-        speak(d.won.length ? `A point for ${names(d.won.map(i => pg.players[i]))}.` : "No points this round.");
+        speak((d.won.length ? `A point for ${names(d.won.map(i => pg.players[i]))}.` : "No points this round.") + (d.passed ? ` ${holder().name} takes the black sheep.` : ""));
       } }, d.picked.length ? `Score it · +1 for ${d.picked.length === pg.players.length ? "everyone" : d.picked.length === 1 ? pg.players[d.picked[0]].name : d.picked.length + " players"}` : "Nobody scores this round")));
   } else {
-    out.push(h("div", { class: "feedback " + (d.won.length ? "good" : "bad") }, d.won.length ? `+1 for ${names(d.won.map(i => pg.players[i]))}` : "No points this round"), nextBtn());
+    out.push(h("div", { class: "feedback " + (d.won.length ? "good" : "bad") }, d.won.length ? `+1 for ${names(d.won.map(i => pg.players[i]))}` : "No points this round"),
+      d.passed ? h("div", { class: "feedback bad" }, `🐑 ${holder().name} takes the black sheep`) : null, nextBtn());
   }
   return out;
 }
@@ -1265,7 +1276,7 @@ function vGPlay() {
   const scores = pg.id === "spectrum"
     ? h("div", { class: "scores" }, h("div", { class: "score" }, h("div", { class: "name" }, "Team " + names(pg.players)), h("div", { class: "pts" }, String(pg.team))))
     : pg.players.length > 1 || !one ? h("div", { class: "scores" }, pg.players.map((p, i) => h("div", { class: "score" + (one && i === pg.round ? " turn" : ""), style: `--pc:${p.color}` },
-        h("div", { class: "name" }, h("span", { class: "dot", style: `background:${p.color}` }), p.name),
+        h("div", { class: "name" }, h("span", { class: "dot", style: `background:${p.color}` }), p.name, pg.sheep === i ? " 🐑" : ""),
         h("div", { class: "pts" }, isMoney ? (i < pg.round || (i === pg.round && ["done", "wrong", "walked", "won"].includes(pg.data.phase)) ? money(p.score) : h("span", { class: "wait" }, i === pg.round ? "playing" : "up next")) : fmt(p.score))))) : null;
   const body = { closest: vClosest, "great-minds": vGreatMinds, spectrum: vSpectrum, twenty: vTwenty, ladder: vLadder, banker: vBanker }[pg.id]();
   return [topbar(title, pause, end), !one ? h("div", { class: "progress" }, h("div", { style: `width:${Math.round(pg.round / pg.rounds * 100)}%` })) : null,
@@ -1291,8 +1302,9 @@ function vGEnd() {
   return [
     h("div", { class: "confetti" }, g.players.length === 1 ? G.icon : g.winners.length === 1 ? "🏆" : "🤝"),
     h("div", { class: "winner" }, g.players.length === 1 ? show(g.players[0].score) : g.winners.length === 1 ? `${g.winners[0]} wins!` : "It's a tie!"),
+    g.sheepName ? h("p", { class: "center muted" }, `🐑 ${g.sheepName} ended with the black sheep, so they can't win.`) : null,
     h("div", { class: "card list" }, ranked.map(p => h("div", null,
-      h("span", null, h("span", { class: "dot", style: `background:${p.color}; margin-right:8px` }), p.name),
+      h("span", null, h("span", { class: "dot", style: `background:${p.color}; margin-right:8px` }), p.name, p.name === g.sheepName ? " 🐑" : ""),
       h("span", null, h("strong", null, show(p.score)), h("span", { class: "muted small" }, `  best ${show((rec[p.name.toLowerCase()] || {}).best || p.score)}`))))),
     h("div", { class: "spacer" }), again, home];
 }

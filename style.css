@@ -214,3 +214,4 @@ select { font: inherit; font-size: 16px; color: var(--text); background: var(--c
 /* great minds: big tappable player chips */
 .center-chips { justify-content: center; }
 .chip.big { font-size: 17px; font-weight: 700; min-height: 52px; padding: 10px 18px; display: inline-flex; align-items: center; }
+.chip.sheep[aria-pressed="true"] { background: color-mix(in srgb, #9aa3b5 30%, transparent); border-color: #9aa3b5; }
